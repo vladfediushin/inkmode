@@ -14,6 +14,10 @@ messenger two pages later.
   <img src="docs/screenshots/menu.png" width="240" alt="The reading menu over the page, with the tap zones and the hold-to-exit button">
 </p>
 
+<sub>The book in the screenshots is <i>El ingenioso hidalgo don Quijote de la Mancha</i> from the
+<a href="https://www.cervantesvirtual.com/obra/el-ingenioso-hidalgo-don-quijote-de-la-mancha-2012/">Biblioteca Virtual Miguel de Cervantes</a>
+(CC BY-NC 4.0), with the publisher's logo removed from the cover.</sub>
+
 > Version 0.9, a public beta. It is in daily use, but expect rough edges.
 
 ## How it works
@@ -57,7 +61,7 @@ Inkmode does not go online. There are no accounts, analytics or ads, and books s
 device. The app has no network permission at all.
 
 Errors are written to a small local log with file paths and book names taken out. It leaves the
-phone only if you share it yourself from Settings.
+phone only if you share it yourself from Settings. The full [privacy policy](PRIVACY.md) is short.
 
 ## Install
 

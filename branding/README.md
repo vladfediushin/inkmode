@@ -10,6 +10,8 @@ The logo is an open book with a ribbon bookmark. The SVGs are the sources; the P
 | `inkmode-mark-1024.png` | The mark alone for light backgrounds (ink book, orange ribbon), transparent | anywhere a light background needs the mark |
 | `inkmode-mark-light-1024.png` | The mark alone for dark backgrounds (paper book, orange ribbon), transparent | anywhere a dark background needs the mark |
 
+Google Play texts, screenshots and the order to upload them in are in `play/listing.md`.
+
 The Android launcher icon is the same drawing as vector layers: `android/app/src/main/res/drawable/ic_launcher_foreground.xml` (plus `ic_launcher_monochrome.xml` and `mipmap-anydpi/ic_launcher.xml`).
 
 ## Colors
