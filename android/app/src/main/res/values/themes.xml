@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tone_paper">#F4EFE6</color>
+    <color name="tone_paper_text">#2B2B2B</color>
+    <color name="tone_sepia">#E9DFC8</color>
+    <color name="tone_night">#1C1B19</color>
+
+    <!--
+        The window before Compose draws: the page tone, so a cold start does not flash white.
+        Before Android 13 the system's dark theme picks Night (values-night); from 13 on the app
+        tells the system which of the splash themes below matches the reader's tone. The same
+        colour as colorBackground: a return to the app without a screenshot of the page (see
+        MainActivity) shows a blank window in that colour, which would otherwise be near white.
+    -->
+    <style name="Theme.Reader" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/tone_paper</item>
+        <item name="android:colorBackground">@color/tone_paper</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Reader.Splash.Paper" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/tone_paper</item>
+        <item name="android:colorBackground">@color/tone_paper</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Reader.Splash.Sepia" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/tone_sepia</item>
+        <item name="android:colorBackground">@color/tone_sepia</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <style name="Theme.Reader.Splash.Night" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/tone_night</item>
+        <item name="android:colorBackground">@color/tone_night</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Inkmode brand colors: the launcher icon only. Not themed, so no night variant. -->
+    <color name="brand_orange">#C2412D</color>
+    <color name="brand_paper">#F3EFE6</color>
+    <color name="brand_ink">#17171C</color>
+</resources>

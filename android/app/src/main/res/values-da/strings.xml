@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bibliotek -->
+    <string name="library_continue">Læs videre</string>
+    <string name="library_add_book">Tilføj en bog</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown og TXT</string>
+    <string name="library_add_description">Tilføj bøger</string>
+    <string name="library_others">Andre bøger</string>
+    <string name="library_settings">Indstillinger</string>
+    <string name="library_importing">Tilføjer bogen…</string>
+    <string name="library_importing_many">Tilføjer bøger: %1$d af %2$d</string>
+    <string name="library_percent">%1$d %%</string>
+    <string name="library_missing">ingen fil</string>
+
+    <string name="card_format">Format</string>
+    <string name="card_size">Størrelse</string>
+    <string name="card_added">Tilføjet</string>
+    <string name="card_delete">Fjern fra biblioteket</string>
+    <string name="card_close">Luk</string>
+    <string name="delete_title">Fjern bogen?</string>
+    <string name="delete_text">“%1$s” og kopien af filen i appen fjernes. Originalfilen bliver, hvor den er.</string>
+    <string name="delete_confirm">Fjern</string>
+    <string name="cancel">Annuller</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Læs</string>
+
+    <string name="open_failed">Filen kunne ikke åbnes: formatet understøttes ikke, eller filen er beskadiget.</string>
+    <string name="import_failed_io">Filen kunne ikke læses. Hvis den kom fra en anden app, så gem den på telefonen og tilføj den med “+”.</string>
+    <string name="already_in_library">“%1$s” er allerede i biblioteket.</string>
+    <string name="nothing_to_open">Her er ingen fil at åbne. Del selve bogfilen.</string>
+    <string name="book_missing">Filen til “%1$s” findes ikke på denne enhed. Tilføj den samme fil igen, så er bogen tilbage på samme sted.</string>
+    <string name="open_failed_reading">Bogen kunne ikke åbnes: filen er beskadiget eller kan ikke længere læses.</string>
+    <string name="reopen_failed">Appen lukkede uventet, da din bog skulle åbnes igen. Læsetilstanden er slået fra; bogen ligger i biblioteket.</string>
+    <string name="page_failed">Denne del af bogen kunne ikke sættes op. Du kan fortsætte fra indholdet.</string>
+
+    <!-- Tilladelse -->
+    <string name="permission_title">Så din telefon er stille, mens du læser</string>
+    <string name="permission_text">Mens du læser, slår appen Forstyr ikke til. Opkald og alarmer kommer stadig igennem. Når du er færdig, er alt som før. Slå kontakten til for denne app på næste skærmbillede.</string>
+    <string name="permission_allow">Tillad</string>
+    <string name="permission_skip">Læs uden</string>
+
+    <!-- Ritualer -->
+    <string name="ritual_silence_on">Notifikationer er slået fra, indtil du er færdig med at læse</string>
+    <string name="ritual_silence_back">Notifikationer er slået til igen</string>
+    <string name="ritual_silence_still_on">Tilstanden “%1$s” er måske stadig slået til: appen har ikke længere adgang til at slå den fra. Du kan slå den fra i kvikindstillinger.</string>
+    <string name="ritual_read_for">Du har læst i %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutter</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d timer</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s og %2$s</string>
+
+    <!-- Side -->
+    <string name="zone_back">Tilbage</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Frem</string>
+    <string name="end_of_book">Slut</string>
+    <string name="battery_low">Lavt batteriniveau</string>
+    <string name="a11y_next_page">Næste side</string>
+    <string name="a11y_previous_page">Forrige side</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">Læst: %1$d %%</string>
+    <string name="menu_page_of">Side %1$d af %2$d</string>
+    <string name="menu_seek">Sted i bogen</string>
+    <string name="menu_back_to_page">Tilbage til side %1$d</string>
+    <string name="menu_back_to_percent">Tilbage til %1$d %%</string>
+    <string name="menu_contents">Indhold</string>
+    <string name="menu_go_to">Gå til</string>
+    <string name="menu_no_contents">Denne bog har intet indhold</string>
+    <string name="menu_bookmarks">Bogmærker</string>
+    <string name="menu_search">Søg</string>
+    <string name="search_hint">Søg i bogen</string>
+    <string name="search_nothing">Intet fundet</string>
+    <string name="menu_no_bookmarks">Ingen bogmærker endnu. Knappen med båndet i menuen markerer den side, du er på.</string>
+    <string name="bookmark_add">Sæt bogmærke på denne side</string>
+    <string name="bookmark_remove_here">Fjern bogmærket fra denne side</string>
+    <string name="bookmark_remove">Fjern bogmærke</string>
+    <string name="bookmark_page">Side %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Afslut</string>
+    <string name="menu_hold_hint">Hold nede for at afslutte</string>
+    <string name="menu_hold_short">hold nede</string>
+    <string name="menu_back">Tilbage til menuen</string>
+
+    <string name="appearance_title">Udseende</string>
+    <string name="appearance_tone">Tone</string>
+    <string name="appearance_font">Skrifttype</string>
+    <string name="appearance_size">Størrelse</string>
+    <string name="appearance_margins">Margener</string>
+    <string name="appearance_spacing">Linjeafstand</string>
+    <string name="appearance_alignment">Justering</string>
+    <string name="alignment_left">Venstre</string>
+    <string name="alignment_justified">Lige margener</string>
+    <string name="appearance_orientation">Skærm</string>
+    <string name="orientation_portrait">Stående</string>
+    <string name="orientation_landscape">Liggende, top mod venstre</string>
+    <string name="orientation_reverse_portrait">Stående, på hovedet</string>
+    <string name="orientation_reverse_landscape">Liggende, top mod højre</string>
+    <string name="appearance_brightness">Lysstyrke</string>
+    <string name="brightness_system">Som i systemet</string>
+    <string name="size_smaller">Mindre tekst</string>
+    <string name="size_larger">Større tekst</string>
+
+    <string name="tone_paper">Papir</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Nat</string>
+    <string name="margins_narrow">Smalle</string>
+    <string name="margins_medium">Middel</string>
+    <string name="margins_wide">Brede</string>
+
+    <!-- Indstillinger -->
+    <string name="nav_back">Tilbage</string>
+    <string name="settings_title">Indstillinger</string>
+    <string name="settings_reading">Læsning</string>
+    <string name="settings_zones">Trykzoner</string>
+    <string name="settings_zones_hint">Hvor du trykker for at bladre og åbne menuen, og hvor du trækker, når en bog ruller. Stående og liggende skærm har hver deres: tryk på en for at ændre den.</string>
+    <string name="settings_zones_edit">Rediger</string>
+    <string name="settings_zones_upright">Stående skærm</string>
+    <string name="settings_zones_sideways">Liggende skærm</string>
+    <string name="zones_add">Tilføj en zone</string>
+    <string name="zones_delete">Slet zonen</string>
+    <string name="zones_reset">Tilbage til standardzonerne</string>
+    <string name="zones_turn">Drej skærmen</string>
+    <string name="zones_done">Færdig</string>
+    <string name="settings_volume_keys">Bladr med lydstyrkeknapperne</string>
+    <string name="settings_volume_keys_hint">Lydstyrke ned går frem, lydstyrke op går tilbage</string>
+    <string name="settings_keys_only">Kun knapper</string>
+    <string name="settings_keys_only_hint">Skærmen ignorerer berøring. Begge knapper sammen åbner menuen, det gør tilbagebevægelsen også</string>
+    <string name="keys_only_hint_touch">Berøring er slået fra</string>
+    <string name="keys_only_hint_menu">Menu: begge lydstyrkeknapper</string>
+    <string name="settings_swipe_turns">Bladr med et stryg</string>
+    <string name="settings_swipe_turns_hint">Ud over trykzonerne</string>
+    <string name="settings_orientation">Skærmretning</string>
+    <string name="settings_orientation_hint">Når du drejer telefonen, drejer skærmen ikke med. Findes også i læsemenuen under Aa.</string>
+    <string name="settings_folders">Bogmapper</string>
+    <string name="settings_folders_hint">Nye bøger, du gemmer i disse mapper, kommer af sig selv i biblioteket.</string>
+    <string name="settings_folder_add">Tilknyt en mappe</string>
+    <string name="settings_folder_remove">Fjern tilknytningen til %1$s</string>
+    <string name="settings_silence">Forstyr ikke</string>
+    <string name="settings_silence_granted">Adgang givet: notifikationer er stille, mens du læser. Opkald og alarmer kommer igennem.</string>
+    <string name="settings_silence_denied">Ingen adgang: du læser med notifikationer.</string>
+    <string name="settings_silence_open">Åbn systemindstillinger</string>
+    <string name="settings_ask_on_entry">Spørg før læsning</string>
+    <string name="settings_ask_on_entry_hint">Forklar tilladelsen, når du åbner en bog</string>
+    <string name="settings_send_log">Send fejllog</string>
+    <string name="settings_send_log_hint">Loggen bliver på telefonen, medmindre du sender den</string>
+    <string name="settings_about">Om</string>
+    <string name="share_log_subject">Fejllog for %1$s</string>
+    <string name="log_empty">Fejlloggen er tom.</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_offline">Virker uden internet. Ingen analyse, ingen reklamer.</string>
+    <string name="about_fonts">Skrifttyper</string>
+    <string name="about_libraries">Biblioteker</string>
+
+    <!-- Betalingsmur -->
+    <string name="appearance_crop">Beskær margener</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Manuelt</string>
+    <string name="crop_none">Ingen</string>
+    <string name="appearance_fixed_mode">Læsning</string>
+    <string name="fixed_paged">Side for side</string>
+    <string name="fixed_continuous">Sammenhængende</string>
+    <string name="about_app_license">Applicens</string>
+    <string name="about_source">Fri software: du må dele og ændre den under GNU AGPL 3.0.</string>
+    <string name="crop_page">Side %1$d af %2$d</string>
+    <string name="crop_odd">Ulige sider</string>
+    <string name="crop_even">Lige sider</string>
+    <string name="crop_previous">Forrige side på denne side</string>
+    <string name="crop_next">Næste side på denne side</string>
+    <string name="appearance_columns">To spalter</string>
+    <string name="columns_split">Spalte for spalte</string>
+    <string name="columns_whole">Hel side</string>
+    <string name="fixed_scroll">Rulning</string>
+    <string name="zone_scroll">Rul</string>
+    <string name="appearance_flow">Læsning</string>
+    <string name="flow_pages">Side for side</string>
+    <string name="flow_scroll">Rulning</string>
+    <string name="zones_hint_select">Tryk på en zone for at vælge den, og træk så zonen eller dens hjørner.</string>
+    <string name="zones_hint_last_menu">Den sidste menuzone bliver: uden den kunne man ikke forlade en bog.</string>
+    <string name="zones_hint_last_scroll">Den sidste rullezone bliver: uden den kunne en rullende bog ikke bevæge sig.</string>
+    <string name="zones_a11y_next">Vælg næste zone</string>
+    <string name="zones_a11y_left">Flyt til venstre</string>
+    <string name="zones_a11y_right">Flyt til højre</string>
+    <string name="zones_a11y_up">Flyt op</string>
+    <string name="zones_a11y_down">Flyt ned</string>
+    <string name="zones_a11y_larger">Gør større</string>
+    <string name="zones_a11y_smaller">Gør mindre</string>
+    <string name="crop_hint">Træk rammens kanter hen til det, der skal blive på skærmen.</string>
+    <string name="crop_a11y_smaller">Beskær mere på alle sider</string>
+    <string name="crop_a11y_larger">Beskær mindre på alle sider</string>
+    <string name="permission_denied">Adgangen er stadig slået fra, så du får notifikationer, mens du læser.</string>
+    <string name="permission_retry">Prøv igen</string>
+    <string name="font_add">Tilføj en skrifttype</string>
+    <string name="font_remove">Fjern %1$s</string>
+    <string name="font_failed">Ikke en skrifttypefil, som denne telefon kan bruge. TTF- og OTF-filer virker.</string>
+    <string name="font_delete_title">Fjern skrifttypen?</string>
+    <string name="font_delete_text">“%1$s” fjernes fra appen. Bøger, der blev læst i den, går tilbage til den medfølgende skrifttype.</string>
+
+    <!-- Introduktion -->
+    <string name="intro_skip">Spring over</string>
+    <string name="intro_next">Næste</string>
+    <string name="intro_step">Trin %1$d af %2$d</string>
+    <string name="intro_title">Mens du læser, er din telefon bare en bog</string>
+    <string name="intro_text">Åbn en bog, og din telefon bliver stille. Luk den, og den er en telefon igen.</string>
+    <string name="intro_silence_label">Stilhed.</string>
+    <string name="intro_silence_text">Notifikationer er stille, indtil du holder op med at læse. Opkald og alarmer kommer stadig igennem.</string>
+    <string name="intro_page_label">Kun siden.</string>
+    <string name="intro_page_text">Intet ur, ingen ikoner. Bladr med skærmens nederste hjørner eller med lydstyrkeknapperne.</string>
+    <string name="intro_exit_label">Hold nede for at afslutte.</string>
+    <string name="intro_exit_text">Hvis du vil lukke bogen, skal du holde “%1$s” nede i menuen.</string>
+    <string name="intro_no_nagging">Ingen påmindelser, ingen mål, ingen reklamer.</string>
+    <string name="buttons_title">Bladr med lydstyrkeknapperne</string>
+    <string name="buttons_forward_text">Lad os tjekke, at de virker på denne telefon. Tryk på den lydstyrkeknap, du vil bruge til at gå frem.</string>
+    <string name="buttons_back_text">Tryk nu på den anden: den går tilbage.</string>
+    <string name="buttons_both_text">Tryk til sidst på begge på samme tid. Når siden kun svarer på knapperne, åbner det menuen.</string>
+    <string name="buttons_same">Det er den samme knap. Tryk på den anden.</string>
+    <string name="buttons_row_forward">Frem</string>
+    <string name="buttons_row_back">Tilbage</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">tryk på en knap…</string>
+    <string name="buttons_press_back">tryk på den anden…</string>
+    <string name="buttons_press_both">tryk på begge samtidig…</string>
+    <string name="buttons_later">næste</string>
+    <string name="buttons_volume_up">lydstyrke op</string>
+    <string name="buttons_volume_down">lydstyrke ned</string>
+    <string name="buttons_both">begge sammen</string>
+    <string name="buttons_menu_by_touch">tryk på midten eller tilbagebevægelse</string>
+    <string name="buttons_skip">Virker det ikke? Spring over</string>
+    <string name="buttons_skip_both">Kan du ikke trykke på begge? Spring dette trin over</string>
+    <string name="buttons_ready_title">Du er klar til at læse kun med knapper</string>
+    <string name="buttons_ready_text">Slå berøring fra, og skærmen bliver bare en side, som på en e-bogslæser. Tryk på den, eller hvil tommelfingeren på den: teksten ligger stille.</string>
+    <string name="buttons_ready_where">Slå “%1$s” til under Indstillinger → Læsning.</string>
+    <string name="buttons_work_title">Lydstyrkeknapperne virker</string>
+    <string name="buttons_work_text">De bladrer i alle bøger. Begge sammen virkede ikke, så menuen åbnes med et tryk på midten eller med tilbagebevægelsen.</string>
+    <string name="buttons_skipped_title">Så bladrer du ved at trykke</string>
+    <string name="buttons_skipped_text">Skærmens to nederste hjørner bladrer, og midten åbner menuen. Tryk andre steder gør ingenting, så hold telefonen, som du vil.</string>
+    <string name="buttons_skipped_why">Måske bruger en anden app eller en tilgængelighedsfunktion knapperne. Du kan indstille dem igen under Indstillinger → Læsning.</string>
+    <string name="buttons_try_again">Prøv igen</string>
+    <string name="buttons_done">Færdig</string>
+    <string name="buttons_picture">En telefon med lydstyrkeknapper, der viser side %1$d</string>
+    <string name="intro_silence_title">Hold telefonen stille, mens du læser</string>
+    <string name="intro_silence_body">Mens du læser, slår appen Forstyr ikke til for dig. Opkald og alarmer kommer stadig igennem. Luk bogen, og alt er normalt igen.</string>
+    <string name="intro_silence_once">Android har brug for din tilladelse til dette, kun én gang.</string>
+    <string name="intro_silence_next_screen">På næste skærmbillede</string>
+    <string name="intro_silence_find">Find %1$s på listen, slå kontakten til, og kom så tilbage hertil.</string>
+    <string name="intro_silence_switch">Slå kontakten til for %1$s, og kom så tilbage hertil.</string>
+    <string name="intro_silence_denied">Adgangen er ikke slået til endnu, så du får stadig notifikationer, mens du læser.</string>
+    <string name="intro_silence_where">Slå kontakten ved siden af %1$s til. På nogle telefoner hedder listen “Adgang til Forstyr ikke” eller “Adgang til tilstande”.</string>
+    <string name="intro_silence_later">Du kan slå det til senere under Indstillinger.</string>
+    <string name="intro_done_title">Alt er klar</string>
+    <string name="intro_done_text">Mens en bog er åben, er din telefon stille. Hvis du vil forlade bogen, skal du holde “%1$s” nede i menuen.</string>
+    <string name="intro_add_book">Tilføj en bog</string>
+    <string name="intro_open_book">Åbn bogen</string>
+    <string name="settings_buttons_setup">Indstil knapper</string>
+    <string name="settings_buttons_setup_hint">Tjek dem, og vælg hvilken der går frem</string>
+    <string name="settings_volume_keys_hint_up">Lydstyrke op går frem, lydstyrke ned går tilbage</string>
+</resources>

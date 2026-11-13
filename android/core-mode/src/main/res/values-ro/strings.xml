@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_mode_name">Citire</string>
+    <string name="reading_mode_trigger">Cât timp e deschisă o carte</string>
+</resources>

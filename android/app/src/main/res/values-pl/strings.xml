@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Biblioteka -->
+    <string name="library_continue">Kontynuuj</string>
+    <string name="library_add_book">Dodaj książkę</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown i TXT</string>
+    <string name="library_add_description">Dodaj książki</string>
+    <string name="library_others">Inne książki</string>
+    <string name="library_settings">Ustawienia</string>
+    <string name="library_importing">Dodaję książkę…</string>
+    <string name="library_importing_many">Dodaję książki: %1$d z %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">brak pliku</string>
+
+    <string name="card_format">Format</string>
+    <string name="card_size">Rozmiar</string>
+    <string name="card_added">Dodano</string>
+    <string name="card_delete">Usuń z biblioteki</string>
+    <string name="card_close">Zamknij</string>
+    <string name="delete_title">Usunąć książkę?</string>
+    <string name="delete_text">„%1$s” i kopia jej pliku w aplikacji zostaną usunięte. Oryginalny plik pozostanie na swoim miejscu.</string>
+    <string name="delete_confirm">Usuń</string>
+    <string name="cancel">Anuluj</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Czytaj</string>
+
+    <string name="open_failed">Nie udało się otworzyć pliku: format nie jest obsługiwany lub plik jest uszkodzony.</string>
+    <string name="import_failed_io">Nie udało się odczytać pliku. Jeśli pochodzi z innej aplikacji, zapisz go w telefonie i dodaj przyciskiem „+”.</string>
+    <string name="already_in_library">„%1$s” jest już w bibliotece.</string>
+    <string name="nothing_to_open">Nie ma tu pliku do otwarcia. Udostępnij sam plik książki.</string>
+    <string name="book_missing">Pliku książki „%1$s” nie ma na tym urządzeniu. Dodaj ten sam plik jeszcze raz, a książka wróci na to samo miejsce.</string>
+    <string name="open_failed_reading">Nie udało się otworzyć książki: plik jest uszkodzony lub nie można go już odczytać.</string>
+    <string name="reopen_failed">Aplikacja nieoczekiwanie zamknęła się podczas ponownego otwierania książki. Tryb czytania jest wyłączony, a książka jest w bibliotece.</string>
+    <string name="page_failed">Nie udało się złożyć tej części książki. Możesz kontynuować od innego miejsca w spisie treści.</string>
+
+    <!-- Wyjaśnienie uprawnienia -->
+    <string name="permission_title">Aby telefon milczał, gdy czytasz</string>
+    <string name="permission_text">Na czas czytania aplikacja włączy tryb Nie przeszkadzać. Połączenia i budziki nadal będą dochodzić. Gdy skończysz, wszystko wróci do poprzedniego stanu. Na następnym ekranie włącz przełącznik dla tej aplikacji.</string>
+    <string name="permission_allow">Zezwól</string>
+    <string name="permission_skip">Czytaj bez tego</string>
+
+    <!-- Rytuały -->
+    <string name="ritual_silence_on">Powiadomienia są wyłączone do końca czytania</string>
+    <string name="ritual_silence_back">Powiadomienia są znowu włączone</string>
+    <string name="ritual_silence_still_on">Tryb „%1$s” może nadal być włączony: aplikacja nie ma już dostępu, aby go wyłączyć. Możesz go wyłączyć w szybkich ustawieniach.</string>
+    <string name="ritual_read_for">Czas czytania: %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuta</item>
+        <item quantity="few">%d minuty</item>
+        <item quantity="many">%d minut</item>
+        <item quantity="other">%d minuty</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d godzina</item>
+        <item quantity="few">%d godziny</item>
+        <item quantity="many">%d godzin</item>
+        <item quantity="other">%d godziny</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Strona -->
+    <string name="zone_back">Wstecz</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Dalej</string>
+    <string name="end_of_book">Koniec</string>
+    <string name="battery_low">Słaba bateria</string>
+    <string name="a11y_next_page">Następna strona</string>
+    <string name="a11y_previous_page">Poprzednia strona</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">Przeczytano %1$d%%</string>
+    <string name="menu_page_of">Strona %1$d z %2$d</string>
+    <string name="menu_seek">Miejsce w książce</string>
+    <string name="menu_back_to_page">Wróć do strony %1$d</string>
+    <string name="menu_back_to_percent">Wróć do %1$d%%</string>
+    <string name="menu_contents">Spis treści</string>
+    <string name="menu_go_to">Przejdź</string>
+    <string name="menu_no_contents">Ta książka nie ma spisu treści</string>
+    <string name="menu_bookmarks">Zakładki</string>
+    <string name="menu_search">Szukaj</string>
+    <string name="search_hint">Szukaj w książce</string>
+    <string name="search_nothing">Nic nie znaleziono</string>
+    <string name="menu_no_bookmarks">Nie ma jeszcze zakładek. Przycisk z wstążką w menu oznacza stronę, na której jesteś.</string>
+    <string name="bookmark_add">Dodaj zakładkę na tej stronie</string>
+    <string name="bookmark_remove_here">Usuń zakładkę z tej strony</string>
+    <string name="bookmark_remove">Usuń zakładkę</string>
+    <string name="bookmark_page">Strona %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Wyjdź</string>
+    <string name="menu_hold_hint">Przytrzymaj, aby wyjść</string>
+    <string name="menu_hold_short">przytrzymaj</string>
+    <string name="menu_back">Wróć do menu</string>
+
+    <string name="appearance_title">Wygląd</string>
+    <string name="appearance_tone">Ton</string>
+    <string name="appearance_font">Czcionka</string>
+    <string name="appearance_size">Rozmiar</string>
+    <string name="appearance_margins">Marginesy</string>
+    <string name="appearance_spacing">Interlinia</string>
+    <string name="appearance_alignment">Wyrównanie</string>
+    <string name="alignment_left">Do lewej</string>
+    <string name="alignment_justified">Do obu stron</string>
+    <string name="appearance_orientation">Ekran</string>
+    <string name="orientation_portrait">Pionowo</string>
+    <string name="orientation_landscape">Poziomo, góra po lewej</string>
+    <string name="orientation_reverse_portrait">Pionowo, do góry nogami</string>
+    <string name="orientation_reverse_landscape">Poziomo, góra po prawej</string>
+    <string name="appearance_brightness">Jasność</string>
+    <string name="brightness_system">Jak w systemie</string>
+    <string name="size_smaller">Mniejszy tekst</string>
+    <string name="size_larger">Większy tekst</string>
+
+    <string name="tone_paper">Papier</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Noc</string>
+    <string name="margins_narrow">Wąskie</string>
+    <string name="margins_medium">Średnie</string>
+    <string name="margins_wide">Szerokie</string>
+
+    <!-- Ustawienia -->
+    <string name="nav_back">Wstecz</string>
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_reading">Czytanie</string>
+    <string name="settings_zones">Strefy dotyku</string>
+    <string name="settings_zones_hint">Gdzie dotknąć, aby przewrócić stronę i otworzyć menu, oraz gdzie przeciągać palcem, gdy książka się przewija. Ekran pionowy i poziomy mają osobne strefy: dotknij wybranego, aby je zmienić.</string>
+    <string name="settings_zones_edit">Zmień</string>
+    <string name="settings_zones_upright">Ekran pionowy</string>
+    <string name="settings_zones_sideways">Ekran poziomy</string>
+    <string name="zones_add">Dodaj strefę</string>
+    <string name="zones_delete">Usuń strefę</string>
+    <string name="zones_reset">Przywróć domyślne strefy</string>
+    <string name="zones_turn">Obróć ekran</string>
+    <string name="zones_done">Gotowe</string>
+    <string name="settings_volume_keys">Przewracaj strony przyciskami głośności</string>
+    <string name="settings_volume_keys_hint">Ciszej — dalej, głośniej — wstecz</string>
+    <string name="settings_keys_only">Tylko przyciski</string>
+    <string name="settings_keys_only_hint">Ekran nie reaguje na dotyk. Menu otwiera naciśnięcie obu przycisków naraz lub gest wstecz</string>
+    <string name="keys_only_hint_touch">Dotyk wyłączony</string>
+    <string name="keys_only_hint_menu">Menu: oba przyciski głośności</string>
+    <string name="settings_swipe_turns">Przewracaj strony przesunięciem</string>
+    <string name="settings_swipe_turns_hint">Oprócz stref dotyku</string>
+    <string name="settings_orientation">Orientacja ekranu</string>
+    <string name="settings_orientation_hint">Obrót telefonu nie obraca ekranu. To samo znajdziesz w menu czytania, pod Aa.</string>
+    <string name="settings_folders">Foldery z książkami</string>
+    <string name="settings_folders_hint">Nowe książki zapisane w tych folderach same trafiają do biblioteki.</string>
+    <string name="settings_folder_add">Połącz folder</string>
+    <string name="settings_folder_remove">Odłącz %1$s</string>
+    <string name="settings_silence">Nie przeszkadzać</string>
+    <string name="settings_silence_granted">Dostęp przyznany: powiadomienia milczą, gdy czytasz. Połączenia i budziki nadal dochodzą.</string>
+    <string name="settings_silence_denied">Brak dostępu: czytasz z powiadomieniami.</string>
+    <string name="settings_silence_open">Otwórz ustawienia systemu</string>
+    <string name="settings_ask_on_entry">Pytaj przed czytaniem</string>
+    <string name="settings_ask_on_entry_hint">Wyjaśniaj uprawnienie, gdy otwierasz książkę</string>
+    <string name="settings_send_log">Wyślij dziennik błędów</string>
+    <string name="settings_send_log_hint">Dziennik zostaje w telefonie, dopóki go nie wyślesz</string>
+    <string name="settings_about">Informacje</string>
+    <string name="share_log_subject">Dziennik błędów %1$s</string>
+    <string name="log_empty">Dziennik błędów jest pusty.</string>
+
+    <string name="about_version">Wersja %1$s</string>
+    <string name="about_offline">Działa bez internetu. Bez analityki i reklam.</string>
+    <string name="about_fonts">Czcionki</string>
+    <string name="about_libraries">Biblioteki</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Przycinanie marginesów</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Ręcznie</string>
+    <string name="crop_none">Brak</string>
+    <string name="appearance_fixed_mode">Czytanie</string>
+    <string name="fixed_paged">Stronami</string>
+    <string name="fixed_continuous">Ciągle</string>
+    <string name="about_app_license">Licencja aplikacji</string>
+    <string name="about_source">Wolne oprogramowanie: możesz je udostępniać i zmieniać na warunkach GNU AGPL 3.0.</string>
+    <string name="crop_page">Strona %1$d z %2$d</string>
+    <string name="crop_odd">Nieparzyste</string>
+    <string name="crop_even">Parzyste</string>
+    <string name="crop_previous">Poprzednia strona tego rodzaju</string>
+    <string name="crop_next">Następna strona tego rodzaju</string>
+    <string name="appearance_columns">Dwie kolumny</string>
+    <string name="columns_split">Kolumna po kolumnie</string>
+    <string name="columns_whole">Cała strona</string>
+    <string name="fixed_scroll">Przewijaniem</string>
+    <string name="zone_scroll">Przewiń</string>
+    <string name="appearance_flow">Czytanie</string>
+    <string name="flow_pages">Stronami</string>
+    <string name="flow_scroll">Przewijaniem</string>
+    <string name="zones_hint_select">Dotknij strefy, aby ją wybrać, a potem przeciągnij ją lub jej rogi.</string>
+    <string name="zones_hint_last_menu">Ostatnia strefa menu zostaje: bez niej nie dałoby się wyjść z książki.</string>
+    <string name="zones_hint_last_scroll">Ostatnia strefa przewijania zostaje: bez niej przewijanej książki nie dałoby się przesunąć.</string>
+    <string name="zones_a11y_next">Wybierz następną strefę</string>
+    <string name="zones_a11y_left">Przesuń w lewo</string>
+    <string name="zones_a11y_right">Przesuń w prawo</string>
+    <string name="zones_a11y_up">Przesuń w górę</string>
+    <string name="zones_a11y_down">Przesuń w dół</string>
+    <string name="zones_a11y_larger">Powiększ</string>
+    <string name="zones_a11y_smaller">Zmniejsz</string>
+    <string name="crop_hint">Przeciągnij krawędzie ramki do tego, co ma zostać na ekranie.</string>
+    <string name="crop_a11y_smaller">Przytnij więcej z każdej strony</string>
+    <string name="crop_a11y_larger">Przytnij mniej z każdej strony</string>
+    <string name="permission_denied">Dostęp nadal jest wyłączony, więc powiadomienia będą przychodzić podczas czytania.</string>
+    <string name="permission_retry">Spróbuj ponownie</string>
+    <string name="font_add">Dodaj czcionkę</string>
+    <string name="font_remove">Usuń %1$s</string>
+    <string name="font_failed">To nie jest plik czcionki, którego ten telefon może używać. Działają pliki TTF i OTF.</string>
+    <string name="font_delete_title">Usunąć czcionkę?</string>
+    <string name="font_delete_text">„%1$s” zostanie usunięta z aplikacji. Książki czytane tą czcionką wrócą do wbudowanej.</string>
+
+    <!-- Wprowadzenie przy pierwszym uruchomieniu -->
+    <string name="intro_skip">Pomiń</string>
+    <string name="intro_next">Dalej</string>
+    <string name="intro_step">Krok %1$d z %2$d</string>
+    <string name="intro_title">Gdy czytasz, telefon jest tylko książką</string>
+    <string name="intro_text">Otwierasz książkę — telefon milknie. Zamykasz — znów jest telefonem.</string>
+    <string name="intro_silence_label">Cisza.</string>
+    <string name="intro_silence_text">Powiadomienia milczą, dopóki nie skończysz czytać. Połączenia i budziki nadal dochodzą.</string>
+    <string name="intro_page_label">Tylko strona.</string>
+    <string name="intro_page_text">Bez zegara, bez ikon. Strony przewracasz dolnymi rogami ekranu lub przyciskami głośności.</string>
+    <string name="intro_exit_label">Wyjście — przytrzymaniem.</string>
+    <string name="intro_exit_text">Aby zamknąć książkę, przytrzymaj „%1$s” w menu.</string>
+    <string name="intro_no_nagging">Bez przypomnień, celów i reklam.</string>
+    <string name="buttons_title">Przewracaj strony przyciskami głośności</string>
+    <string name="buttons_forward_text">Sprawdźmy, czy działają na tym telefonie. Naciśnij przycisk głośności, którym chcesz przewracać strony do przodu.</string>
+    <string name="buttons_back_text">Teraz naciśnij drugi: będzie cofał.</string>
+    <string name="buttons_both_text">Na koniec naciśnij oba naraz. Gdy strona reaguje tylko na przyciski, tak otwiera się menu.</string>
+    <string name="buttons_same">To ten sam przycisk. Naciśnij drugi.</string>
+    <string name="buttons_row_forward">Dalej</string>
+    <string name="buttons_row_back">Wstecz</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">naciśnij przycisk…</string>
+    <string name="buttons_press_back">naciśnij drugi…</string>
+    <string name="buttons_press_both">naciśnij oba naraz…</string>
+    <string name="buttons_later">potem</string>
+    <string name="buttons_volume_up">głośniej</string>
+    <string name="buttons_volume_down">ciszej</string>
+    <string name="buttons_both">oba naraz</string>
+    <string name="buttons_menu_by_touch">środek lub gest wstecz</string>
+    <string name="buttons_skip">Nie działa? Pomiń</string>
+    <string name="buttons_skip_both">Nie da się nacisnąć obu? Pomiń ten krok</string>
+    <string name="buttons_ready_title">Możesz czytać samymi przyciskami</string>
+    <string name="buttons_ready_text">Wyłącz dotyk, a ekran stanie się po prostu stroną, jak w czytniku e-booków. Dotknij go lub oprzyj na nim kciuk: tekst zostanie na miejscu.</string>
+    <string name="buttons_ready_where">Włącz „%1$s” w Ustawienia → Czytanie.</string>
+    <string name="buttons_work_title">Przyciski głośności działają</string>
+    <string name="buttons_work_text">Będą przewracać strony w każdej książce. Oba naraz nie zadziałały, więc menu otwiera dotknięcie środka lub gest wstecz.</string>
+    <string name="buttons_skipped_title">Przewracaj więc dotknięciem</string>
+    <string name="buttons_skipped_text">Dwa dolne rogi ekranu przewracają stronę, a środek otwiera menu. Dotknięcia w innych miejscach nic nie robią, więc trzymaj telefon, jak ci wygodnie.</string>
+    <string name="buttons_skipped_why">Przyciski mogła zająć inna aplikacja lub funkcja ułatwień dostępu. Możesz skonfigurować je ponownie w Ustawienia → Czytanie.</string>
+    <string name="buttons_try_again">Spróbuj ponownie</string>
+    <string name="buttons_done">Gotowe</string>
+    <string name="buttons_picture">Telefon z przyciskami głośności, na ekranie strona %1$d</string>
+    <string name="intro_silence_title">Niech telefon milczy, gdy czytasz</string>
+    <string name="intro_silence_body">Na czas czytania aplikacja sama włącza tryb Nie przeszkadzać. Połączenia i budziki nadal dochodzą. Zamknij książkę, a wszystko wróci do normy.</string>
+    <string name="intro_silence_once">Android prosi o zgodę na to tylko raz.</string>
+    <string name="intro_silence_next_screen">Na następnym ekranie</string>
+    <string name="intro_silence_find">Znajdź na liście %1$s, włącz przełącznik i wróć tutaj.</string>
+    <string name="intro_silence_switch">Włącz przełącznik przy %1$s i wróć tutaj.</string>
+    <string name="intro_silence_denied">Dostęp nie jest jeszcze włączony, więc powiadomienia będą przychodzić podczas czytania.</string>
+    <string name="intro_silence_where">Włącz przełącznik przy %1$s. Na niektórych telefonach lista nazywa się „Dostęp do trybu Nie przeszkadzać” lub „Dostęp do trybów”.</string>
+    <string name="intro_silence_later">Możesz włączyć to później w Ustawieniach.</string>
+    <string name="intro_done_title">Wszystko gotowe</string>
+    <string name="intro_done_text">Gdy książka jest otwarta, telefon milczy. Aby wyjść z książki, przytrzymaj „%1$s” w menu.</string>
+    <string name="intro_add_book">Dodaj książkę</string>
+    <string name="intro_open_book">Otwórz książkę</string>
+    <string name="settings_buttons_setup">Skonfiguruj przyciski</string>
+    <string name="settings_buttons_setup_hint">Sprawdź je i wybierz, który przewraca do przodu</string>
+    <string name="settings_volume_keys_hint_up">Głośniej — dalej, ciszej — wstecz</string>
+</resources>

@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- लाइब्रेरी -->
+    <string name="library_continue">जारी रखें</string>
+    <string name="library_add_book">किताब जोड़ें</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown और TXT</string>
+    <string name="library_add_description">किताबें जोड़ें</string>
+    <string name="library_others">दूसरी किताबें</string>
+    <string name="library_settings">सेटिंग</string>
+    <string name="library_importing">किताब जोड़ी जा रही है…</string>
+    <string name="library_importing_many">किताबें जोड़ी जा रही हैं: %2$d में से %1$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">फ़ाइल नहीं है</string>
+
+    <string name="card_format">फ़ॉर्मैट</string>
+    <string name="card_size">साइज़</string>
+    <string name="card_added">जोड़ी गई</string>
+    <string name="card_delete">लाइब्रेरी से हटाएं</string>
+    <string name="card_close">बंद करें</string>
+    <string name="delete_title">किताब हटानी है?</string>
+    <string name="delete_text">“%1$s” और ऐप में रखी उसकी फ़ाइल की कॉपी हटा दी जाएगी। ओरिजनल फ़ाइल अपनी जगह पर ही रहेगी।</string>
+    <string name="delete_confirm">हटाएं</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="ok">ठीक है</string>
+    <string name="action_read">पढ़ें</string>
+
+    <string name="open_failed">फ़ाइल नहीं खुल सकी: यह फ़ॉर्मैट काम नहीं करता या फ़ाइल खराब है।</string>
+    <string name="import_failed_io">फ़ाइल पढ़ी नहीं जा सकी। अगर यह किसी दूसरे ऐप से आई है, तो इसे फ़ोन में सेव करें और “+” से जोड़ें।</string>
+    <string name="already_in_library">“%1$s” पहले से लाइब्रेरी में है।</string>
+    <string name="nothing_to_open">यहां खोलने के लिए कोई फ़ाइल नहीं है। किताब की फ़ाइल ही शेयर करें।</string>
+    <string name="book_missing">“%1$s” की फ़ाइल इस डिवाइस पर नहीं है। वही फ़ाइल फिर से जोड़ें, किताब उसी जगह से खुलेगी।</string>
+    <string name="open_failed_reading">किताब नहीं खुल सकी: फ़ाइल खराब है या अब पढ़ी नहीं जा सकती।</string>
+    <string name="reopen_failed">आपकी किताब दोबारा खोलते समय ऐप अचानक बंद हो गया। “पढ़ना” मोड बंद है; किताब लाइब्रेरी में है।</string>
+    <string name="page_failed">किताब का यह हिस्सा दिखाया नहीं जा सका। आप विषय-सूची से आगे पढ़ सकते हैं।</string>
+
+    <!-- अनुमति -->
+    <string name="permission_title">ताकि पढ़ते समय आपका फ़ोन शांत रहे</string>
+    <string name="permission_text">आपके पढ़ते समय ऐप “परेशान न करें” चालू कर देता है। कॉल और अलार्म फिर भी आते हैं। पढ़ना खत्म होने पर सब कुछ पहले जैसा हो जाता है। अगली स्क्रीन पर, इस ऐप के लिए स्विच चालू करें।</string>
+    <string name="permission_allow">अनुमति दें</string>
+    <string name="permission_skip">इसके बिना पढ़ें</string>
+
+    <!-- रस्में -->
+    <string name="ritual_silence_on">पढ़ना खत्म होने तक सूचनाएं बंद हैं</string>
+    <string name="ritual_silence_back">सूचनाएं फिर से चालू हैं</string>
+    <string name="ritual_silence_still_on">“%1$s” मोड शायद अब भी चालू है: ऐप के पास अब इसे बंद करने का ऐक्सेस नहीं है। आप इसे फटाफट सेटिंग में बंद कर सकते हैं।</string>
+    <string name="ritual_read_for">आपने %1$s पढ़ा</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d मिनट</item>
+        <item quantity="other">%d मिनट</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d घंटा</item>
+        <item quantity="other">%d घंटे</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- पेज -->
+    <string name="zone_back">पीछे</string>
+    <string name="zone_menu">मेन्यू</string>
+    <string name="zone_forward">आगे</string>
+    <string name="end_of_book">समाप्त</string>
+    <string name="battery_low">बैटरी कम है</string>
+    <string name="a11y_next_page">अगला पेज</string>
+    <string name="a11y_previous_page">पिछला पेज</string>
+
+    <!-- मेन्यू -->
+    <string name="menu_progress">%1$d%% पढ़ा गया</string>
+    <string name="menu_page_of">%2$d में से पेज %1$d</string>
+    <string name="menu_seek">किताब में जगह</string>
+    <string name="menu_back_to_page">पेज %1$d पर वापस जाएं</string>
+    <string name="menu_back_to_percent">%1$d%% पर वापस जाएं</string>
+    <string name="menu_contents">विषय-सूची</string>
+    <string name="menu_go_to">जाएं</string>
+    <string name="menu_no_contents">इस किताब में विषय-सूची नहीं है</string>
+    <string name="menu_bookmarks">बुकमार्क</string>
+    <string name="menu_search">खोजें</string>
+    <string name="search_hint">किताब में खोजें</string>
+    <string name="search_nothing">कुछ नहीं मिला</string>
+    <string name="menu_no_bookmarks">अभी कोई बुकमार्क नहीं है। मेन्यू में रिबन वाला बटन उस पेज को मार्क करता है जिस पर आप हैं।</string>
+    <string name="bookmark_add">इस पेज को बुकमार्क करें</string>
+    <string name="bookmark_remove_here">इस पेज से बुकमार्क हटाएं</string>
+    <string name="bookmark_remove">बुकमार्क हटाएं</string>
+    <string name="bookmark_page">पेज %1$d</string>
+    <string name="menu_appearance_short">अA</string>
+    <string name="menu_exit">बाहर निकलें</string>
+    <string name="menu_hold_hint">बाहर निकलने के लिए दबाकर रखें</string>
+    <string name="menu_hold_short">दबाकर रखें</string>
+    <string name="menu_back">मेन्यू पर वापस जाएं</string>
+
+    <string name="appearance_title">दिखावट</string>
+    <string name="appearance_tone">रंग</string>
+    <string name="appearance_font">फ़ॉन्ट</string>
+    <string name="appearance_size">साइज़</string>
+    <string name="appearance_margins">मार्जिन</string>
+    <string name="appearance_spacing">लाइन स्पेसिंग</string>
+    <string name="appearance_alignment">अलाइनमेंट</string>
+    <string name="alignment_left">बाईं ओर</string>
+    <string name="alignment_justified">दोनों ओर</string>
+    <string name="appearance_orientation">स्क्रीन</string>
+    <string name="orientation_portrait">पोर्ट्रेट</string>
+    <string name="orientation_landscape">लैंडस्केप, ऊपरी हिस्सा बाईं ओर</string>
+    <string name="orientation_reverse_portrait">पोर्ट्रेट, उल्टा</string>
+    <string name="orientation_reverse_landscape">लैंडस्केप, ऊपरी हिस्सा दाईं ओर</string>
+    <string name="appearance_brightness">चमक</string>
+    <string name="brightness_system">सिस्टम के हिसाब से</string>
+    <string name="size_smaller">छोटा टेक्स्ट</string>
+    <string name="size_larger">बड़ा टेक्स्ट</string>
+
+    <string name="tone_paper">कागज़</string>
+    <string name="tone_sepia">सीपिया</string>
+    <string name="tone_night">रात</string>
+    <string name="margins_narrow">कम</string>
+    <string name="margins_medium">मध्यम</string>
+    <string name="margins_wide">ज़्यादा</string>
+
+    <!-- सेटिंग -->
+    <string name="nav_back">वापस जाएं</string>
+    <string name="settings_title">सेटिंग</string>
+    <string name="settings_reading">पढ़ना</string>
+    <string name="settings_zones">टैप ज़ोन</string>
+    <string name="settings_zones_hint">पेज पलटने और मेन्यू खोलने के लिए कहां टैप करें, और स्क्रोल होने वाली किताब में कहां उंगली खींचें। पोर्ट्रेट और लैंडस्केप स्क्रीन के ज़ोन अलग-अलग हैं: बदलने के लिए किसी एक पर टैप करें।</string>
+    <string name="settings_zones_edit">बदलें</string>
+    <string name="settings_zones_upright">पोर्ट्रेट स्क्रीन</string>
+    <string name="settings_zones_sideways">लैंडस्केप स्क्रीन</string>
+    <string name="zones_add">ज़ोन जोड़ें</string>
+    <string name="zones_delete">ज़ोन मिटाएं</string>
+    <string name="zones_reset">डिफ़ॉल्ट ज़ोन वापस लाएं</string>
+    <string name="zones_turn">स्क्रीन घुमाएं</string>
+    <string name="zones_done">हो गया</string>
+    <string name="settings_volume_keys">वॉल्यूम बटन से पेज पलटें</string>
+    <string name="settings_volume_keys_hint">वॉल्यूम घटाने वाला बटन आगे ले जाता है, बढ़ाने वाला पीछे</string>
+    <string name="settings_keys_only">सिर्फ़ बटन</string>
+    <string name="settings_keys_only_hint">स्क्रीन टच पर कुछ नहीं करती। दोनों बटन एक साथ दबाने से मेन्यू खुलता है, पीछे जाने के जेस्चर से भी</string>
+    <string name="keys_only_hint_touch">टच बंद है</string>
+    <string name="keys_only_hint_menu">मेन्यू: दोनों वॉल्यूम बटन</string>
+    <string name="settings_swipe_turns">स्वाइप करके पेज पलटें</string>
+    <string name="settings_swipe_turns_hint">टैप ज़ोन के अलावा</string>
+    <string name="settings_orientation">स्क्रीन की दिशा</string>
+    <string name="settings_orientation_hint">फ़ोन घुमाने पर स्क्रीन नहीं घूमती। यह पढ़ते समय मेन्यू में, अA में भी है।</string>
+    <string name="settings_folders">किताबों के फ़ोल्डर</string>
+    <string name="settings_folders_hint">इन फ़ोल्डर में सेव की गई नई किताबें अपने-आप लाइब्रेरी में जुड़ जाती हैं।</string>
+    <string name="settings_folder_add">फ़ोल्डर कनेक्ट करें</string>
+    <string name="settings_folder_remove">%1$s को डिसकनेक्ट करें</string>
+    <string name="settings_silence">परेशान न करें</string>
+    <string name="settings_silence_granted">ऐक्सेस मिल गया है: पढ़ते समय सूचनाएं शांत रहती हैं। कॉल और अलार्म आते रहते हैं।</string>
+    <string name="settings_silence_denied">ऐक्सेस नहीं है: आप सूचनाओं के साथ पढ़ते हैं।</string>
+    <string name="settings_silence_open">सिस्टम सेटिंग खोलें</string>
+    <string name="settings_ask_on_entry">पढ़ने से पहले पूछें</string>
+    <string name="settings_ask_on_entry_hint">किताब खोलते समय अनुमति के बारे में बताएं</string>
+    <string name="settings_send_log">गड़बड़ियों का लॉग भेजें</string>
+    <string name="settings_send_log_hint">जब तक आप इसे नहीं भेजते, लॉग फ़ोन पर ही रहता है</string>
+    <string name="settings_about">ऐप के बारे में</string>
+    <string name="share_log_subject">%1$s: गड़बड़ियों का लॉग</string>
+    <string name="log_empty">गड़बड़ियों का लॉग खाली है।</string>
+
+    <string name="about_version">वर्शन %1$s</string>
+    <string name="about_offline">इंटरनेट के बिना काम करता है। न एनालिटिक्स, न विज्ञापन।</string>
+    <string name="about_fonts">फ़ॉन्ट</string>
+    <string name="about_libraries">लाइब्रेरी</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">मार्जिन काटें</string>
+    <string name="crop_auto">अपने-आप</string>
+    <string name="crop_manual">मैन्युअल</string>
+    <string name="crop_none">बंद</string>
+    <string name="appearance_fixed_mode">पढ़ना</string>
+    <string name="fixed_paged">पेज-दर-पेज</string>
+    <string name="fixed_continuous">लगातार</string>
+    <string name="about_app_license">ऐप का लाइसेंस</string>
+    <string name="about_source">फ़्री सॉफ़्टवेयर: आप इसे GNU AGPL 3.0 के तहत शेयर कर सकते हैं और बदल सकते हैं।</string>
+    <string name="crop_page">%2$d में से पेज %1$d</string>
+    <string name="crop_odd">विषम पेज</string>
+    <string name="crop_even">सम पेज</string>
+    <string name="crop_previous">इस तरफ़ का पिछला पेज</string>
+    <string name="crop_next">इस तरफ़ का अगला पेज</string>
+    <string name="appearance_columns">दो कॉलम</string>
+    <string name="columns_split">एक-एक कॉलम</string>
+    <string name="columns_whole">पूरा पेज</string>
+    <string name="fixed_scroll">स्क्रोल</string>
+    <string name="zone_scroll">स्क्रोल</string>
+    <string name="appearance_flow">पढ़ना</string>
+    <string name="flow_pages">पेज-दर-पेज</string>
+    <string name="flow_scroll">स्क्रोल</string>
+    <string name="zones_hint_select">किसी ज़ोन को चुनने के लिए उस पर टैप करें, फिर उसे या उसके कोनों को खींचें।</string>
+    <string name="zones_hint_last_menu">आखिरी मेन्यू ज़ोन नहीं हटेगा: इसके बिना किताब से बाहर नहीं निकला जा सकता।</string>
+    <string name="zones_hint_last_scroll">आखिरी स्क्रोल ज़ोन नहीं हटेगा: इसके बिना स्क्रोल होने वाली किताब आगे नहीं बढ़ सकती।</string>
+    <string name="zones_a11y_next">अगला ज़ोन चुनें</string>
+    <string name="zones_a11y_left">बाईं ओर ले जाएं</string>
+    <string name="zones_a11y_right">दाईं ओर ले जाएं</string>
+    <string name="zones_a11y_up">ऊपर ले जाएं</string>
+    <string name="zones_a11y_down">नीचे ले जाएं</string>
+    <string name="zones_a11y_larger">बड़ा करें</string>
+    <string name="zones_a11y_smaller">छोटा करें</string>
+    <string name="crop_hint">फ़्रेम के किनारों को वहां तक खींचें, जितना हिस्सा स्क्रीन पर रहना चाहिए।</string>
+    <string name="crop_a11y_smaller">हर तरफ़ से ज़्यादा काटें</string>
+    <string name="crop_a11y_larger">हर तरफ़ से कम काटें</string>
+    <string name="permission_denied">ऐक्सेस अब भी बंद है, इसलिए पढ़ते समय सूचनाएं आएंगी।</string>
+    <string name="permission_retry">फिर से कोशिश करें</string>
+    <string name="font_add">फ़ॉन्ट जोड़ें</string>
+    <string name="font_remove">%1$s हटाएं</string>
+    <string name="font_failed">यह ऐसी फ़ॉन्ट फ़ाइल नहीं है जिसे यह फ़ोन इस्तेमाल कर सके। TTF और OTF फ़ाइलें काम करती हैं।</string>
+    <string name="font_delete_title">फ़ॉन्ट हटाना है?</string>
+    <string name="font_delete_text">“%1$s” ऐप से हटा दिया जाएगा। जो किताबें इस फ़ॉन्ट में पढ़ी जा रही थीं, वे ऐप के अपने फ़ॉन्ट पर लौट आएंगी।</string>
+
+    <!-- पहली बार का परिचय -->
+    <string name="intro_skip">छोड़ें</string>
+    <string name="intro_next">आगे</string>
+    <string name="intro_step">%2$d में से चरण %1$d</string>
+    <string name="intro_title">पढ़ते समय आपका फ़ोन बस एक किताब है</string>
+    <string name="intro_text">किताब खोलें, और फ़ोन शांत हो जाता है। बंद करें, और वह फिर से फ़ोन बन जाता है।</string>
+    <string name="intro_silence_label">शांति।</string>
+    <string name="intro_silence_text">जब तक आप पढ़ना बंद नहीं करते, सूचनाएं शांत रहती हैं। कॉल और अलार्म फिर भी आते हैं।</string>
+    <string name="intro_page_label">बस पेज।</string>
+    <string name="intro_page_text">न घड़ी, न आइकॉन। स्क्रीन के निचले कोनों या वॉल्यूम बटन से पेज पलटें।</string>
+    <string name="intro_exit_label">निकलने के लिए दबाकर रखें।</string>
+    <string name="intro_exit_text">किताब बंद करने के लिए, मेन्यू में “%1$s” को दबाकर रखें।</string>
+    <string name="intro_no_nagging">न रिमाइंडर, न लक्ष्य, न विज्ञापन।</string>
+    <string name="buttons_title">वॉल्यूम बटन से पेज पलटें</string>
+    <string name="buttons_forward_text">आइए देखें कि वे इस फ़ोन पर काम करते हैं या नहीं। वह वॉल्यूम बटन दबाएं जिससे आप आगे जाना चाहते हैं।</string>
+    <string name="buttons_back_text">अब दूसरा बटन दबाएं: इससे पीछे जाएंगे।</string>
+    <string name="buttons_both_text">आखिर में, दोनों को एक साथ दबाएं। जब पेज सिर्फ़ बटन से चलता है, तब इससे मेन्यू खुलता है।</string>
+    <string name="buttons_same">यह वही बटन है। दूसरा बटन दबाएं।</string>
+    <string name="buttons_row_forward">आगे</string>
+    <string name="buttons_row_back">पीछे</string>
+    <string name="buttons_row_menu">मेन्यू</string>
+    <string name="buttons_press_forward">कोई बटन दबाएं…</string>
+    <string name="buttons_press_back">दूसरा बटन दबाएं…</string>
+    <string name="buttons_press_both">दोनों एक साथ दबाएं…</string>
+    <string name="buttons_later">इसके बाद</string>
+    <string name="buttons_volume_up">वॉल्यूम बढ़ाएं</string>
+    <string name="buttons_volume_down">वॉल्यूम घटाएं</string>
+    <string name="buttons_both">दोनों एक साथ</string>
+    <string name="buttons_menu_by_touch">बीच में टैप या पीछे जाने का जेस्चर</string>
+    <string name="buttons_skip">काम नहीं कर रहा? छोड़ें</string>
+    <string name="buttons_skip_both">दोनों एक साथ नहीं दब रहे? यह चरण छोड़ें</string>
+    <string name="buttons_ready_title">अब आप सिर्फ़ बटन से पढ़ सकते हैं</string>
+    <string name="buttons_ready_text">टच बंद करें, और स्क्रीन बस एक पेज बन जाती है, जैसे ई-रीडर पर। उस पर टैप करें या अंगूठा रखें: टेक्स्ट अपनी जगह पर रहता है।</string>
+    <string name="buttons_ready_where">सेटिंग → पढ़ना में “%1$s” चालू करें।</string>
+    <string name="buttons_work_title">वॉल्यूम बटन काम करते हैं</string>
+    <string name="buttons_work_text">ये हर किताब में पेज पलटेंगे। दोनों को एक साथ दबाने से कुछ नहीं हुआ, इसलिए मेन्यू बीच में टैप करने या पीछे जाने के जेस्चर से खुलेगा।</string>
+    <string name="buttons_skipped_title">तो टैप करके पेज पलटें</string>
+    <string name="buttons_skipped_text">स्क्रीन के दोनों निचले कोने पेज पलटते हैं, और बीच का हिस्सा मेन्यू खोलता है। बाकी जगह टैप करने से कुछ नहीं होता, इसलिए फ़ोन को जैसे चाहें पकड़ें।</string>
+    <string name="buttons_skipped_why">हो सकता है कोई दूसरा ऐप या सुलभता सुविधा इन बटन का इस्तेमाल कर रही हो। आप इन्हें सेटिंग → पढ़ना में फिर से सेट कर सकते हैं।</string>
+    <string name="buttons_try_again">फिर से कोशिश करें</string>
+    <string name="buttons_done">हो गया</string>
+    <string name="buttons_picture">वॉल्यूम बटन वाला फ़ोन, जिस पर पेज %1$d दिख रहा है</string>
+    <string name="intro_silence_title">पढ़ते समय फ़ोन को शांत रखें</string>
+    <string name="intro_silence_body">आपके पढ़ते समय ऐप खुद “परेशान न करें” चालू कर देता है। कॉल और अलार्म फिर भी आते हैं। किताब बंद करें, और सब पहले जैसा हो जाता है।</string>
+    <string name="intro_silence_once">इसके लिए Android को आपकी अनुमति चाहिए, सिर्फ़ एक बार।</string>
+    <string name="intro_silence_next_screen">अगली स्क्रीन पर</string>
+    <string name="intro_silence_find">सूची में %1$s ढूंढें, स्विच चालू करें, फिर यहां वापस आएं।</string>
+    <string name="intro_silence_switch">%1$s के लिए स्विच चालू करें, फिर यहां वापस आएं।</string>
+    <string name="intro_silence_denied">ऐक्सेस अभी चालू नहीं है, इसलिए पढ़ते समय सूचनाएं आती रहेंगी।</string>
+    <string name="intro_silence_where">%1$s के बगल वाला स्विच चालू करें। कुछ फ़ोन में इस सूची का नाम “परेशान न करें का ऐक्सेस” या “मोड का ऐक्सेस” होता है।</string>
+    <string name="intro_silence_later">आप इसे बाद में सेटिंग में चालू कर सकते हैं।</string>
+    <string name="intro_done_title">सब तैयार है</string>
+    <string name="intro_done_text">जब तक किताब खुली है, आपका फ़ोन शांत रहता है। किताब से बाहर निकलने के लिए, मेन्यू में “%1$s” को दबाकर रखें।</string>
+    <string name="intro_add_book">किताब जोड़ें</string>
+    <string name="intro_open_book">किताब खोलें</string>
+    <string name="settings_buttons_setup">बटन सेट करें</string>
+    <string name="settings_buttons_setup_hint">इन्हें जांचें और चुनें कि कौनसा बटन आगे ले जाए</string>
+    <string name="settings_volume_keys_hint_up">वॉल्यूम बढ़ाने वाला बटन आगे ले जाता है, घटाने वाला पीछे</string>
+</resources>

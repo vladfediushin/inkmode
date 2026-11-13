@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_mode_name">ಓದು</string>
+    <string name="reading_mode_trigger">ಪುಸ್ತಕ ತೆರೆದಿರುವಾಗ</string>
+</resources>

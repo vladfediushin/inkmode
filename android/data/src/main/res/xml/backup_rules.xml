@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Auto Backup on Android 10 and 11 (android:fullBackupContent). Settings and the library
+    database with positions are backed up; book files are not: they would eat the 25 MB quota,
+    and importing the same file again brings the book back with its position.
+    The reading session is not backed up either (core-mode's reading_mode, the app's
+    reader_session): restored on a new phone, it would open a book in the reading mode on the
+    first launch, without the user ever tapping Continue.
+-->
+<full-backup-content>
+    <exclude domain="file" path="books" />
+    <exclude domain="file" path="fonts" />
+    <!-- The single book of stage 1, moved into the library on the first start. -->
+    <exclude domain="file" path="book" />
+    <exclude domain="sharedpref" path="reading_mode.xml" />
+    <exclude domain="sharedpref" path="reader_session.xml" />
+</full-backup-content>

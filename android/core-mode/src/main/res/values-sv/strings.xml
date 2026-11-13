@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_mode_name">Läsning</string>
+    <string name="reading_mode_trigger">Medan en bok är öppen</string>
+</resources>

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Library -->
+    <string name="library_continue">متابعة</string>
+    <string name="library_add_book">إضافة كتاب</string>
+    <string name="library_formats_hint">EPUB،\u200F FB2،\u200F MOBI،\u200F AZW3،\u200F PDF،\u200F DjVu،\u200F DOC،\u200F DOCX،\u200F ODT،\u200F RTF،\u200F HTML،\u200F Markdown و TXT</string>
+    <string name="library_add_description">إضافة كتب</string>
+    <string name="library_others">كتب أخرى</string>
+    <string name="library_settings">الإعدادات</string>
+    <string name="library_importing">جارٍ إضافة الكتاب…</string>
+    <string name="library_importing_many">جارٍ إضافة الكتب: %1$d من %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">بلا ملف</string>
+
+    <string name="card_format">التنسيق</string>
+    <string name="card_size">الحجم</string>
+    <string name="card_added">تاريخ الإضافة</string>
+    <string name="card_delete">إزالة من المكتبة</string>
+    <string name="card_close">إغلاق</string>
+    <string name="delete_title">هل تريد إزالة الكتاب؟</string>
+    <string name="delete_text">ستتم إزالة «%1$s» ونسخة ملفه داخل التطبيق. يبقى الملف الأصلي في مكانه.</string>
+    <string name="delete_confirm">إزالة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="ok">حسنًا</string>
+    <string name="action_read">قراءة</string>
+
+    <string name="open_failed">تعذّر فتح الملف: التنسيق غير متوافق أو الملف تالف.</string>
+    <string name="import_failed_io">تعذّرت قراءة الملف. إذا كان من تطبيق آخر، فاحفظه على الهاتف ثم أضِفه باستخدام «+».</string>
+    <string name="already_in_library">الكتاب «%1$s» موجود في المكتبة بالفعل.</string>
+    <string name="nothing_to_open">لا يوجد هنا ملف يمكن فتحه. شارِك ملف الكتاب نفسه.</string>
+    <string name="book_missing">ملف «%1$s» غير موجود على هذا الجهاز. أضِف الملف نفسه مرة أخرى وسيعود الكتاب إلى الموضع نفسه.</string>
+    <string name="open_failed_reading">تعذّر فتح الكتاب: الملف تالف أو لم تعد قراءته ممكنة.</string>
+    <string name="reopen_failed">أُغلق التطبيق بشكل غير متوقع أثناء إعادة فتح كتابك. وضع القراءة متوقف، والكتاب في المكتبة.</string>
+    <string name="page_failed">تعذّر تنسيق هذا الجزء من الكتاب. يمكنك المتابعة من المحتويات.</string>
+
+    <!-- Permission explainer -->
+    <string name="permission_title">كي يبقى هاتفك هادئًا أثناء القراءة</string>
+    <string name="permission_text">أثناء القراءة، يفعّل التطبيق وضع «عدم الإزعاج». تظل المكالمات والمنبّهات تصل. عند الانتهاء، يعود كل شيء كما كان. في الشاشة التالية، فعّل مفتاح التبديل لهذا التطبيق.</string>
+    <string name="permission_allow">سماح</string>
+    <string name="permission_skip">القراءة بدونه</string>
+
+    <!-- Rituals -->
+    <string name="ritual_silence_on">الإشعارات متوقفة حتى تنتهي من القراءة</string>
+    <string name="ritual_silence_back">عادت الإشعارات</string>
+    <string name="ritual_silence_still_on">قد يكون وضع «%1$s» لا يزال مفعّلًا: لم يعد لدى التطبيق إذن لإيقافه. يمكنك إيقافه من الإعدادات السريعة.</string>
+    <string name="ritual_read_for">قرأت لمدة %1$s</string>
+    <!-- After «لمدة»: dual in the genitive; «one» and «two» spell the number out, as Arabic does -->
+    <plurals name="duration_minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتين</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="zero">%d ساعة</item>
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتين</item>
+        <item quantity="few">%d ساعات</item>
+        <item quantity="many">%d ساعة</item>
+        <item quantity="other">%d ساعة</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s و%2$s</string>
+
+    <!-- Page -->
+    <string name="zone_back">للخلف</string>
+    <string name="zone_menu">القائمة</string>
+    <string name="zone_forward">للأمام</string>
+    <string name="end_of_book">النهاية</string>
+    <string name="battery_low">البطارية منخفضة</string>
+    <string name="a11y_next_page">الصفحة التالية</string>
+    <string name="a11y_previous_page">الصفحة السابقة</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">تمت قراءة %1$d%%</string>
+    <string name="menu_page_of">صفحة %1$d من %2$d</string>
+    <string name="menu_seek">الموضع في الكتاب</string>
+    <string name="menu_back_to_page">العودة إلى الصفحة %1$d</string>
+    <string name="menu_back_to_percent">العودة إلى %1$d%%</string>
+    <string name="menu_contents">المحتويات</string>
+    <string name="menu_go_to">انتقال</string>
+    <string name="menu_no_contents">ليس لهذا الكتاب جدول محتويات</string>
+    <string name="menu_bookmarks">العلامات</string>
+    <string name="menu_search">بحث</string>
+    <string name="search_hint">ابحث في الكتاب</string>
+    <string name="search_nothing">لم يتم العثور على نتائج</string>
+    <string name="menu_no_bookmarks">لا توجد علامات بعد. زر الشريط في القائمة يضع علامة على الصفحة التي أنت فيها.</string>
+    <string name="bookmark_add">وضع علامة على هذه الصفحة</string>
+    <string name="bookmark_remove_here">إزالة العلامة من هذه الصفحة</string>
+    <string name="bookmark_remove">إزالة العلامة</string>
+    <string name="bookmark_page">صفحة %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">خروج</string>
+    <string name="menu_hold_hint">اضغط مطولًا للخروج</string>
+    <string name="menu_hold_short">اضغط مطولًا</string>
+    <string name="menu_back">العودة إلى القائمة</string>
+
+    <string name="appearance_title">المظهر</string>
+    <string name="appearance_tone">الألوان</string>
+    <string name="appearance_font">الخط</string>
+    <string name="appearance_size">الحجم</string>
+    <string name="appearance_margins">الهوامش</string>
+    <string name="appearance_spacing">التباعد</string>
+    <string name="appearance_alignment">المحاذاة</string>
+    <!-- Text is aligned to the start of the line (right for Arabic books, left for Latin ones) -->
+    <string name="alignment_left">عادية</string>
+    <string name="alignment_justified">ضبط</string>
+    <string name="appearance_orientation">الشاشة</string>
+    <string name="orientation_portrait">عمودي</string>
+    <string name="orientation_landscape">أفقي، الأعلى إلى اليسار</string>
+    <string name="orientation_reverse_portrait">عمودي، مقلوب</string>
+    <string name="orientation_reverse_landscape">أفقي، الأعلى إلى اليمين</string>
+    <string name="appearance_brightness">السطوع</string>
+    <string name="brightness_system">حسب النظام</string>
+    <string name="size_smaller">نص أصغر</string>
+    <string name="size_larger">نص أكبر</string>
+
+    <string name="tone_paper">ورق</string>
+    <string name="tone_sepia">سيبيا</string>
+    <string name="tone_night">ليل</string>
+    <string name="margins_narrow">ضيقة</string>
+    <string name="margins_medium">متوسطة</string>
+    <string name="margins_wide">واسعة</string>
+
+    <!-- Settings -->
+    <string name="nav_back">رجوع</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_reading">القراءة</string>
+    <string name="settings_zones">مناطق النقر</string>
+    <string name="settings_zones_hint">أين تنقر لتقليب الصفحات وفتح القائمة، وأين تسحب عندما يُقرأ الكتاب بالتمرير. للشاشة العمودية والأفقية مناطق خاصة بكل منهما: انقر على إحداهما لتغييرها.</string>
+    <string name="settings_zones_edit">تعديل</string>
+    <string name="settings_zones_upright">الشاشة العمودية</string>
+    <string name="settings_zones_sideways">الشاشة الأفقية</string>
+    <string name="zones_add">إضافة منطقة</string>
+    <string name="zones_delete">حذف المنطقة</string>
+    <string name="zones_reset">العودة إلى المناطق التلقائية</string>
+    <string name="zones_turn">تدوير الشاشة</string>
+    <string name="zones_done">تم</string>
+    <string name="settings_volume_keys">تقليب الصفحات بزرّي مستوى الصوت</string>
+    <string name="settings_volume_keys_hint">خفض مستوى الصوت للأمام، ورفعه للخلف</string>
+    <string name="settings_keys_only">الأزرار فقط</string>
+    <string name="settings_keys_only_hint">لا تستجيب الشاشة للمس. الضغط على الزرين معًا يفتح القائمة، وكذلك إيماءة الرجوع</string>
+    <string name="keys_only_hint_touch">اللمس متوقف</string>
+    <string name="keys_only_hint_menu">القائمة: زرّا الصوت معًا</string>
+    <string name="settings_swipe_turns">تقليب الصفحات بالتمرير السريع</string>
+    <string name="settings_swipe_turns_hint">إضافةً إلى مناطق النقر</string>
+    <string name="settings_orientation">اتجاه الشاشة</string>
+    <string name="settings_orientation_hint">تدوير الهاتف لا يدير الشاشة. الإعداد متاح أيضًا في قائمة القراءة، ضمن Aa.</string>
+    <string name="settings_folders">مجلدات الكتب</string>
+    <string name="settings_folders_hint">الكتب الجديدة المحفوظة في هذه المجلدات تنضم إلى المكتبة تلقائيًا.</string>
+    <string name="settings_folder_add">ربط مجلد</string>
+    <string name="settings_folder_remove">إلغاء ربط %1$s</string>
+    <string name="settings_silence">عدم الإزعاج</string>
+    <string name="settings_silence_granted">تم منح الإذن: تبقى الإشعارات صامتة أثناء القراءة. تصل المكالمات والمنبّهات.</string>
+    <string name="settings_silence_denied">لا يوجد إذن: تقرأ والإشعارات تصلك.</string>
+    <string name="settings_silence_open">فتح إعدادات النظام</string>
+    <string name="settings_ask_on_entry">السؤال قبل القراءة</string>
+    <string name="settings_ask_on_entry_hint">شرح الإذن عند فتح كتاب</string>
+    <string name="settings_send_log">إرسال سجل الأخطاء</string>
+    <string name="settings_send_log_hint">يبقى السجل على الهاتف ما لم ترسله</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="share_log_subject">سجل أخطاء %1$s</string>
+    <string name="log_empty">سجل الأخطاء فارغ.</string>
+
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="about_offline">يعمل دون اتصال بالإنترنت. بلا تحليلات ولا إعلانات.</string>
+    <string name="about_fonts">الخطوط</string>
+    <string name="about_libraries">المكتبات البرمجية</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">قص الهوامش</string>
+    <string name="crop_auto">تلقائي</string>
+    <string name="crop_manual">يدوي</string>
+    <string name="crop_none">بدون</string>
+    <string name="appearance_fixed_mode">القراءة</string>
+    <string name="fixed_paged">صفحة بصفحة</string>
+    <string name="fixed_continuous">متواصل</string>
+    <string name="about_app_license">ترخيص التطبيق</string>
+    <string name="about_source">برنامج حر: يمكنك مشاركته وتعديله وفق رخصة GNU AGPL 3.0.</string>
+    <string name="crop_page">صفحة %1$d من %2$d</string>
+    <string name="crop_odd">الصفحات الفردية</string>
+    <string name="crop_even">الصفحات الزوجية</string>
+    <string name="crop_previous">الصفحة السابقة من هذا الجانب</string>
+    <string name="crop_next">الصفحة التالية من هذا الجانب</string>
+    <string name="appearance_columns">عمودان</string>
+    <string name="columns_split">عمودًا بعمود</string>
+    <string name="columns_whole">الصفحة كاملة</string>
+    <string name="fixed_scroll">تمرير</string>
+    <string name="zone_scroll">تمرير</string>
+    <string name="appearance_flow">القراءة</string>
+    <string name="flow_pages">صفحة بصفحة</string>
+    <string name="flow_scroll">تمرير</string>
+    <string name="zones_hint_select">انقر على منطقة لاختيارها، ثم اسحبها أو اسحب زواياها.</string>
+    <string name="zones_hint_last_menu">تبقى آخر منطقة للقائمة: فبدونها لا يمكن الخروج من الكتاب.</string>
+    <string name="zones_hint_last_scroll">تبقى آخر منطقة للتمرير: فبدونها لا يمكن تحريك كتاب يُقرأ بالتمرير.</string>
+    <string name="zones_a11y_next">اختيار المنطقة التالية</string>
+    <string name="zones_a11y_left">نقل لليسار</string>
+    <string name="zones_a11y_right">نقل لليمين</string>
+    <string name="zones_a11y_up">نقل للأعلى</string>
+    <string name="zones_a11y_down">نقل للأسفل</string>
+    <string name="zones_a11y_larger">تكبير</string>
+    <string name="zones_a11y_smaller">تصغير</string>
+    <string name="crop_hint">اسحب حواف الإطار إلى ما يجب أن يبقى على الشاشة.</string>
+    <string name="crop_a11y_smaller">قص المزيد من كل الجوانب</string>
+    <string name="crop_a11y_larger">قص أقل من كل الجوانب</string>
+    <string name="permission_denied">الإذن لا يزال متوقفًا، لذا ستصلك الإشعارات أثناء القراءة.</string>
+    <string name="permission_retry">إعادة المحاولة</string>
+    <string name="font_add">إضافة خط</string>
+    <string name="font_remove">إزالة %1$s</string>
+    <string name="font_failed">هذا ليس ملف خط يمكن لهذا الهاتف استخدامه. تعمل ملفات TTF و OTF.</string>
+    <string name="font_delete_title">هل تريد إزالة الخط؟</string>
+    <string name="font_delete_text">ستتم إزالة «%1$s» من التطبيق. الكتب التي تُقرأ به ستعود إلى الخط المضمّن.</string>
+
+    <!-- First-run intro -->
+    <string name="intro_skip">تخطي</string>
+    <string name="intro_next">التالي</string>
+    <string name="intro_step">الخطوة %1$d من %2$d</string>
+    <string name="intro_title">أثناء القراءة، هاتفك مجرد كتاب</string>
+    <string name="intro_text">افتح كتابًا فيهدأ هاتفك. أغلقه فيعود هاتفًا من جديد.</string>
+    <string name="intro_silence_label">هدوء.</string>
+    <string name="intro_silence_text">تبقى الإشعارات صامتة حتى تتوقف عن القراءة. تظل المكالمات والمنبّهات تصل.</string>
+    <string name="intro_page_label">الصفحة فقط.</string>
+    <string name="intro_page_text">بلا ساعة ولا رموز. قلّب الصفحات بالزاويتين السفليتين للشاشة أو بزرّي مستوى الصوت.</string>
+    <string name="intro_exit_label">اضغط مطولًا للخروج.</string>
+    <string name="intro_exit_text">لإغلاق الكتاب، اضغط مطولًا على «%1$s» في القائمة.</string>
+    <string name="intro_no_nagging">بلا تذكيرات ولا أهداف ولا إعلانات.</string>
+    <string name="buttons_title">قلّب الصفحات بزرّي مستوى الصوت</string>
+    <string name="buttons_forward_text">لنتحقق من أنهما يعملان على هذا الهاتف. اضغط زر الصوت الذي تريد استخدامه للتقدّم.</string>
+    <string name="buttons_back_text">الآن اضغط الزر الآخر: سيعود للخلف.</string>
+    <string name="buttons_both_text">أخيرًا، اضغط الزرين معًا. عندما لا تستجيب الصفحة إلا للأزرار، يفتح ذلك القائمة.</string>
+    <string name="buttons_same">هذا هو الزر نفسه. اضغط الزر الآخر.</string>
+    <string name="buttons_row_forward">للأمام</string>
+    <string name="buttons_row_back">للخلف</string>
+    <string name="buttons_row_menu">القائمة</string>
+    <string name="buttons_press_forward">اضغط زرًا…</string>
+    <string name="buttons_press_back">اضغط الزر الآخر…</string>
+    <string name="buttons_press_both">اضغط الزرين معًا…</string>
+    <string name="buttons_later">لاحقًا</string>
+    <string name="buttons_volume_up">رفع مستوى الصوت</string>
+    <string name="buttons_volume_down">خفض مستوى الصوت</string>
+    <string name="buttons_both">الاثنان معًا</string>
+    <string name="buttons_menu_by_touch">النقر في المنتصف أو إيماءة الرجوع</string>
+    <string name="buttons_skip">لا يعمل؟ تخطي</string>
+    <string name="buttons_skip_both">لا يمكنك ضغطهما معًا؟ تخطي هذه الخطوة</string>
+    <string name="buttons_ready_title">أنت جاهز للقراءة بالأزرار فقط</string>
+    <string name="buttons_ready_text">أوقف اللمس، فتصبح الشاشة مجرد صفحة، كما في القارئ الإلكتروني. انقر عليها أو أرح إبهامك عليها: يبقى النص في مكانه.</string>
+    <string name="buttons_ready_where">فعّل «%1$s» في الإعدادات ← القراءة.</string>
+    <string name="buttons_work_title">زرّا مستوى الصوت يعملان</string>
+    <string name="buttons_work_text">سيقلّبان الصفحات في كل كتاب. لم ينجح الضغط عليهما معًا، لذا تُفتح القائمة بالنقر في المنتصف أو بإيماءة الرجوع.</string>
+    <string name="buttons_skipped_title">إذن قلّب الصفحات بالنقر</string>
+    <string name="buttons_skipped_text">الزاويتان السفليتان للشاشة تقلّبان الصفحة، والمنتصف يفتح القائمة. النقر في أي مكان آخر لا يفعل شيئًا، فأمسك هاتفك كما تشاء.</string>
+    <string name="buttons_skipped_why">ربما يستخدم تطبيق آخر أو إحدى ميزات تسهيل الاستخدام هذين الزرين. يمكنك إعدادهما من جديد في الإعدادات ← القراءة.</string>
+    <string name="buttons_try_again">إعادة المحاولة</string>
+    <string name="buttons_done">تم</string>
+    <string name="buttons_picture">هاتف بزرّي مستوى الصوت، تظهر عليه الصفحة %1$d</string>
+    <string name="intro_silence_title">أبقِ هاتفك هادئًا أثناء القراءة</string>
+    <string name="intro_silence_body">أثناء القراءة، يفعّل التطبيق وضع «عدم الإزعاج» نيابةً عنك. تظل المكالمات والمنبّهات تصل. أغلق الكتاب ويعود كل شيء كما كان.</string>
+    <string name="intro_silence_once">يحتاج Android إلى إذنك لذلك، مرة واحدة فقط.</string>
+    <string name="intro_silence_next_screen">في الشاشة التالية</string>
+    <string name="intro_silence_find">ابحث عن %1$s في القائمة، وفعّل المفتاح، ثم عُد إلى هنا.</string>
+    <string name="intro_silence_switch">فعّل المفتاح بجانب %1$s، ثم عُد إلى هنا.</string>
+    <string name="intro_silence_denied">الإذن غير مفعّل بعد، لذا ستظل الإشعارات تصلك أثناء القراءة.</string>
+    <string name="intro_silence_where">فعّل المفتاح بجانب %1$s. في بعض الهواتف تُسمّى القائمة «الوصول إلى ميزة عدم الإزعاج» أو «الوصول إلى الأوضاع».</string>
+    <string name="intro_silence_later">يمكنك تفعيله لاحقًا من الإعدادات.</string>
+    <string name="intro_done_title">كل شيء جاهز</string>
+    <string name="intro_done_text">عندما يكون الكتاب مفتوحًا، يبقى هاتفك هادئًا. للخروج من الكتاب، اضغط مطولًا على «%1$s» في القائمة.</string>
+    <string name="intro_add_book">إضافة كتاب</string>
+    <string name="intro_open_book">فتح الكتاب</string>
+    <string name="settings_buttons_setup">إعداد الأزرار</string>
+    <string name="settings_buttons_setup_hint">التحقق منها واختيار الزر الذي يقلّب للأمام</string>
+    <string name="settings_volume_keys_hint_up">رفع مستوى الصوت للأمام، وخفضه للخلف</string>
+</resources>

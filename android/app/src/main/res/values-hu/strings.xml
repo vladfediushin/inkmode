@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Könyvtár -->
+    <string name="library_continue">Folytatás</string>
+    <string name="library_add_book">Könyv hozzáadása</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown és TXT</string>
+    <string name="library_add_description">Könyvek hozzáadása</string>
+    <string name="library_others">További könyvek</string>
+    <string name="library_settings">Beállítások</string>
+    <string name="library_importing">Könyv hozzáadása…</string>
+    <string name="library_importing_many">Könyvek hozzáadása: %1$d / %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">nincs fájl</string>
+
+    <string name="card_format">Formátum</string>
+    <string name="card_size">Méret</string>
+    <string name="card_added">Hozzáadva</string>
+    <string name="card_delete">Eltávolítás a könyvtárból</string>
+    <string name="card_close">Bezárás</string>
+    <string name="delete_title">Eltávolítja a könyvet?</string>
+    <string name="delete_text">A(z) „%1$s” és fájljának az alkalmazáson belüli másolata el lesz távolítva. Az eredeti fájl a helyén marad.</string>
+    <string name="delete_confirm">Eltávolítás</string>
+    <string name="cancel">Mégse</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Olvasás</string>
+
+    <string name="open_failed">A fájlt nem sikerült megnyitni: a formátum nem támogatott, vagy a fájl sérült.</string>
+    <string name="import_failed_io">A fájlt nem sikerült beolvasni. Ha másik alkalmazásból érkezett, mentse a telefonra, és adja hozzá a „+” gombbal.</string>
+    <string name="already_in_library">A(z) „%1$s” már a könyvtárban van.</string>
+    <string name="nothing_to_open">Itt nincs megnyitható fájl. Magát a könyvfájlt ossza meg.</string>
+    <string name="book_missing">A(z) „%1$s” fájlja nincs ezen az eszközön. Adja hozzá újra ugyanazt a fájlt, és a könyv ugyanarra a helyre tér vissza.</string>
+    <string name="open_failed_reading">A könyvet nem sikerült megnyitni: a fájl sérült, vagy már nem olvasható.</string>
+    <string name="reopen_failed">Az alkalmazás váratlanul bezárult a könyv újranyitása közben. Az olvasási mód ki van kapcsolva, a könyv a könyvtárban van.</string>
+    <string name="page_failed">A könyv ezt a részét nem sikerült megjeleníteni. A tartalomjegyzékből folytathatja.</string>
+
+    <!-- Az engedély magyarázata -->
+    <string name="permission_title">Hogy a telefon csendben maradjon olvasás közben</string>
+    <string name="permission_text">Olvasás idejére az alkalmazás bekapcsolja a Ne zavarjanak módot. A hívások és az ébresztések átjönnek. Ha befejezi, minden visszaáll a régi állapotba. A következő képernyőn kapcsolja be a kapcsolót ennél az alkalmazásnál.</string>
+    <string name="permission_allow">Engedélyezés</string>
+    <string name="permission_skip">Olvasás nélküle</string>
+
+    <!-- Rituálék -->
+    <string name="ritual_silence_on">Az értesítések az olvasás végéig ki vannak kapcsolva</string>
+    <string name="ritual_silence_back">Az értesítések újra be vannak kapcsolva</string>
+    <string name="ritual_silence_still_on">A(z) „%1$s” mód még be lehet kapcsolva: az alkalmazásnak már nincs hozzáférése a kikapcsolásához. A gyorsbeállításokban kikapcsolhatja.</string>
+    <string name="ritual_read_for">Ennyit olvasott: %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d perc</item>
+        <item quantity="other">%d perc</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d óra</item>
+        <item quantity="other">%d óra</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Oldal -->
+    <string name="zone_back">Vissza</string>
+    <string name="zone_menu">Menü</string>
+    <string name="zone_forward">Előre</string>
+    <string name="end_of_book">Vége</string>
+    <string name="battery_low">Alacsony akkumulátorszint</string>
+    <string name="a11y_next_page">Következő oldal</string>
+    <string name="a11y_previous_page">Előző oldal</string>
+
+    <!-- Menü -->
+    <string name="menu_progress">Elolvasva: %1$d%%</string>
+    <string name="menu_page_of">%1$d. oldal / %2$d</string>
+    <string name="menu_seek">Hely a könyvben</string>
+    <string name="menu_back_to_page">Vissza a(z) %1$d. oldalra</string>
+    <string name="menu_back_to_percent">Vissza ide: %1$d%%</string>
+    <string name="menu_contents">Tartalom</string>
+    <string name="menu_go_to">Ugrás</string>
+    <string name="menu_no_contents">Ennek a könyvnek nincs tartalomjegyzéke</string>
+    <string name="menu_bookmarks">Könyvjelzők</string>
+    <string name="menu_search">Keresés</string>
+    <string name="search_hint">Keresés a könyvben</string>
+    <string name="search_nothing">Nincs találat</string>
+    <string name="menu_no_bookmarks">Még nincs könyvjelző. A menü szalagos gombja megjelöli az oldalt, amelyen éppen jár.</string>
+    <string name="bookmark_add">Könyvjelző erre az oldalra</string>
+    <string name="bookmark_remove_here">Könyvjelző eltávolítása erről az oldalról</string>
+    <string name="bookmark_remove">Könyvjelző eltávolítása</string>
+    <string name="bookmark_page">%1$d. oldal</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Kilépés</string>
+    <string name="menu_hold_hint">Tartsa nyomva a kilépéshez</string>
+    <string name="menu_hold_short">nyomva</string>
+    <string name="menu_back">Vissza a menübe</string>
+
+    <string name="appearance_title">Megjelenés</string>
+    <string name="appearance_tone">Árnyalat</string>
+    <string name="appearance_font">Betűtípus</string>
+    <string name="appearance_size">Méret</string>
+    <string name="appearance_margins">Margók</string>
+    <string name="appearance_spacing">Sortávolság</string>
+    <string name="appearance_alignment">Igazítás</string>
+    <string name="alignment_left">Balra</string>
+    <string name="alignment_justified">Sorkizárt</string>
+    <string name="appearance_orientation">Képernyő</string>
+    <string name="orientation_portrait">Álló</string>
+    <string name="orientation_landscape">Fekvő, teteje balra</string>
+    <string name="orientation_reverse_portrait">Álló, fejjel lefelé</string>
+    <string name="orientation_reverse_landscape">Fekvő, teteje jobbra</string>
+    <string name="appearance_brightness">Fényerő</string>
+    <string name="brightness_system">Mint a rendszerben</string>
+    <string name="size_smaller">Kisebb szöveg</string>
+    <string name="size_larger">Nagyobb szöveg</string>
+
+    <string name="tone_paper">Papír</string>
+    <string name="tone_sepia">Szépia</string>
+    <string name="tone_night">Éjszaka</string>
+    <string name="margins_narrow">Keskeny</string>
+    <string name="margins_medium">Közepes</string>
+    <string name="margins_wide">Széles</string>
+
+    <!-- Beállítások -->
+    <string name="nav_back">Vissza</string>
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_reading">Olvasás</string>
+    <string name="settings_zones">Koppintási zónák</string>
+    <string name="settings_zones_hint">Hová koppintson a lapozáshoz és a menü megnyitásához, és hol húzza az ujját, ha a könyv görgethető. Az álló és a fekvő képernyőnek külön van: koppintson arra, amelyiket módosítani szeretné.</string>
+    <string name="settings_zones_edit">Módosítás</string>
+    <string name="settings_zones_upright">Álló képernyő</string>
+    <string name="settings_zones_sideways">Fekvő képernyő</string>
+    <string name="zones_add">Zóna hozzáadása</string>
+    <string name="zones_delete">Zóna törlése</string>
+    <string name="zones_reset">Alapértelmezett zónák visszaállítása</string>
+    <string name="zones_turn">Képernyő elforgatása</string>
+    <string name="zones_done">Kész</string>
+    <string name="settings_volume_keys">Lapozás a hangerőgombokkal</string>
+    <string name="settings_volume_keys_hint">A hangerő csökkentése előre lapoz, a növelése vissza</string>
+    <string name="settings_keys_only">Csak gombok</string>
+    <string name="settings_keys_only_hint">A képernyő nem reagál az érintésre. A menüt a két gomb együtt vagy a vissza kézmozdulat nyitja meg</string>
+    <string name="keys_only_hint_touch">Az érintés ki van kapcsolva</string>
+    <string name="keys_only_hint_menu">Menü: mindkét hangerőgomb</string>
+    <string name="settings_swipe_turns">Lapozás elhúzással</string>
+    <string name="settings_swipe_turns_hint">A koppintási zónák mellett</string>
+    <string name="settings_orientation">Képernyő tájolása</string>
+    <string name="settings_orientation_hint">A telefon elforgatása nem forgatja el a képernyőt. Ugyanez az olvasási menüben is megtalálható, az Aa alatt.</string>
+    <string name="settings_folders">Könyvmappák</string>
+    <string name="settings_folders_hint">Az ezekbe a mappákba mentett új könyvek maguktól bekerülnek a könyvtárba.</string>
+    <string name="settings_folder_add">Mappa csatlakoztatása</string>
+    <string name="settings_folder_remove">%1$s leválasztása</string>
+    <string name="settings_silence">Ne zavarjanak</string>
+    <string name="settings_silence_granted">A hozzáférés megvan: olvasás közben az értesítések hangtalanok. A hívások és az ébresztések átjönnek.</string>
+    <string name="settings_silence_denied">Nincs hozzáférés: értesítésekkel olvas.</string>
+    <string name="settings_silence_open">Rendszerbeállítások megnyitása</string>
+    <string name="settings_ask_on_entry">Rákérdezés olvasás előtt</string>
+    <string name="settings_ask_on_entry_hint">Könyv megnyitásakor megmagyarázza, miért kell az engedély</string>
+    <string name="settings_send_log">Hibanapló küldése</string>
+    <string name="settings_send_log_hint">A napló a telefonon marad, amíg el nem küldi</string>
+    <string name="settings_about">Névjegy</string>
+    <string name="share_log_subject">%1$s hibanaplója</string>
+    <string name="log_empty">A hibanapló üres.</string>
+
+    <string name="about_version">%1$s verzió</string>
+    <string name="about_offline">Internet nélkül is működik. Elemzés és reklám nélkül.</string>
+    <string name="about_fonts">Betűtípusok</string>
+    <string name="about_libraries">Könyvtárak</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Margók levágása</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Kézi</string>
+    <string name="crop_none">Nincs</string>
+    <string name="appearance_fixed_mode">Olvasás</string>
+    <string name="fixed_paged">Oldalanként</string>
+    <string name="fixed_continuous">Folyamatos</string>
+    <string name="about_app_license">Az alkalmazás licence</string>
+    <string name="about_source">Szabad szoftver: a GNU AGPL 3.0 szerint terjesztheti és módosíthatja.</string>
+    <string name="crop_page">%1$d. oldal / %2$d</string>
+    <string name="crop_odd">Páratlan oldalak</string>
+    <string name="crop_even">Páros oldalak</string>
+    <string name="crop_previous">E csoport előző oldala</string>
+    <string name="crop_next">E csoport következő oldala</string>
+    <string name="appearance_columns">Két oszlop</string>
+    <string name="columns_split">Oszloponként</string>
+    <string name="columns_whole">Teljes oldal</string>
+    <string name="fixed_scroll">Görgetéssel</string>
+    <string name="zone_scroll">Görgetés</string>
+    <string name="appearance_flow">Olvasás</string>
+    <string name="flow_pages">Oldalanként</string>
+    <string name="flow_scroll">Görgetéssel</string>
+    <string name="zones_hint_select">Koppintson egy zónára a kijelöléséhez, majd húzza a zónát vagy a sarkait.</string>
+    <string name="zones_hint_last_menu">Az utolsó menüzóna megmarad: nélküle nem lehetne kilépni a könyvből.</string>
+    <string name="zones_hint_last_scroll">Az utolsó görgetési zóna megmarad: nélküle a könyv nem görgethető.</string>
+    <string name="zones_a11y_next">Következő zóna kiválasztása</string>
+    <string name="zones_a11y_left">Mozgatás balra</string>
+    <string name="zones_a11y_right">Mozgatás jobbra</string>
+    <string name="zones_a11y_up">Mozgatás felfelé</string>
+    <string name="zones_a11y_down">Mozgatás lefelé</string>
+    <string name="zones_a11y_larger">Nagyítás</string>
+    <string name="zones_a11y_smaller">Kicsinyítés</string>
+    <string name="crop_hint">Húzza a keret széleit oda, ahol a képernyőn maradó rész végződik.</string>
+    <string name="crop_a11y_smaller">Több levágása minden oldalon</string>
+    <string name="crop_a11y_larger">Kevesebb levágása minden oldalon</string>
+    <string name="permission_denied">A hozzáférés még mindig ki van kapcsolva, ezért olvasás közben jönni fognak az értesítések.</string>
+    <string name="permission_retry">Újra</string>
+    <string name="font_add">Betűtípus hozzáadása</string>
+    <string name="font_remove">%1$s eltávolítása</string>
+    <string name="font_failed">Ez nem olyan betűtípusfájl, amelyet a telefon használni tud. A TTF és OTF fájlok működnek.</string>
+    <string name="font_delete_title">Eltávolítja a betűtípust?</string>
+    <string name="font_delete_text">A(z) „%1$s” el lesz távolítva az alkalmazásból. Az ezzel olvasott könyvek visszaállnak a beépített betűtípusra.</string>
+
+    <!-- Bevezető az első indításkor -->
+    <string name="intro_skip">Kihagyás</string>
+    <string name="intro_next">Tovább</string>
+    <string name="intro_step">%1$d. lépés / %2$d</string>
+    <string name="intro_title">Amíg olvas, a telefon csak egy könyv</string>
+    <string name="intro_text">Megnyit egy könyvet, és a telefon elcsendesedik. Bezárja, és újra telefon.</string>
+    <string name="intro_silence_label">Csend.</string>
+    <string name="intro_silence_text">Az értesítések némák, amíg abba nem hagyja az olvasást. A hívások és az ébresztések átjönnek.</string>
+    <string name="intro_page_label">Csak az oldal.</string>
+    <string name="intro_page_text">Nincs óra, nincsenek ikonok. Lapozni a képernyő alsó sarkaival vagy a hangerőgombokkal lehet.</string>
+    <string name="intro_exit_label">Kilépés nyomva tartással.</string>
+    <string name="intro_exit_text">A könyv bezárásához tartsa nyomva a „%1$s” gombot a menüben.</string>
+    <string name="intro_no_nagging">Nincsenek emlékeztetők, célok és reklámok.</string>
+    <string name="buttons_title">Lapozás a hangerőgombokkal</string>
+    <string name="buttons_forward_text">Ellenőrizzük, hogy működnek-e ezen a telefonon. Nyomja meg azt a hangerőgombot, amellyel előre szeretne lapozni.</string>
+    <string name="buttons_back_text">Most nyomja meg a másikat: az vissza fog lapozni.</string>
+    <string name="buttons_both_text">Végül nyomja meg mindkettőt egyszerre. Ha az oldal csak a gombokra reagál, így nyílik meg a menü.</string>
+    <string name="buttons_same">Ez ugyanaz a gomb. Nyomja meg a másikat.</string>
+    <string name="buttons_row_forward">Előre</string>
+    <string name="buttons_row_back">Vissza</string>
+    <string name="buttons_row_menu">Menü</string>
+    <string name="buttons_press_forward">nyomjon meg egy gombot…</string>
+    <string name="buttons_press_back">nyomja meg a másikat…</string>
+    <string name="buttons_press_both">nyomja meg mindkettőt…</string>
+    <string name="buttons_later">következik</string>
+    <string name="buttons_volume_up">hangerő fel</string>
+    <string name="buttons_volume_down">hangerő le</string>
+    <string name="buttons_both">mindkettő együtt</string>
+    <string name="buttons_menu_by_touch">koppintás középre vagy vissza kézmozdulat</string>
+    <string name="buttons_skip">Nem megy? Kihagyás</string>
+    <string name="buttons_skip_both">Nem nyomhatja meg mindkettőt? Lépés kihagyása</string>
+    <string name="buttons_ready_title">Olvashat csak a gombokkal</string>
+    <string name="buttons_ready_text">Kapcsolja ki az érintést, és a képernyő csak egy oldal lesz, mint az e-könyv-olvasókon. Koppinthat rá, vagy ráteheti a hüvelykujját: a szöveg nem mozdul.</string>
+    <string name="buttons_ready_where">Bekapcsolás: Beállítások → Olvasás → „%1$s”.</string>
+    <string name="buttons_work_title">A hangerőgombok működnek</string>
+    <string name="buttons_work_text">Minden könyvben lapozni fognak. A kettő együtt nem működött, ezért a menü a középre koppintással vagy a vissza kézmozdulattal nyílik meg.</string>
+    <string name="buttons_skipped_title">Akkor lapozzon koppintással</string>
+    <string name="buttons_skipped_text">A képernyő két alsó sarka lapoz, középen nyílik a menü. Máshol a koppintás nem csinál semmit, így úgy tarthatja a telefont, ahogy kényelmes.</string>
+    <string name="buttons_skipped_why">A gombokat használhatja másik alkalmazás vagy kisegítő funkció. Újra beállíthatja őket: Beállítások → Olvasás.</string>
+    <string name="buttons_try_again">Újra</string>
+    <string name="buttons_done">Kész</string>
+    <string name="buttons_picture">Telefon hangerőgombokkal, a(z) %1$d. oldallal</string>
+    <string name="intro_silence_title">Tartsa csendben a telefont olvasás közben</string>
+    <string name="intro_silence_body">Olvasás idejére az alkalmazás bekapcsolja Önnek a Ne zavarjanak módot. A hívások és az ébresztések átjönnek. Ha bezárja a könyvet, minden visszaáll a régi állapotba.</string>
+    <string name="intro_silence_once">Az Androidnak ehhez engedély kell, csak egyszer.</string>
+    <string name="intro_silence_next_screen">A következő képernyőn</string>
+    <string name="intro_silence_find">Keresse meg a listában: %1$s, kapcsolja be a kapcsolót, majd térjen vissza ide.</string>
+    <string name="intro_silence_switch">Kapcsolja be a kapcsolót ennél: %1$s, majd térjen vissza ide.</string>
+    <string name="intro_silence_denied">A hozzáférés még nincs bekapcsolva, ezért olvasás közben továbbra is jönni fognak az értesítések.</string>
+    <string name="intro_silence_where">Kapcsolja be a kapcsolót ennél: %1$s. Egyes telefonokon a lista neve „Hozzáférés a Ne zavarjanak módhoz” vagy „Hozzáférés a módokhoz”.</string>
+    <string name="intro_silence_later">Később a Beállításokban bekapcsolhatja.</string>
+    <string name="intro_done_title">Minden kész</string>
+    <string name="intro_done_text">Amíg egy könyv meg van nyitva, a telefon csendben marad. A könyvből való kilépéshez tartsa nyomva a „%1$s” gombot a menüben.</string>
+    <string name="intro_add_book">Könyv hozzáadása</string>
+    <string name="intro_open_book">Könyv megnyitása</string>
+    <string name="settings_buttons_setup">Gombok beállítása</string>
+    <string name="settings_buttons_setup_hint">Ellenőrzés, és kiválasztás, melyik lapoz előre</string>
+    <string name="settings_volume_keys_hint_up">A hangerő növelése előre lapoz, a csökkentése vissza</string>
+</resources>

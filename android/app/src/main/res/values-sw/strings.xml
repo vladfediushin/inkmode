@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Maktaba -->
+    <string name="library_continue">Endelea</string>
+    <string name="library_add_book">Ongeza kitabu</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown na TXT</string>
+    <string name="library_add_description">Ongeza vitabu</string>
+    <string name="library_others">Vitabu vingine</string>
+    <string name="library_settings">Mipangilio</string>
+    <string name="library_importing">Inaongeza kitabu…</string>
+    <string name="library_importing_many">Inaongeza vitabu: %1$d kati ya %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">hakuna faili</string>
+
+    <string name="card_format">Umbizo</string>
+    <string name="card_size">Ukubwa</string>
+    <string name="card_added">Kimeongezwa</string>
+    <string name="card_delete">Ondoa kwenye maktaba</string>
+    <string name="card_close">Funga</string>
+    <string name="delete_title">Ungependa kuondoa kitabu?</string>
+    <string name="delete_text">“%1$s” na nakala ya faili yake ndani ya programu vitaondolewa. Faili asili itabaki ilipo.</string>
+    <string name="delete_confirm">Ondoa</string>
+    <string name="cancel">Ghairi</string>
+    <string name="ok">Sawa</string>
+    <string name="action_read">Soma</string>
+
+    <string name="open_failed">Imeshindwa kufungua faili: umbizo halitumiki au faili imeharibika.</string>
+    <string name="import_failed_io">Imeshindwa kusoma faili. Ikiwa imetoka kwenye programu nyingine, ihifadhi kwenye simu kisha uiongeze kwa “+”.</string>
+    <string name="already_in_library">“%1$s” tayari kipo kwenye maktaba.</string>
+    <string name="nothing_to_open">Hakuna faili hapa ya kufungua. Shiriki faili ya kitabu yenyewe.</string>
+    <string name="book_missing">Faili ya “%1$s” haipo kwenye kifaa hiki. Ongeza faili ile ile tena na kitabu kitarudi mahali kilipokuwa.</string>
+    <string name="open_failed_reading">Imeshindwa kufungua kitabu: faili imeharibika au haisomeki tena.</string>
+    <string name="reopen_failed">Programu ilifungwa ghafla wakati wa kufungua tena kitabu chako. Hali ya kusoma imezimwa; kitabu kiko kwenye maktaba.</string>
+    <string name="page_failed">Sehemu hii ya kitabu haikuweza kupangwa. Unaweza kuendelea kutoka kwenye yaliyomo.</string>
+
+    <!-- Maelezo ya ruhusa -->
+    <string name="permission_title">Ili simu yako itulie unaposoma</string>
+    <string name="permission_text">Unaposoma, programu huwasha Usisumbue. Simu na kengele bado zitaingia. Ukimaliza, kila kitu kitarudi kama kilivyokuwa. Kwenye skrini inayofuata, washa kitufe cha programu hii.</string>
+    <string name="permission_allow">Ruhusu</string>
+    <string name="permission_skip">Soma bila hii</string>
+
+    <!-- Taratibu -->
+    <string name="ritual_silence_on">Arifa zimezimwa hadi umalize kusoma</string>
+    <string name="ritual_silence_back">Arifa zimewashwa tena</string>
+    <string name="ritual_silence_still_on">Hali ya “%1$s” huenda bado imewashwa: programu haina tena ufikiaji wa kuizima. Unaweza kuizima kwenye mipangilio ya haraka.</string>
+    <string name="ritual_read_for">Ulisoma kwa %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">dakika %d</item>
+        <item quantity="other">dakika %d</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">saa %d</item>
+        <item quantity="other">saa %d</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s na %2$s</string>
+
+    <!-- Ukurasa -->
+    <string name="zone_back">Nyuma</string>
+    <string name="zone_menu">Menyu</string>
+    <string name="zone_forward">Mbele</string>
+    <string name="end_of_book">Mwisho</string>
+    <string name="battery_low">Chaji inaisha</string>
+    <string name="a11y_next_page">Ukurasa unaofuata</string>
+    <string name="a11y_previous_page">Ukurasa uliotangulia</string>
+
+    <!-- Menyu -->
+    <string name="menu_progress">Umesoma %1$d%%</string>
+    <string name="menu_page_of">Ukurasa %1$d kati ya %2$d</string>
+    <string name="menu_seek">Mahali kwenye kitabu</string>
+    <string name="menu_back_to_page">Rudi kwenye ukurasa %1$d</string>
+    <string name="menu_back_to_percent">Rudi kwenye %1$d%%</string>
+    <string name="menu_contents">Yaliyomo</string>
+    <string name="menu_go_to">Nenda</string>
+    <string name="menu_no_contents">Kitabu hiki hakina yaliyomo</string>
+    <string name="menu_bookmarks">Alamisho</string>
+    <string name="menu_search">Tafuta</string>
+    <string name="search_hint">Tafuta kwenye kitabu</string>
+    <string name="search_nothing">Hakuna kilichopatikana</string>
+    <string name="menu_no_bookmarks">Bado hakuna alamisho. Kitufe chenye utepe kwenye menyu huweka alama kwenye ukurasa ulio nao.</string>
+    <string name="bookmark_add">Weka alamisho kwenye ukurasa huu</string>
+    <string name="bookmark_remove_here">Ondoa alamisho kwenye ukurasa huu</string>
+    <string name="bookmark_remove">Ondoa alamisho</string>
+    <string name="bookmark_page">Ukurasa %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Toka</string>
+    <string name="menu_hold_hint">Shikilia ili kutoka</string>
+    <string name="menu_hold_short">shikilia</string>
+    <string name="menu_back">Rudi kwenye menyu</string>
+
+    <string name="appearance_title">Mwonekano</string>
+    <string name="appearance_tone">Rangi</string>
+    <string name="appearance_font">Fonti</string>
+    <string name="appearance_size">Ukubwa</string>
+    <string name="appearance_margins">Pambizo</string>
+    <string name="appearance_spacing">Nafasi</string>
+    <string name="appearance_alignment">Mpangilio</string>
+    <string name="alignment_left">Kushoto</string>
+    <string name="alignment_justified">Sawa pande zote</string>
+    <string name="appearance_orientation">Skrini</string>
+    <string name="orientation_portrait">Wima</string>
+    <string name="orientation_landscape">Mlalo, juu upande wa kushoto</string>
+    <string name="orientation_reverse_portrait">Wima, juu chini</string>
+    <string name="orientation_reverse_landscape">Mlalo, juu upande wa kulia</string>
+    <string name="appearance_brightness">Mwangaza</string>
+    <string name="brightness_system">Kama ilivyo kwenye mfumo</string>
+    <string name="size_smaller">Maandishi madogo</string>
+    <string name="size_larger">Maandishi makubwa</string>
+
+    <string name="tone_paper">Karatasi</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Usiku</string>
+    <string name="margins_narrow">Finyu</string>
+    <string name="margins_medium">Wastani</string>
+    <string name="margins_wide">Pana</string>
+
+    <!-- Mipangilio -->
+    <string name="nav_back">Rudi</string>
+    <string name="settings_title">Mipangilio</string>
+    <string name="settings_reading">Kusoma</string>
+    <string name="settings_zones">Maeneo ya kugusa</string>
+    <string name="settings_zones_hint">Mahali pa kugusa ili kugeuza kurasa na kufungua menyu, na mahali pa kuburuta kitabu kinaposogezwa. Skrini wima na ya mlalo zina maeneo yake: gusa moja ili kuibadilisha.</string>
+    <string name="settings_zones_edit">Badilisha</string>
+    <string name="settings_zones_upright">Skrini wima</string>
+    <string name="settings_zones_sideways">Skrini ya mlalo</string>
+    <string name="zones_add">Ongeza eneo</string>
+    <string name="zones_delete">Futa eneo</string>
+    <string name="zones_reset">Rudisha maeneo chaguomsingi</string>
+    <string name="zones_turn">Zungusha skrini</string>
+    <string name="zones_done">Imekamilika</string>
+    <string name="settings_volume_keys">Geuza kurasa kwa vitufe vya sauti</string>
+    <string name="settings_volume_keys_hint">Kupunguza sauti hupeleka mbele, kuongeza sauti hurudisha nyuma</string>
+    <string name="settings_keys_only">Vitufe pekee</string>
+    <string name="settings_keys_only_hint">Skrini haijibu mguso. Vitufe vyote viwili pamoja hufungua menyu, ishara ya kurudi pia</string>
+    <string name="keys_only_hint_touch">Mguso umezimwa</string>
+    <string name="keys_only_hint_menu">Menyu: vitufe vyote vya sauti</string>
+    <string name="settings_swipe_turns">Geuza kurasa kwa kutelezesha</string>
+    <string name="settings_swipe_turns_hint">Pamoja na maeneo ya kugusa</string>
+    <string name="settings_orientation">Mwelekeo wa skrini</string>
+    <string name="settings_orientation_hint">Kuzungusha simu hakuzungushi skrini. Pia ipo kwenye menyu ya kusoma, chini ya Aa.</string>
+    <string name="settings_folders">Folda za vitabu</string>
+    <string name="settings_folders_hint">Vitabu vipya vinavyohifadhiwa kwenye folda hizi hujiunga na maktaba vyenyewe.</string>
+    <string name="settings_folder_add">Unganisha folda</string>
+    <string name="settings_folder_remove">Tenganisha %1$s</string>
+    <string name="settings_silence">Usisumbue</string>
+    <string name="settings_silence_granted">Ufikiaji umetolewa: arifa hukaa kimya unaposoma. Simu na kengele huingia.</string>
+    <string name="settings_silence_denied">Hakuna ufikiaji: unasoma ukiwa na arifa.</string>
+    <string name="settings_silence_open">Fungua mipangilio ya mfumo</string>
+    <string name="settings_ask_on_entry">Uliza kabla ya kusoma</string>
+    <string name="settings_ask_on_entry_hint">Eleza ruhusa unapofungua kitabu</string>
+    <string name="settings_send_log">Tuma kumbukumbu ya hitilafu</string>
+    <string name="settings_send_log_hint">Kumbukumbu hubaki kwenye simu isipokuwa uitume</string>
+    <string name="settings_about">Kuhusu</string>
+    <string name="share_log_subject">Kumbukumbu ya hitilafu ya %1$s</string>
+    <string name="log_empty">Kumbukumbu ya hitilafu haina kitu.</string>
+
+    <string name="about_version">Toleo la %1$s</string>
+    <string name="about_offline">Hufanya kazi bila intaneti. Hakuna uchanganuzi, hakuna matangazo.</string>
+    <string name="about_fonts">Fonti</string>
+    <string name="about_libraries">Maktaba</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Kata pambizo</string>
+    <string name="crop_auto">Kiotomatiki</string>
+    <string name="crop_manual">Kwa mkono</string>
+    <string name="crop_none">Hapana</string>
+    <string name="appearance_fixed_mode">Kusoma</string>
+    <string name="fixed_paged">Kwa ukurasa</string>
+    <string name="fixed_continuous">Mfululizo</string>
+    <string name="about_app_license">Leseni ya programu</string>
+    <string name="about_source">Programu huria: unaweza kuishiriki na kuibadilisha chini ya GNU AGPL 3.0.</string>
+    <string name="crop_page">Ukurasa %1$d kati ya %2$d</string>
+    <string name="crop_odd">Kurasa witiri</string>
+    <string name="crop_even">Kurasa shufwa</string>
+    <string name="crop_previous">Ukurasa uliotangulia wa upande huu</string>
+    <string name="crop_next">Ukurasa unaofuata wa upande huu</string>
+    <string name="appearance_columns">Safu mbili</string>
+    <string name="columns_split">Safu kwa safu</string>
+    <string name="columns_whole">Ukurasa mzima</string>
+    <string name="fixed_scroll">Kusogeza</string>
+    <string name="zone_scroll">Sogeza</string>
+    <string name="appearance_flow">Kusoma</string>
+    <string name="flow_pages">Kwa ukurasa</string>
+    <string name="flow_scroll">Kusogeza</string>
+    <string name="zones_hint_select">Gusa eneo ili kulichagua, kisha liburute au pembe zake.</string>
+    <string name="zones_hint_last_menu">Eneo la mwisho la menyu hubaki: bila hilo kitabu kisingeweza kufungwa.</string>
+    <string name="zones_hint_last_scroll">Eneo la mwisho la kusogeza hubaki: bila hilo kitabu kinachosogezwa kisingeweza kusogea.</string>
+    <string name="zones_a11y_next">Chagua eneo linalofuata</string>
+    <string name="zones_a11y_left">Sogeza kushoto</string>
+    <string name="zones_a11y_right">Sogeza kulia</string>
+    <string name="zones_a11y_up">Sogeza juu</string>
+    <string name="zones_a11y_down">Sogeza chini</string>
+    <string name="zones_a11y_larger">Kuza</string>
+    <string name="zones_a11y_smaller">Punguza</string>
+    <string name="crop_hint">Buruta kingo za fremu hadi kile kinachopaswa kubaki kwenye skrini.</string>
+    <string name="crop_a11y_smaller">Kata zaidi pande zote</string>
+    <string name="crop_a11y_larger">Kata kidogo pande zote</string>
+    <string name="permission_denied">Ufikiaji bado umezimwa, kwa hiyo arifa zitaingia unaposoma.</string>
+    <string name="permission_retry">Jaribu tena</string>
+    <string name="font_add">Ongeza fonti</string>
+    <string name="font_remove">Ondoa %1$s</string>
+    <string name="font_failed">Hii si faili ya fonti ambayo simu hii inaweza kutumia. Faili za TTF na OTF zinafaa.</string>
+    <string name="font_delete_title">Ungependa kuondoa fonti?</string>
+    <string name="font_delete_text">“%1$s” itaondolewa kwenye programu. Vitabu vilivyosomwa kwa fonti hiyo vitarudi kwenye fonti iliyojumuishwa.</string>
+
+    <!-- Utangulizi wa mara ya kwanza -->
+    <string name="intro_skip">Ruka</string>
+    <string name="intro_next">Endelea</string>
+    <string name="intro_step">Hatua %1$d kati ya %2$d</string>
+    <string name="intro_title">Unaposoma, simu yako ni kitabu tu</string>
+    <string name="intro_text">Fungua kitabu na simu yako inatulia. Kifunge, nayo inarudi kuwa simu.</string>
+    <string name="intro_silence_label">Utulivu.</string>
+    <string name="intro_silence_text">Arifa hukaa kimya hadi uache kusoma. Simu na kengele bado huingia.</string>
+    <string name="intro_page_label">Ukurasa tu.</string>
+    <string name="intro_page_text">Hakuna saa, hakuna aikoni. Geuza kurasa kwa pembe za chini za skrini au vitufe vya sauti.</string>
+    <string name="intro_exit_label">Shikilia ili kutoka.</string>
+    <string name="intro_exit_text">Ili kufunga kitabu, shikilia “%1$s” kwenye menyu.</string>
+    <string name="intro_no_nagging">Hakuna vikumbusho, hakuna malengo, hakuna matangazo.</string>
+    <string name="buttons_title">Geuza kurasa kwa vitufe vya sauti</string>
+    <string name="buttons_forward_text">Tuangalie kama vinafanya kazi kwenye simu hii. Bonyeza kitufe cha sauti ungependa kutumia kwenda mbele.</string>
+    <string name="buttons_back_text">Sasa bonyeza kile kingine: kitarudisha nyuma.</string>
+    <string name="buttons_both_text">Mwisho, bonyeza vyote viwili pamoja. Ukurasa ukijibu vitufe pekee, hivyo ndivyo menyu inavyofunguka.</string>
+    <string name="buttons_same">Hicho ni kitufe kile kile. Bonyeza kile kingine.</string>
+    <string name="buttons_row_forward">Mbele</string>
+    <string name="buttons_row_back">Nyuma</string>
+    <string name="buttons_row_menu">Menyu</string>
+    <string name="buttons_press_forward">bonyeza kitufe…</string>
+    <string name="buttons_press_back">bonyeza kingine…</string>
+    <string name="buttons_press_both">bonyeza vyote pamoja…</string>
+    <string name="buttons_later">kinachofuata</string>
+    <string name="buttons_volume_up">sauti juu</string>
+    <string name="buttons_volume_down">sauti chini</string>
+    <string name="buttons_both">vyote pamoja</string>
+    <string name="buttons_menu_by_touch">gusa katikati au ishara ya kurudi</string>
+    <string name="buttons_skip">Haifanyi kazi? Ruka</string>
+    <string name="buttons_skip_both">Huwezi kubonyeza vyote? Ruka hatua hii</string>
+    <string name="buttons_ready_title">Uko tayari kusoma kwa vitufe pekee</string>
+    <string name="buttons_ready_text">Zima mguso, na skrini inakuwa ukurasa tu, kama kwenye kisoma-vitabu cha kielektroniki. Iguse au weka kidole gumba juu yake: maandishi yatabaki mahali pake.</string>
+    <string name="buttons_ready_where">Washa “%1$s” katika Mipangilio → Kusoma.</string>
+    <string name="buttons_work_title">Vitufe vya sauti vinafanya kazi</string>
+    <string name="buttons_work_text">Vitageuza kurasa katika kila kitabu. Vyote viwili pamoja havikufanya kazi, kwa hiyo menyu hufunguka kwa kugusa katikati au kwa ishara ya kurudi.</string>
+    <string name="buttons_skipped_title">Basi geuza kurasa kwa kugusa</string>
+    <string name="buttons_skipped_text">Pembe mbili za chini za skrini hugeuza ukurasa, na katikati hufungua menyu. Kugusa sehemu nyingine hakufanyi chochote, kwa hiyo shika simu upendavyo.</string>
+    <string name="buttons_skipped_why">Programu nyingine au kipengele cha ufikivu kinaweza kuwa kinatumia vitufe. Unaweza kuvisanidi tena katika Mipangilio → Kusoma.</string>
+    <string name="buttons_try_again">Jaribu tena</string>
+    <string name="buttons_done">Imekamilika</string>
+    <string name="buttons_picture">Simu yenye vitufe vya sauti, inayoonyesha ukurasa %1$d</string>
+    <string name="intro_silence_title">Weka simu yako tulivu unaposoma</string>
+    <string name="intro_silence_body">Unaposoma, programu hukuwashia Usisumbue. Simu na kengele bado huingia. Funga kitabu na kila kitu kinarudi kama kawaida.</string>
+    <string name="intro_silence_once">Android inahitaji ruhusa yako kwa hili, mara moja tu.</string>
+    <string name="intro_silence_next_screen">Kwenye skrini inayofuata</string>
+    <string name="intro_silence_find">Tafuta %1$s kwenye orodha, washa kitufe, kisha urudi hapa.</string>
+    <string name="intro_silence_switch">Washa kitufe cha %1$s, kisha urudi hapa.</string>
+    <string name="intro_silence_denied">Ufikiaji bado haujawashwa, kwa hiyo arifa zitaendelea kuingia unaposoma.</string>
+    <string name="intro_silence_where">Washa kitufe kilicho karibu na %1$s. Kwenye baadhi ya simu orodha huitwa “Ufikiaji wa Usisumbue” au “Ufikiaji wa hali”.</string>
+    <string name="intro_silence_later">Unaweza kuiwasha baadaye katika Mipangilio.</string>
+    <string name="intro_done_title">Uko tayari</string>
+    <string name="intro_done_text">Kitabu kikiwa wazi, simu yako hukaa tulivu. Ili kuondoka kwenye kitabu, shikilia “%1$s” kwenye menyu.</string>
+    <string name="intro_add_book">Ongeza kitabu</string>
+    <string name="intro_open_book">Fungua kitabu</string>
+    <string name="settings_buttons_setup">Sanidi vitufe</string>
+    <string name="settings_buttons_setup_hint">Viangalie na uchague kipi kinaenda mbele</string>
+    <string name="settings_volume_keys_hint_up">Kuongeza sauti hupeleka mbele, kupunguza sauti hurudisha nyuma</string>
+</resources>

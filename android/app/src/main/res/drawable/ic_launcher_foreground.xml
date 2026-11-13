@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Inkmode logo: an open book with a ribbon bookmark, paper-colored on the orange background,
+    the ribbon in ink. Drawn in the logo's own 100-unit grid (branding/inkmode-mark.svg) and
+    scaled 0.6 into the 66 dp safe zone, so no launcher mask clips the pages or the ribbon tail.
+    The right page is cut where the ribbon lies and the ribbon's top is a piece of the page's own
+    top curve, so no sliver of page shows above it (paths from branding/ribbon_geometry.py).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:translateX="24"
+        android:translateY="21.6">
+        <path
+            android:fillColor="@color/brand_paper"
+            android:pathData="M47,30 C37,22 21,20 6,22 L6,78 C21,76 37,78 47,86 Z" />
+        <path
+            android:fillColor="@color/brand_paper"
+            android:pathData="M53 30C55.992 27.606 59.521 25.75 63.4 24.377L63.4 80.377C59.521 81.75 55.992 83.606 53 86ZM71.6 22.254C78.732 21 86.491 20.999 94 22L94 22L94 78C86.491 76.999 78.732 77 71.6 78.254Z" />
+        <path
+            android:fillColor="@color/brand_ink"
+            android:pathData="M63.25 24.43C65.935 23.469 68.789 22.741 71.75 22.228L71.75 97L67.5 92L63.25 97Z" />
+    </group>
+</vector>

@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Library -->
+    <string name="library_continue">Ituloy</string>
+    <string name="library_add_book">Magdagdag ng libro</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown at TXT</string>
+    <string name="library_add_description">Magdagdag ng mga libro</string>
+    <string name="library_others">Iba pang libro</string>
+    <string name="library_settings">Mga Setting</string>
+    <string name="library_importing">Idinaragdag ang libro…</string>
+    <string name="library_importing_many">Idinaragdag ang mga libro: %1$d sa %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">walang file</string>
+
+    <string name="card_format">Format</string>
+    <string name="card_size">Laki</string>
+    <string name="card_added">Idinagdag</string>
+    <string name="card_delete">Alisin sa library</string>
+    <string name="card_close">Isara</string>
+    <string name="delete_title">Alisin ang libro?</string>
+    <string name="delete_text">Aalisin ang “%1$s” at ang kopya ng file nito sa loob ng app. Mananatili ang orihinal na file kung nasaan ito.</string>
+    <string name="delete_confirm">Alisin</string>
+    <string name="cancel">Kanselahin</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Basahin</string>
+
+    <string name="open_failed">Hindi nabuksan ang file: hindi sinusuportahan ang format o sira ang file.</string>
+    <string name="import_failed_io">Hindi nabasa ang file. Kung galing ito sa ibang app, i-save ito sa telepono at idagdag gamit ang “+”.</string>
+    <string name="already_in_library">Nasa library na ang “%1$s”.</string>
+    <string name="nothing_to_open">Walang file dito na mabubuksan. Ibahagi mismo ang file ng libro.</string>
+    <string name="book_missing">Wala sa device na ito ang file ng “%1$s”. Idagdag muli ang parehong file at babalik ang libro sa dating pahina.</string>
+    <string name="open_failed_reading">Hindi nabuksan ang libro: sira ang file o hindi na ito mabasa.</string>
+    <string name="reopen_failed">Biglang nagsara ang app habang muling binubuksan ang libro mo. Naka-off ang reading mode; nasa library ang libro.</string>
+    <string name="page_failed">Hindi nailatag ang bahaging ito ng libro. Maaari kang magpatuloy mula sa talaan ng nilalaman.</string>
+
+    <!-- Permission explainer -->
+    <string name="permission_title">Para tahimik ang telepono habang nagbabasa ka</string>
+    <string name="permission_text">Habang nagbabasa ka, ino-on ng app ang Huwag Istorbohin. Makakapasok pa rin ang mga tawag at alarm. Pagkatapos mong magbasa, babalik ang lahat sa dati. Sa susunod na screen, i-on ang switch para sa app na ito.</string>
+    <string name="permission_allow">Payagan</string>
+    <string name="permission_skip">Magbasa nang wala nito</string>
+
+    <!-- Rituals -->
+    <string name="ritual_silence_on">Naka-off ang mga notification hanggang matapos kang magbasa</string>
+    <string name="ritual_silence_back">Naka-on na ulit ang mga notification</string>
+    <string name="ritual_silence_still_on">Maaaring naka-on pa rin ang mode na “%1$s”: wala nang access ang app para i-off ito. Puwede mo itong i-off sa mga mabilisang setting.</string>
+    <string name="ritual_read_for">Nagbasa ka nang %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minuto</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d oras</item>
+        <item quantity="other">%d oras</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s at %2$s</string>
+
+    <!-- Page -->
+    <string name="zone_back">Bumalik</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Susunod</string>
+    <string name="end_of_book">Wakas</string>
+    <string name="battery_low">Mahina na ang baterya</string>
+    <string name="a11y_next_page">Susunod na pahina</string>
+    <string name="a11y_previous_page">Nakaraang pahina</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">%1$d%% ang nabasa</string>
+    <string name="menu_page_of">Pahina %1$d sa %2$d</string>
+    <string name="menu_seek">Posisyon sa libro</string>
+    <string name="menu_back_to_page">Bumalik sa pahina %1$d</string>
+    <string name="menu_back_to_percent">Bumalik sa %1$d%%</string>
+    <string name="menu_contents">Nilalaman</string>
+    <string name="menu_go_to">Pumunta</string>
+    <string name="menu_no_contents">Walang talaan ng nilalaman ang librong ito</string>
+    <string name="menu_bookmarks">Mga bookmark</string>
+    <string name="menu_search">Hanapin</string>
+    <string name="search_hint">Maghanap sa libro</string>
+    <string name="search_nothing">Walang nakita</string>
+    <string name="menu_no_bookmarks">Wala pang bookmark. Minamarkahan ng button na may laso sa menu ang pahinang binabasa mo.</string>
+    <string name="bookmark_add">I-bookmark ang pahinang ito</string>
+    <string name="bookmark_remove_here">Alisin ang bookmark sa pahinang ito</string>
+    <string name="bookmark_remove">Alisin ang bookmark</string>
+    <string name="bookmark_page">Pahina %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Lumabas</string>
+    <string name="menu_hold_hint">Pindutin nang matagal para lumabas</string>
+    <string name="menu_hold_short">pindutin</string>
+    <string name="menu_back">Bumalik sa menu</string>
+
+    <string name="appearance_title">Hitsura</string>
+    <string name="appearance_tone">Kulay</string>
+    <string name="appearance_font">Font</string>
+    <string name="appearance_size">Laki</string>
+    <string name="appearance_margins">Margin</string>
+    <string name="appearance_spacing">Espasyo</string>
+    <string name="appearance_alignment">Pagkakahanay</string>
+    <string name="alignment_left">Kaliwa</string>
+    <string name="alignment_justified">Justified</string>
+    <string name="appearance_orientation">Screen</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape, itaas sa kaliwa</string>
+    <string name="orientation_reverse_portrait">Portrait, baligtad</string>
+    <string name="orientation_reverse_landscape">Landscape, itaas sa kanan</string>
+    <string name="appearance_brightness">Liwanag</string>
+    <string name="brightness_system">Gaya ng sa system</string>
+    <string name="size_smaller">Mas maliit na text</string>
+    <string name="size_larger">Mas malaking text</string>
+
+    <string name="tone_paper">Papel</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Gabi</string>
+    <string name="margins_narrow">Makitid</string>
+    <string name="margins_medium">Katamtaman</string>
+    <string name="margins_wide">Malapad</string>
+
+    <!-- Settings -->
+    <string name="nav_back">Bumalik</string>
+    <string name="settings_title">Mga Setting</string>
+    <string name="settings_reading">Pagbabasa</string>
+    <string name="settings_zones">Mga tap zone</string>
+    <string name="settings_zones_hint">Kung saan magta-tap para magpalit ng pahina at magbukas ng menu, at kung saan mag-d-drag kapag nag-i-scroll ang libro. May kanya-kanya ang upright at sideways na screen: i-tap ang isa para baguhin.</string>
+    <string name="settings_zones_edit">I-edit</string>
+    <string name="settings_zones_upright">Upright na screen</string>
+    <string name="settings_zones_sideways">Sideways na screen</string>
+    <string name="zones_add">Magdagdag ng zone</string>
+    <string name="zones_delete">Tanggalin ang zone</string>
+    <string name="zones_reset">Ibalik sa mga default na zone</string>
+    <string name="zones_turn">I-rotate ang screen</string>
+    <string name="zones_done">Tapos na</string>
+    <string name="settings_volume_keys">Magpalit ng pahina gamit ang volume button</string>
+    <string name="settings_volume_keys_hint">Susunod ang volume down, bumabalik ang volume up</string>
+    <string name="settings_keys_only">Mga button lang</string>
+    <string name="settings_keys_only_hint">Hindi tumutugon sa pagpindot ang screen. Binubuksan ang menu ng dalawang button nang sabay, o ng back gesture</string>
+    <string name="keys_only_hint_touch">Naka-off ang touch</string>
+    <string name="keys_only_hint_menu">Menu: dalawang volume button</string>
+    <string name="settings_swipe_turns">Magpalit ng pahina gamit ang swipe</string>
+    <string name="settings_swipe_turns_hint">Bukod sa mga tap zone</string>
+    <string name="settings_orientation">Oryentasyon ng screen</string>
+    <string name="settings_orientation_hint">Hindi iniikot ng pag-rotate ng telepono ang screen. Nasa menu din ng pagbabasa, sa ilalim ng Aa.</string>
+    <string name="settings_folders">Mga folder ng libro</string>
+    <string name="settings_folders_hint">Kusang mapupunta sa library ang mga bagong librong ise-save sa mga folder na ito.</string>
+    <string name="settings_folder_add">Magkonekta ng folder</string>
+    <string name="settings_folder_remove">Idiskonekta ang %1$s</string>
+    <string name="settings_silence">Huwag Istorbohin</string>
+    <string name="settings_silence_granted">May access: tahimik ang mga notification habang nagbabasa ka. Makakapasok ang mga tawag at alarm.</string>
+    <string name="settings_silence_denied">Walang access: magbabasa ka nang may mga notification.</string>
+    <string name="settings_silence_open">Buksan ang mga setting ng system</string>
+    <string name="settings_ask_on_entry">Magtanong bago magbasa</string>
+    <string name="settings_ask_on_entry_hint">Ipaliwanag ang pahintulot kapag nagbukas ka ng libro</string>
+    <string name="settings_send_log">Ipadala ang log ng error</string>
+    <string name="settings_send_log_hint">Nananatili sa telepono ang log maliban kung ipadala mo</string>
+    <string name="settings_about">Tungkol sa app</string>
+    <string name="share_log_subject">Log ng error ng %1$s</string>
+    <string name="log_empty">Walang laman ang log ng error.</string>
+
+    <string name="about_version">Bersyon %1$s</string>
+    <string name="about_offline">Gumagana nang walang internet. Walang analytics, walang ad.</string>
+    <string name="about_fonts">Mga font</string>
+    <string name="about_libraries">Mga library</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">I-crop ang mga margin</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Manual</string>
+    <string name="crop_none">Wala</string>
+    <string name="appearance_fixed_mode">Pagbabasa</string>
+    <string name="fixed_paged">Bawat pahina</string>
+    <string name="fixed_continuous">Tuloy-tuloy</string>
+    <string name="about_app_license">Lisensya ng app</string>
+    <string name="about_source">Libreng software: puwede mo itong ibahagi at baguhin sa ilalim ng GNU AGPL 3.0.</string>
+    <string name="crop_page">Pahina %1$d sa %2$d</string>
+    <string name="crop_odd">Mga odd na pahina</string>
+    <string name="crop_even">Mga even na pahina</string>
+    <string name="crop_previous">Nakaraang pahina ng panig na ito</string>
+    <string name="crop_next">Susunod na pahina ng panig na ito</string>
+    <string name="appearance_columns">Dalawang column</string>
+    <string name="columns_split">Bawat column</string>
+    <string name="columns_whole">Buong pahina</string>
+    <string name="fixed_scroll">Pag-scroll</string>
+    <string name="zone_scroll">Scroll</string>
+    <string name="appearance_flow">Pagbabasa</string>
+    <string name="flow_pages">Bawat pahina</string>
+    <string name="flow_scroll">Pag-scroll</string>
+    <string name="zones_hint_select">I-tap ang zone para piliin ito, saka i-drag ito o ang mga sulok nito.</string>
+    <string name="zones_hint_last_menu">Mananatili ang huling zone ng menu: kung wala ito, hindi makakalabas sa libro.</string>
+    <string name="zones_hint_last_scroll">Mananatili ang huling zone ng scroll: kung wala ito, hindi makakagalaw ang librong nag-i-scroll.</string>
+    <string name="zones_a11y_next">Piliin ang susunod na zone</string>
+    <string name="zones_a11y_left">Ilipat pakaliwa</string>
+    <string name="zones_a11y_right">Ilipat pakanan</string>
+    <string name="zones_a11y_up">Ilipat pataas</string>
+    <string name="zones_a11y_down">Ilipat pababa</string>
+    <string name="zones_a11y_larger">Palakihin</string>
+    <string name="zones_a11y_smaller">Paliitin</string>
+    <string name="crop_hint">I-drag ang mga gilid ng frame sa dapat manatili sa screen.</string>
+    <string name="crop_a11y_smaller">Mag-crop pa sa bawat gilid</string>
+    <string name="crop_a11y_larger">Bawasan ang crop sa bawat gilid</string>
+    <string name="permission_denied">Naka-off pa rin ang access, kaya darating ang mga notification habang nagbabasa ka.</string>
+    <string name="permission_retry">Subukan ulit</string>
+    <string name="font_add">Magdagdag ng font</string>
+    <string name="font_remove">Alisin ang %1$s</string>
+    <string name="font_failed">Hindi ito font file na magagamit ng telepono. Gumagana ang mga TTF at OTF file.</string>
+    <string name="font_delete_title">Alisin ang font?</string>
+    <string name="font_delete_text">Aalisin sa app ang “%1$s”. Babalik sa kasamang font ang mga librong binabasa gamit nito.</string>
+
+    <!-- First-run intro -->
+    <string name="intro_skip">Laktawan</string>
+    <string name="intro_next">Susunod</string>
+    <string name="intro_step">Hakbang %1$d sa %2$d</string>
+    <string name="intro_title">Habang nagbabasa ka, libro lang ang telepono mo</string>
+    <string name="intro_text">Buksan ang libro at tatahimik ang telepono mo. Isara ito, at telepono na ulit.</string>
+    <string name="intro_silence_label">Katahimikan.</string>
+    <string name="intro_silence_text">Tahimik ang mga notification hanggang sa tumigil ka sa pagbabasa. Makakapasok pa rin ang mga tawag at alarm.</string>
+    <string name="intro_page_label">Pahina lang.</string>
+    <string name="intro_page_text">Walang orasan, walang icon. Magpalit ng pahina gamit ang mga ibabang sulok ng screen o ang mga volume button.</string>
+    <string name="intro_exit_label">Pindutin nang matagal para lumabas.</string>
+    <string name="intro_exit_text">Para isara ang libro, pindutin nang matagal ang “%1$s” sa menu.</string>
+    <string name="intro_no_nagging">Walang paalala, walang goal, walang ad.</string>
+    <string name="buttons_title">Magpalit ng pahina gamit ang volume button</string>
+    <string name="buttons_forward_text">Tingnan natin kung gumagana ang mga ito sa telepono mong ito. Pindutin ang volume button na gusto mong gamitin para sumulong.</string>
+    <string name="buttons_back_text">Ngayon, pindutin ang isa pa: ito ang magbabalik.</string>
+    <string name="buttons_both_text">Panghuli, pindutin ang dalawa nang sabay. Kapag mga button na lang ang tinutugunan ng pahina, ito ang magbubukas ng menu.</string>
+    <string name="buttons_same">Iyan din ang button na iyon. Pindutin ang isa pa.</string>
+    <string name="buttons_row_forward">Susunod</string>
+    <string name="buttons_row_back">Bumalik</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">pumindot ng button…</string>
+    <string name="buttons_press_back">pindutin ang isa pa…</string>
+    <string name="buttons_press_both">pindutin ang dalawa nang sabay…</string>
+    <string name="buttons_later">susunod</string>
+    <string name="buttons_volume_up">volume up</string>
+    <string name="buttons_volume_down">volume down</string>
+    <string name="buttons_both">magkasabay</string>
+    <string name="buttons_menu_by_touch">tap sa gitna o back gesture</string>
+    <string name="buttons_skip">Hindi gumagana? Laktawan</string>
+    <string name="buttons_skip_both">Hindi mapindot ang dalawa? Laktawan ang hakbang na ito</string>
+    <string name="buttons_ready_title">Handa ka nang magbasa gamit ang mga button lang</string>
+    <string name="buttons_ready_text">I-off ang touch, at magiging pahina na lang ang screen, gaya sa e-reader. I-tap ito o ipatong ang hinlalaki mo: hindi gagalaw ang text.</string>
+    <string name="buttons_ready_where">I-on ang “%1$s” sa Mga Setting → Pagbabasa.</string>
+    <string name="buttons_work_title">Gumagana ang mga volume button</string>
+    <string name="buttons_work_text">Magpapalit ang mga ito ng pahina sa bawat libro. Hindi gumana ang dalawang sabay, kaya bubukas ang menu sa tap sa gitna o sa back gesture.</string>
+    <string name="buttons_skipped_title">Kung gayon, mag-tap para magpalit ng pahina</string>
+    <string name="buttons_skipped_text">Ang dalawang ibabang sulok ng screen ang nagpapalit ng pahina, at ang gitna ang nagbubukas ng menu. Walang nangyayari sa tap saanman, kaya hawakan ang telepono mo sa anumang paraang komportable.</string>
+    <string name="buttons_skipped_why">Maaaring ginagamit ng ibang app o ng accessibility feature ang mga button. Maaari mo silang i-set up ulit sa Mga Setting → Pagbabasa.</string>
+    <string name="buttons_try_again">Subukan ulit</string>
+    <string name="buttons_done">Tapos na</string>
+    <string name="buttons_picture">Isang telepono na may mga volume button, na nagpapakita ng pahina %1$d</string>
+    <string name="intro_silence_title">Panatilihing tahimik ang telepono habang nagbabasa ka</string>
+    <string name="intro_silence_body">Habang nagbabasa ka, ino-on ng app para sa iyo ang Huwag Istorbohin. Makakapasok pa rin ang mga tawag at alarm. Isara ang libro at babalik sa normal ang lahat.</string>
+    <string name="intro_silence_once">Kailangan ng Android ang pahintulot mo para dito, isang beses lang.</string>
+    <string name="intro_silence_next_screen">Sa susunod na screen</string>
+    <string name="intro_silence_find">Hanapin ang %1$s sa listahan, i-on ang switch, saka bumalik dito.</string>
+    <string name="intro_silence_switch">I-on ang switch para sa %1$s, saka bumalik dito.</string>
+    <string name="intro_silence_denied">Hindi pa naka-on ang access, kaya darating pa rin ang mga notification habang nagbabasa ka.</string>
+    <string name="intro_silence_where">I-on ang switch sa tabi ng %1$s. Sa ilang telepono, tinatawag ang listahan na “Access sa Huwag Istorbohin” o “Access sa mga mode”.</string>
+    <string name="intro_silence_later">Puwede mo itong i-on sa ibang pagkakataon sa Mga Setting.</string>
+    <string name="intro_done_title">Handa ka na</string>
+    <string name="intro_done_text">Habang nakabukas ang libro, tahimik ang telepono mo. Para umalis sa libro, pindutin nang matagal ang “%1$s” sa menu.</string>
+    <string name="intro_add_book">Magdagdag ng libro</string>
+    <string name="intro_open_book">Buksan ang libro</string>
+    <string name="settings_buttons_setup">I-set up ang mga button</string>
+    <string name="settings_buttons_setup_hint">Subukan ang mga ito at piliin kung alin ang susunod</string>
+    <string name="settings_volume_keys_hint_up">Susunod ang volume up, bumabalik ang volume down</string>
+</resources>

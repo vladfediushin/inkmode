@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Library -->
+    <string name="library_continue">ادامه</string>
+    <string name="library_add_book">افزودن کتاب</string>
+    <string name="library_formats_hint">EPUB،\u200F FB2،\u200F MOBI،\u200F AZW3،\u200F PDF،\u200F DjVu،\u200F DOC،\u200F DOCX،\u200F ODT،\u200F RTF،\u200F HTML،\u200F Markdown و TXT</string>
+    <string name="library_add_description">افزودن کتاب‌ها</string>
+    <string name="library_others">کتاب‌های دیگر</string>
+    <string name="library_settings">تنظیمات</string>
+    <string name="library_importing">در حال افزودن کتاب…</string>
+    <string name="library_importing_many">در حال افزودن کتاب‌ها: %1$d از %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">بدون فایل</string>
+
+    <string name="card_format">قالب</string>
+    <string name="card_size">اندازه</string>
+    <string name="card_added">تاریخ افزودن</string>
+    <string name="card_delete">حذف از کتابخانه</string>
+    <string name="card_close">بستن</string>
+    <string name="delete_title">کتاب حذف شود؟</string>
+    <string name="delete_text">با این کار «%1$s» و نسخهٔ فایلش در برنامه حذف می‌شوند. فایل اصلی سر جایش می‌ماند.</string>
+    <string name="delete_confirm">حذف</string>
+    <string name="cancel">لغو</string>
+    <string name="ok">تأیید</string>
+    <string name="action_read">خواندن</string>
+
+    <string name="open_failed">فایل باز نشد: قالب آن پشتیبانی نمی‌شود یا فایل خراب است.</string>
+    <string name="import_failed_io">فایل خوانده نشد. اگر از برنامهٔ دیگری آمده، آن را در تلفن ذخیره کنید و با «+» اضافه کنید.</string>
+    <string name="already_in_library">کتاب «%1$s» از قبل در کتابخانه هست.</string>
+    <string name="nothing_to_open">اینجا فایلی برای باز کردن نیست. خودِ فایل کتاب را هم‌رسانی کنید.</string>
+    <string name="book_missing">فایل کتاب «%1$s» در این دستگاه نیست. همان فایل را دوباره اضافه کنید تا کتاب در همان جای قبلی برگردد.</string>
+    <string name="open_failed_reading">کتاب باز نشد: فایل خراب است یا دیگر خوانده نمی‌شود.</string>
+    <string name="reopen_failed">برنامه هنگام باز کردن دوبارهٔ کتابتان به‌طور غیرمنتظره بسته شد. حالت مطالعه خاموش است و کتاب در کتابخانه است.</string>
+    <string name="page_failed">این بخش از کتاب صفحه‌آرایی نشد. می‌توانید از فهرست ادامه دهید.</string>
+
+    <!-- Permission explainer -->
+    <string name="permission_title">تا تلفنتان هنگام مطالعه ساکت بماند</string>
+    <string name="permission_text">هنگام مطالعه، برنامه «مزاحم نشوید» را روشن می‌کند. تماس‌ها و زنگ‌های هشدار همچنان می‌رسند. وقتی تمام کنید، همه‌چیز به حالت قبل برمی‌گردد. در صفحهٔ بعد، کلید این برنامه را روشن کنید.</string>
+    <string name="permission_allow">اجازه دادن</string>
+    <string name="permission_skip">خواندن بدون آن</string>
+
+    <!-- Rituals -->
+    <string name="ritual_silence_on">اعلان‌ها تا پایان مطالعه خاموش‌اند</string>
+    <string name="ritual_silence_back">اعلان‌ها دوباره روشن شدند</string>
+    <string name="ritual_silence_still_on">ممکن است حالت «%1$s» هنوز روشن باشد: برنامه دیگر دسترسی ندارد که آن را خاموش کند. می‌توانید آن را از تنظیمات سریع خاموش کنید.</string>
+    <string name="ritual_read_for">%1$s مطالعه کردید</string>
+    <!-- After a number the noun stays singular -->
+    <plurals name="duration_minutes">
+        <item quantity="one">%d دقیقه</item>
+        <item quantity="other">%d دقیقه</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ساعت</item>
+        <item quantity="other">%d ساعت</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s و %2$s</string>
+
+    <!-- Page -->
+    <string name="zone_back">عقب</string>
+    <string name="zone_menu">منو</string>
+    <string name="zone_forward">جلو</string>
+    <string name="end_of_book">پایان</string>
+    <string name="battery_low">باتری کم است</string>
+    <string name="a11y_next_page">صفحهٔ بعد</string>
+    <string name="a11y_previous_page">صفحهٔ قبل</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">%1$d%% خوانده‌شده</string>
+    <string name="menu_page_of">صفحهٔ %1$d از %2$d</string>
+    <string name="menu_seek">موقعیت در کتاب</string>
+    <string name="menu_back_to_page">بازگشت به صفحهٔ %1$d</string>
+    <string name="menu_back_to_percent">بازگشت به %1$d%%</string>
+    <string name="menu_contents">فهرست</string>
+    <string name="menu_go_to">رفتن به</string>
+    <string name="menu_no_contents">این کتاب فهرست مطالب ندارد</string>
+    <string name="menu_bookmarks">نشانک‌ها</string>
+    <string name="menu_search">جستجو</string>
+    <string name="search_hint">جستجو در کتاب</string>
+    <string name="search_nothing">چیزی پیدا نشد</string>
+    <string name="menu_no_bookmarks">هنوز نشانکی ندارید. دکمهٔ روبان در منو صفحه‌ای را که در آن هستید نشانه‌گذاری می‌کند.</string>
+    <string name="bookmark_add">افزودن نشانک به این صفحه</string>
+    <string name="bookmark_remove_here">برداشتن نشانک از این صفحه</string>
+    <string name="bookmark_remove">حذف نشانک</string>
+    <string name="bookmark_page">صفحهٔ %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">خروج</string>
+    <string name="menu_hold_hint">برای خروج نگه دارید</string>
+    <string name="menu_hold_short">نگه دارید</string>
+    <string name="menu_back">بازگشت به منو</string>
+
+    <string name="appearance_title">ظاهر</string>
+    <string name="appearance_tone">رنگ‌مایه</string>
+    <string name="appearance_font">قلم</string>
+    <string name="appearance_size">اندازه</string>
+    <string name="appearance_margins">حاشیه‌ها</string>
+    <string name="appearance_spacing">فاصله</string>
+    <string name="appearance_alignment">تراز</string>
+    <!-- Text is aligned to the start of the line (right for Persian books, left for Latin ones) -->
+    <string name="alignment_left">معمولی</string>
+    <string name="alignment_justified">دوطرفه</string>
+    <string name="appearance_orientation">صفحه‌نمایش</string>
+    <string name="orientation_portrait">عمودی</string>
+    <string name="orientation_landscape">افقی، بالا سمت چپ</string>
+    <string name="orientation_reverse_portrait">عمودی، وارونه</string>
+    <string name="orientation_reverse_landscape">افقی، بالا سمت راست</string>
+    <string name="appearance_brightness">روشنایی</string>
+    <string name="brightness_system">مطابق سیستم</string>
+    <string name="size_smaller">متن کوچک‌تر</string>
+    <string name="size_larger">متن بزرگ‌تر</string>
+
+    <string name="tone_paper">کاغذ</string>
+    <string name="tone_sepia">سپیا</string>
+    <string name="tone_night">شب</string>
+    <string name="margins_narrow">باریک</string>
+    <string name="margins_medium">متوسط</string>
+    <string name="margins_wide">پهن</string>
+
+    <!-- Settings -->
+    <string name="nav_back">برگشت</string>
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_reading">مطالعه</string>
+    <string name="settings_zones">نواحی لمسی</string>
+    <string name="settings_zones_hint">کجا ضربه بزنید تا صفحه ورق بخورد و منو باز شود، و وقتی کتاب پیمایشی است کجا بکشید. صفحه‌نمایش عمودی و افقی هرکدام نواحی خودشان را دارند: برای تغییر، روی یکی ضربه بزنید.</string>
+    <string name="settings_zones_edit">ویرایش</string>
+    <string name="settings_zones_upright">صفحه‌نمایش عمودی</string>
+    <string name="settings_zones_sideways">صفحه‌نمایش افقی</string>
+    <string name="zones_add">افزودن ناحیه</string>
+    <string name="zones_delete">حذف ناحیه</string>
+    <string name="zones_reset">بازگشت به نواحی پیش‌فرض</string>
+    <string name="zones_turn">چرخاندن صفحه‌نمایش</string>
+    <string name="zones_done">تمام</string>
+    <string name="settings_volume_keys">ورق زدن با دکمه‌های صدا</string>
+    <string name="settings_volume_keys_hint">کاهش صدا به جلو، افزایش صدا به عقب</string>
+    <string name="settings_keys_only">فقط دکمه‌ها</string>
+    <string name="settings_keys_only_hint">صفحه‌نمایش به لمس پاسخ نمی‌دهد. فشردن هر دو دکمه با هم منو را باز می‌کند، اشارهٔ برگشت هم همین‌طور</string>
+    <string name="keys_only_hint_touch">لمس خاموش است</string>
+    <string name="keys_only_hint_menu">منو: هر دو دکمهٔ صدا</string>
+    <string name="settings_swipe_turns">ورق زدن با تند کشیدن</string>
+    <string name="settings_swipe_turns_hint">علاوه بر نواحی لمسی</string>
+    <string name="settings_orientation">جهت صفحه‌نمایش</string>
+    <string name="settings_orientation_hint">چرخاندن تلفن صفحه‌نمایش را نمی‌چرخاند. این تنظیم در منوی مطالعه، زیر Aa، هم هست.</string>
+    <string name="settings_folders">پوشه‌های کتاب</string>
+    <string name="settings_folders_hint">کتاب‌های تازه‌ای که در این پوشه‌ها ذخیره شوند، خودبه‌خود به کتابخانه اضافه می‌شوند.</string>
+    <string name="settings_folder_add">اتصال پوشه</string>
+    <string name="settings_folder_remove">قطع اتصال %1$s</string>
+    <string name="settings_silence">مزاحم نشوید</string>
+    <string name="settings_silence_granted">دسترسی داده شده: هنگام مطالعه، اعلان‌ها بی‌صدا می‌مانند. تماس‌ها و زنگ‌های هشدار می‌رسند.</string>
+    <string name="settings_silence_denied">بدون دسترسی: با اعلان‌ها مطالعه می‌کنید.</string>
+    <string name="settings_silence_open">باز کردن تنظیمات سیستم</string>
+    <string name="settings_ask_on_entry">پرسیدن پیش از مطالعه</string>
+    <string name="settings_ask_on_entry_hint">توضیح اجازه هنگام باز کردن کتاب</string>
+    <string name="settings_send_log">ارسال گزارش خطا</string>
+    <string name="settings_send_log_hint">گزارش روی تلفن می‌ماند، مگر اینکه آن را بفرستید</string>
+    <string name="settings_about">درباره</string>
+    <string name="share_log_subject">گزارش خطای %1$s</string>
+    <string name="log_empty">گزارش خطا خالی است.</string>
+
+    <string name="about_version">نسخهٔ %1$s</string>
+    <string name="about_offline">بدون اینترنت کار می‌کند. بدون تحلیل داده و بدون تبلیغات.</string>
+    <string name="about_fonts">قلم‌ها</string>
+    <string name="about_libraries">کتابخانه‌های نرم‌افزاری</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">برش حاشیه‌ها</string>
+    <string name="crop_auto">خودکار</string>
+    <string name="crop_manual">دستی</string>
+    <string name="crop_none">بدون برش</string>
+    <string name="appearance_fixed_mode">مطالعه</string>
+    <string name="fixed_paged">صفحه‌به‌صفحه</string>
+    <string name="fixed_continuous">پیوسته</string>
+    <string name="about_app_license">مجوز برنامه</string>
+    <string name="about_source">نرم‌افزار آزاد: می‌توانید آن را طبق GNU AGPL 3.0 هم‌رسانی و تغییر دهید.</string>
+    <string name="crop_page">صفحهٔ %1$d از %2$d</string>
+    <string name="crop_odd">صفحه‌های فرد</string>
+    <string name="crop_even">صفحه‌های زوج</string>
+    <string name="crop_previous">صفحهٔ قبلیِ همین سمت</string>
+    <string name="crop_next">صفحهٔ بعدیِ همین سمت</string>
+    <string name="appearance_columns">دو ستون</string>
+    <string name="columns_split">ستون به ستون</string>
+    <string name="columns_whole">کل صفحه</string>
+    <string name="fixed_scroll">پیمایش</string>
+    <string name="zone_scroll">پیمایش</string>
+    <string name="appearance_flow">مطالعه</string>
+    <string name="flow_pages">صفحه‌به‌صفحه</string>
+    <string name="flow_scroll">پیمایش</string>
+    <string name="zones_hint_select">روی ناحیه‌ای ضربه بزنید تا انتخاب شود، سپس خودش یا گوشه‌هایش را بکشید.</string>
+    <string name="zones_hint_last_menu">آخرین ناحیهٔ منو می‌ماند: بدون آن نمی‌شد از کتاب خارج شد.</string>
+    <string name="zones_hint_last_scroll">آخرین ناحیهٔ پیمایش می‌ماند: بدون آن کتاب پیمایشی حرکت نمی‌کرد.</string>
+    <string name="zones_a11y_next">انتخاب ناحیهٔ بعدی</string>
+    <string name="zones_a11y_left">جابه‌جایی به چپ</string>
+    <string name="zones_a11y_right">جابه‌جایی به راست</string>
+    <string name="zones_a11y_up">جابه‌جایی به بالا</string>
+    <string name="zones_a11y_down">جابه‌جایی به پایین</string>
+    <string name="zones_a11y_larger">بزرگ‌تر کردن</string>
+    <string name="zones_a11y_smaller">کوچک‌تر کردن</string>
+    <string name="crop_hint">لبه‌های قاب را تا جایی بکشید که باید روی صفحه‌نمایش بماند.</string>
+    <string name="crop_a11y_smaller">برش بیشتر از همهٔ طرف‌ها</string>
+    <string name="crop_a11y_larger">برش کمتر از همهٔ طرف‌ها</string>
+    <string name="permission_denied">دسترسی هنوز خاموش است، پس هنگام مطالعه اعلان‌ها می‌آیند.</string>
+    <string name="permission_retry">امتحان مجدد</string>
+    <string name="font_add">افزودن قلم</string>
+    <string name="font_remove">حذف %1$s</string>
+    <string name="font_failed">این فایل قلمی نیست که این تلفن بتواند از آن استفاده کند. فایل‌های TTF و OTF کار می‌کنند.</string>
+    <string name="font_delete_title">قلم حذف شود؟</string>
+    <string name="font_delete_text">قلم «%1$s» از برنامه حذف می‌شود. کتاب‌هایی که با آن خوانده می‌شدند به قلم داخلی برمی‌گردند.</string>
+
+    <!-- First-run intro -->
+    <string name="intro_skip">رد شدن</string>
+    <string name="intro_next">بعدی</string>
+    <string name="intro_step">مرحلهٔ %1$d از %2$d</string>
+    <string name="intro_title">هنگام مطالعه، تلفنتان فقط یک کتاب است</string>
+    <string name="intro_text">کتاب را باز کنید و تلفن ساکت می‌شود. ببندیدش، دوباره تلفن است.</string>
+    <string name="intro_silence_label">سکوت.</string>
+    <string name="intro_silence_text">اعلان‌ها تا وقتی مطالعه را تمام کنید ساکت می‌مانند. تماس‌ها و زنگ‌های هشدار همچنان می‌رسند.</string>
+    <string name="intro_page_label">فقط صفحه.</string>
+    <string name="intro_page_text">نه ساعتی، نه نمادی. با گوشه‌های پایین صفحه‌نمایش یا دکمه‌های صدا ورق بزنید.</string>
+    <string name="intro_exit_label">برای خروج نگه دارید.</string>
+    <string name="intro_exit_text">برای بستن کتاب، «%1$s» را در منو فشار دهید و نگه دارید.</string>
+    <string name="intro_no_nagging">بدون یادآوری، بدون هدف، بدون تبلیغات.</string>
+    <string name="buttons_title">ورق زدن با دکمه‌های صدا</string>
+    <string name="buttons_forward_text">بیایید ببینیم روی این تلفن کار می‌کنند یا نه. دکمهٔ صدایی را که می‌خواهید با آن جلو بروید فشار دهید.</string>
+    <string name="buttons_back_text">حالا دیگری را فشار دهید: با آن به عقب می‌روید.</string>
+    <string name="buttons_both_text">در آخر، هر دو را با هم فشار دهید. وقتی صفحه فقط به دکمه‌ها پاسخ می‌دهد، این کار منو را باز می‌کند.</string>
+    <string name="buttons_same">این همان دکمه است. دیگری را فشار دهید.</string>
+    <string name="buttons_row_forward">جلو</string>
+    <string name="buttons_row_back">عقب</string>
+    <string name="buttons_row_menu">منو</string>
+    <string name="buttons_press_forward">دکمه‌ای را فشار دهید…</string>
+    <string name="buttons_press_back">دیگری را فشار دهید…</string>
+    <string name="buttons_press_both">هر دو را با هم فشار دهید…</string>
+    <string name="buttons_later">بعدی</string>
+    <string name="buttons_volume_up">افزایش صدا</string>
+    <string name="buttons_volume_down">کاهش صدا</string>
+    <string name="buttons_both">هر دو با هم</string>
+    <string name="buttons_menu_by_touch">ضربه در وسط یا اشارهٔ برگشت</string>
+    <string name="buttons_skip">کار نمی‌کند؟ رد شدن</string>
+    <string name="buttons_skip_both">نمی‌توانید هر دو را فشار دهید؟ رد شدن از این مرحله</string>
+    <string name="buttons_ready_title">آماده‌اید که فقط با دکمه‌ها بخوانید</string>
+    <string name="buttons_ready_text">لمس را خاموش کنید تا صفحه‌نمایش فقط یک صفحه شود، مثل کتاب‌خوان الکترونیکی. رویش ضربه بزنید یا شستتان را رویش بگذارید: متن تکان نمی‌خورد.</string>
+    <string name="buttons_ready_where">«%1$s» را در تنظیمات ← مطالعه روشن کنید.</string>
+    <string name="buttons_work_title">دکمه‌های صدا کار می‌کنند</string>
+    <string name="buttons_work_text">در همهٔ کتاب‌ها ورق می‌زنند. فشردن هر دو با هم کار نکرد، پس منو با ضربه در وسط یا اشارهٔ برگشت باز می‌شود.</string>
+    <string name="buttons_skipped_title">پس با ضربه زدن ورق بزنید</string>
+    <string name="buttons_skipped_text">دو گوشهٔ پایین صفحه‌نمایش ورق می‌زنند و وسط آن منو را باز می‌کند. ضربه در جاهای دیگر کاری نمی‌کند، پس تلفن را هر طور که راحتید نگه دارید.</string>
+    <string name="buttons_skipped_why">شاید برنامهٔ دیگری یا یکی از ویژگی‌های دسترس‌پذیری از این دکمه‌ها استفاده می‌کند. می‌توانید دوباره آن‌ها را در تنظیمات ← مطالعه راه‌اندازی کنید.</string>
+    <string name="buttons_try_again">امتحان مجدد</string>
+    <string name="buttons_done">تمام</string>
+    <string name="buttons_picture">تلفنی با دکمه‌های صدا که صفحهٔ %1$d را نشان می‌دهد</string>
+    <string name="intro_silence_title">تلفنتان را هنگام مطالعه ساکت نگه دارید</string>
+    <string name="intro_silence_body">هنگام مطالعه، برنامه خودش «مزاحم نشوید» را برایتان روشن می‌کند. تماس‌ها و زنگ‌های هشدار همچنان می‌رسند. کتاب را ببندید و همه‌چیز به حالت عادی برمی‌گردد.</string>
+    <string name="intro_silence_once">برای این کار، Android به اجازهٔ شما نیاز دارد، فقط یک بار.</string>
+    <string name="intro_silence_next_screen">در صفحهٔ بعد</string>
+    <string name="intro_silence_find">در فهرست، %1$s را پیدا کنید، کلیدش را روشن کنید و به اینجا برگردید.</string>
+    <string name="intro_silence_switch">کلید کنار %1$s را روشن کنید و به اینجا برگردید.</string>
+    <string name="intro_silence_denied">دسترسی هنوز روشن نیست، پس هنگام مطالعه اعلان‌ها همچنان می‌آیند.</string>
+    <string name="intro_silence_where">کلید کنار %1$s را روشن کنید. در بعضی تلفن‌ها نام این فهرست «دسترسی مزاحم نشوید» یا «دسترسی به حالت‌ها» است.</string>
+    <string name="intro_silence_later">می‌توانید بعداً آن را در تنظیمات روشن کنید.</string>
+    <string name="intro_done_title">همه‌چیز آماده است</string>
+    <string name="intro_done_text">تا وقتی کتابی باز است، تلفنتان ساکت می‌ماند. برای خروج از کتاب، «%1$s» را در منو فشار دهید و نگه دارید.</string>
+    <string name="intro_add_book">افزودن کتاب</string>
+    <string name="intro_open_book">باز کردن کتاب</string>
+    <string name="settings_buttons_setup">راه‌اندازی دکمه‌ها</string>
+    <string name="settings_buttons_setup_hint">بررسی آن‌ها و انتخاب اینکه کدام به جلو ورق بزند</string>
+    <string name="settings_volume_keys_hint_up">افزایش صدا به جلو، کاهش صدا به عقب</string>
+</resources>

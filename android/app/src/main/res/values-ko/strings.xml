@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 서재 -->
+    <string name="library_continue">이어 읽기</string>
+    <string name="library_add_book">책 추가</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown 및 TXT</string>
+    <string name="library_add_description">책 추가</string>
+    <string name="library_others">다른 책</string>
+    <string name="library_settings">설정</string>
+    <string name="library_importing">책을 추가하는 중…</string>
+    <string name="library_importing_many">책을 추가하는 중: %1$d/%2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">파일 없음</string>
+
+    <string name="card_format">형식</string>
+    <string name="card_size">크기</string>
+    <string name="card_added">추가한 날짜</string>
+    <string name="card_delete">서재에서 삭제</string>
+    <string name="card_close">닫기</string>
+    <string name="delete_title">책을 삭제할까요?</string>
+    <string name="delete_text">‘%1$s’ 및 앱 안에 있는 파일 사본이 삭제됩니다. 원본 파일은 그대로 남아 있습니다.</string>
+    <string name="delete_confirm">삭제</string>
+    <string name="cancel">취소</string>
+    <string name="ok">확인</string>
+    <string name="action_read">읽기</string>
+
+    <string name="open_failed">파일을 열 수 없습니다. 지원되지 않는 형식이거나 파일이 손상되었습니다.</string>
+    <string name="import_failed_io">파일을 읽을 수 없습니다. 다른 앱에서 가져온 파일이라면 휴대전화에 저장한 다음 ‘+’로 추가하세요.</string>
+    <string name="already_in_library">‘%1$s’ 책은 이미 서재에 있습니다.</string>
+    <string name="nothing_to_open">열 수 있는 파일이 없습니다. 책 파일 자체를 공유하세요.</string>
+    <string name="book_missing">‘%1$s’ 파일이 이 기기에 없습니다. 같은 파일을 다시 추가하면 책이 읽던 위치 그대로 돌아옵니다.</string>
+    <string name="open_failed_reading">책을 열 수 없습니다. 파일이 손상되었거나 더 이상 읽을 수 없습니다.</string>
+    <string name="reopen_failed">책을 다시 여는 중에 앱이 예기치 않게 종료되었습니다. 독서 모드는 꺼졌으며 책은 서재에 있습니다.</string>
+    <string name="page_failed">책의 이 부분을 표시할 수 없습니다. 목차에서 이어서 읽을 수 있습니다.</string>
+
+    <!-- 권한 안내 -->
+    <string name="permission_title">책을 읽는 동안 휴대전화가 조용하도록</string>
+    <string name="permission_text">책을 읽는 동안 앱이 방해 금지 모드를 켭니다. 전화와 알람은 그대로 울립니다. 다 읽으면 모든 것이 원래대로 돌아갑니다. 다음 화면에서 이 앱의 스위치를 켜세요.</string>
+    <string name="permission_allow">허용</string>
+    <string name="permission_skip">허용 없이 읽기</string>
+
+    <!-- 의식 -->
+    <string name="ritual_silence_on">다 읽을 때까지 알림이 꺼집니다</string>
+    <string name="ritual_silence_back">알림이 다시 켜졌습니다</string>
+    <string name="ritual_silence_still_on">‘%1$s’ 모드가 아직 켜져 있을 수 있습니다. 앱에 이 모드를 끌 수 있는 액세스 권한이 더 이상 없습니다. 빠른 설정에서 끌 수 있습니다.</string>
+    <string name="ritual_read_for">%1$s 동안 읽었습니다</string>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d분</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d시간</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- 페이지 -->
+    <string name="zone_back">뒤로</string>
+    <string name="zone_menu">메뉴</string>
+    <string name="zone_forward">앞으로</string>
+    <string name="end_of_book">끝</string>
+    <string name="battery_low">배터리 부족</string>
+    <string name="a11y_next_page">다음 페이지</string>
+    <string name="a11y_previous_page">이전 페이지</string>
+
+    <!-- 메뉴 -->
+    <string name="menu_progress">%1$d%% 읽음</string>
+    <string name="menu_page_of">%1$d/%2$d페이지</string>
+    <string name="menu_seek">책 속 위치</string>
+    <string name="menu_back_to_page">%1$d페이지로 돌아가기</string>
+    <string name="menu_back_to_percent">%1$d%%로 돌아가기</string>
+    <string name="menu_contents">목차</string>
+    <string name="menu_go_to">이동</string>
+    <string name="menu_no_contents">이 책에는 목차가 없습니다</string>
+    <string name="menu_bookmarks">책갈피</string>
+    <string name="menu_search">검색</string>
+    <string name="search_hint">책에서 찾기</string>
+    <string name="search_nothing">검색 결과 없음</string>
+    <string name="menu_no_bookmarks">아직 책갈피가 없습니다. 메뉴의 책갈피 버튼을 누르면 지금 보고 있는 페이지가 표시됩니다.</string>
+    <string name="bookmark_add">이 페이지에 책갈피 추가</string>
+    <string name="bookmark_remove_here">이 페이지의 책갈피 삭제</string>
+    <string name="bookmark_remove">책갈피 삭제</string>
+    <string name="bookmark_page">%1$d페이지</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">나가기</string>
+    <string name="menu_hold_hint">길게 눌러 나가기</string>
+    <string name="menu_hold_short">길게 누르기</string>
+    <string name="menu_back">메뉴로 돌아가기</string>
+
+    <string name="appearance_title">보기 설정</string>
+    <string name="appearance_tone">색상</string>
+    <string name="appearance_font">글꼴</string>
+    <string name="appearance_size">크기</string>
+    <string name="appearance_margins">여백</string>
+    <string name="appearance_spacing">줄 간격</string>
+    <string name="appearance_alignment">정렬</string>
+    <string name="alignment_left">왼쪽 정렬</string>
+    <string name="alignment_justified">양쪽 정렬</string>
+    <string name="appearance_orientation">화면</string>
+    <string name="orientation_portrait">세로</string>
+    <string name="orientation_landscape">가로, 위쪽이 왼쪽</string>
+    <string name="orientation_reverse_portrait">세로, 위아래 반전</string>
+    <string name="orientation_reverse_landscape">가로, 위쪽이 오른쪽</string>
+    <string name="appearance_brightness">밝기</string>
+    <string name="brightness_system">시스템 설정 사용</string>
+    <string name="size_smaller">글자 작게</string>
+    <string name="size_larger">글자 크게</string>
+
+    <string name="tone_paper">종이</string>
+    <string name="tone_sepia">세피아</string>
+    <string name="tone_night">밤</string>
+    <string name="margins_narrow">좁게</string>
+    <string name="margins_medium">보통</string>
+    <string name="margins_wide">넓게</string>
+
+    <!-- 설정 -->
+    <string name="nav_back">뒤로</string>
+    <string name="settings_title">설정</string>
+    <string name="settings_reading">독서</string>
+    <string name="settings_zones">탭 영역</string>
+    <string name="settings_zones_hint">페이지를 넘기거나 메뉴를 열 때 탭하는 곳, 스크롤되는 책에서 드래그하는 곳입니다. 세로 화면과 가로 화면은 따로 설정됩니다. 변경하려면 하나를 탭하세요.</string>
+    <string name="settings_zones_edit">수정</string>
+    <string name="settings_zones_upright">세로 화면</string>
+    <string name="settings_zones_sideways">가로 화면</string>
+    <string name="zones_add">영역 추가</string>
+    <string name="zones_delete">영역 삭제</string>
+    <string name="zones_reset">기본 영역으로 되돌리기</string>
+    <string name="zones_turn">화면 회전</string>
+    <string name="zones_done">완료</string>
+    <string name="settings_volume_keys">볼륨 버튼으로 페이지 넘기기</string>
+    <string name="settings_volume_keys_hint">볼륨 낮추기는 다음 페이지, 볼륨 높이기는 이전 페이지</string>
+    <string name="settings_keys_only">버튼만 사용</string>
+    <string name="settings_keys_only_hint">화면이 터치에 반응하지 않습니다. 두 버튼을 함께 누르거나 뒤로 가기 동작으로 메뉴를 엽니다</string>
+    <string name="keys_only_hint_touch">터치 꺼짐</string>
+    <string name="keys_only_hint_menu">메뉴: 볼륨 버튼 두 개 함께</string>
+    <string name="settings_swipe_turns">스와이프로 페이지 넘기기</string>
+    <string name="settings_swipe_turns_hint">탭 영역과 함께 사용</string>
+    <string name="settings_orientation">화면 방향</string>
+    <string name="settings_orientation_hint">휴대전화를 돌려도 화면이 회전하지 않습니다. 읽기 메뉴의 ‘Aa’에서도 설정할 수 있습니다.</string>
+    <string name="settings_folders">책 폴더</string>
+    <string name="settings_folders_hint">이 폴더에 저장한 새 책은 자동으로 서재에 추가됩니다.</string>
+    <string name="settings_folder_add">폴더 연결</string>
+    <string name="settings_folder_remove">%1$s 연결 해제</string>
+    <string name="settings_silence">방해 금지 모드</string>
+    <string name="settings_silence_granted">액세스 허용됨: 책을 읽는 동안 알림이 울리지 않습니다. 전화와 알람은 울립니다.</string>
+    <string name="settings_silence_denied">액세스 없음: 알림을 받으며 읽게 됩니다.</string>
+    <string name="settings_silence_open">시스템 설정 열기</string>
+    <string name="settings_ask_on_entry">읽기 전에 묻기</string>
+    <string name="settings_ask_on_entry_hint">책을 열 때 권한이 필요한 이유를 설명합니다</string>
+    <string name="settings_send_log">오류 로그 보내기</string>
+    <string name="settings_send_log_hint">로그는 직접 보내지 않는 한 휴대전화에만 저장됩니다</string>
+    <string name="settings_about">앱 정보</string>
+    <string name="share_log_subject">%1$s 오류 로그</string>
+    <string name="log_empty">오류 로그가 비어 있습니다.</string>
+
+    <string name="about_version">버전 %1$s</string>
+    <string name="about_offline">인터넷 없이 작동합니다. 분석 도구도 광고도 없습니다.</string>
+    <string name="about_fonts">글꼴</string>
+    <string name="about_libraries">라이브러리</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">여백 자르기</string>
+    <string name="crop_auto">자동</string>
+    <string name="crop_manual">수동</string>
+    <string name="crop_none">안 함</string>
+    <string name="appearance_fixed_mode">넘기기 방식</string>
+    <string name="fixed_paged">페이지 단위</string>
+    <string name="fixed_continuous">연속</string>
+    <string name="about_app_license">앱 라이선스</string>
+    <string name="about_source">자유 소프트웨어입니다. GNU AGPL 3.0에 따라 공유하고 수정할 수 있습니다.</string>
+    <string name="crop_page">%1$d/%2$d페이지</string>
+    <string name="crop_odd">홀수 페이지</string>
+    <string name="crop_even">짝수 페이지</string>
+    <string name="crop_previous">같은 쪽의 이전 페이지</string>
+    <string name="crop_next">같은 쪽의 다음 페이지</string>
+    <string name="appearance_columns">2단</string>
+    <string name="columns_split">단별로</string>
+    <string name="columns_whole">페이지 전체</string>
+    <string name="fixed_scroll">스크롤</string>
+    <string name="zone_scroll">스크롤</string>
+    <string name="appearance_flow">넘기기 방식</string>
+    <string name="flow_pages">페이지 단위</string>
+    <string name="flow_scroll">스크롤</string>
+    <string name="zones_hint_select">영역을 탭하여 선택한 다음 영역이나 모서리를 드래그하세요.</string>
+    <string name="zones_hint_last_menu">마지막 메뉴 영역은 남겨 둡니다. 없으면 책에서 나갈 수 없습니다.</string>
+    <string name="zones_hint_last_scroll">마지막 스크롤 영역은 남겨 둡니다. 없으면 스크롤되는 책을 움직일 수 없습니다.</string>
+    <string name="zones_a11y_next">다음 영역 선택</string>
+    <string name="zones_a11y_left">왼쪽으로 이동</string>
+    <string name="zones_a11y_right">오른쪽으로 이동</string>
+    <string name="zones_a11y_up">위로 이동</string>
+    <string name="zones_a11y_down">아래로 이동</string>
+    <string name="zones_a11y_larger">크게</string>
+    <string name="zones_a11y_smaller">작게</string>
+    <string name="crop_hint">틀의 가장자리를 드래그해 화면에 남길 부분에 맞추세요.</string>
+    <string name="crop_a11y_smaller">모든 면을 더 자르기</string>
+    <string name="crop_a11y_larger">모든 면을 덜 자르기</string>
+    <string name="permission_denied">아직 액세스가 꺼져 있어 책을 읽는 동안 알림이 옵니다.</string>
+    <string name="permission_retry">다시 시도</string>
+    <string name="font_add">글꼴 추가</string>
+    <string name="font_remove">%1$s 삭제</string>
+    <string name="font_failed">이 휴대전화에서 사용할 수 있는 글꼴 파일이 아닙니다. TTF 및 OTF 파일을 사용할 수 있습니다.</string>
+    <string name="font_delete_title">글꼴을 삭제할까요?</string>
+    <string name="font_delete_text">‘%1$s’ 글꼴이 앱에서 삭제됩니다. 이 글꼴로 읽던 책은 기본 제공 글꼴로 돌아갑니다.</string>
+
+    <!-- 처음 실행 안내 -->
+    <string name="intro_skip">건너뛰기</string>
+    <string name="intro_next">다음</string>
+    <string name="intro_step">%2$d단계 중 %1$d단계</string>
+    <string name="intro_title">읽는 동안 휴대전화는 그저 한 권의 책입니다</string>
+    <string name="intro_text">책을 펴면 휴대전화가 조용해집니다. 책을 덮으면 다시 휴대전화가 됩니다.</string>
+    <string name="intro_silence_label">고요함.</string>
+    <string name="intro_silence_text">읽기를 마칠 때까지 알림이 울리지 않습니다. 전화와 알람은 그대로 울립니다.</string>
+    <string name="intro_page_label">오직 페이지만.</string>
+    <string name="intro_page_text">시계도, 아이콘도 없습니다. 화면 아래쪽 두 모서리나 볼륨 버튼으로 페이지를 넘기세요.</string>
+    <string name="intro_exit_label">길게 눌러 나가기.</string>
+    <string name="intro_exit_text">책을 닫으려면 메뉴에서 ‘%1$s’ 버튼을 길게 누르세요.</string>
+    <string name="intro_no_nagging">리마인더도, 목표도, 광고도 없습니다.</string>
+    <string name="buttons_title">볼륨 버튼으로 페이지 넘기기</string>
+    <string name="buttons_forward_text">이 휴대전화에서 볼륨 버튼이 작동하는지 확인해 보겠습니다. 다음 페이지로 넘길 때 사용할 볼륨 버튼을 누르세요.</string>
+    <string name="buttons_back_text">이제 다른 버튼을 누르세요. 이 버튼은 이전 페이지로 돌아갑니다.</string>
+    <string name="buttons_both_text">마지막으로 두 버튼을 함께 누르세요. 페이지가 버튼에만 반응할 때 이렇게 하면 메뉴가 열립니다.</string>
+    <string name="buttons_same">같은 버튼입니다. 다른 버튼을 누르세요.</string>
+    <string name="buttons_row_forward">앞으로</string>
+    <string name="buttons_row_back">뒤로</string>
+    <string name="buttons_row_menu">메뉴</string>
+    <string name="buttons_press_forward">버튼을 누르세요…</string>
+    <string name="buttons_press_back">다른 버튼을 누르세요…</string>
+    <string name="buttons_press_both">두 버튼을 함께 누르세요…</string>
+    <string name="buttons_later">다음 차례</string>
+    <string name="buttons_volume_up">볼륨 높이기</string>
+    <string name="buttons_volume_down">볼륨 낮추기</string>
+    <string name="buttons_both">두 버튼 함께</string>
+    <string name="buttons_menu_by_touch">가운데 탭 또는 뒤로 가기 동작</string>
+    <string name="buttons_skip">안 되나요? 건너뛰기</string>
+    <string name="buttons_skip_both">함께 누를 수 없나요? 건너뛰기</string>
+    <string name="buttons_ready_title">이제 버튼만으로 읽을 수 있습니다</string>
+    <string name="buttons_ready_text">터치를 끄면 화면이 전자책 단말기처럼 그저 페이지가 됩니다. 화면을 탭하거나 엄지를 올려놓아도 글이 움직이지 않습니다.</string>
+    <string name="buttons_ready_where">설정 → 독서에서 ‘%1$s’ 옵션을 켜세요.</string>
+    <string name="buttons_work_title">볼륨 버튼이 작동합니다</string>
+    <string name="buttons_work_text">모든 책에서 볼륨 버튼으로 페이지를 넘길 수 있습니다. 두 버튼을 함께 누르는 것은 작동하지 않아서, 메뉴는 가운데를 탭하거나 뒤로 가기 동작으로 엽니다.</string>
+    <string name="buttons_skipped_title">그럼 탭해서 페이지를 넘기세요</string>
+    <string name="buttons_skipped_text">화면 아래쪽 두 모서리를 탭하면 페이지가 넘어가고, 가운데를 탭하면 메뉴가 열립니다. 다른 곳을 탭하면 아무 일도 일어나지 않으니 휴대전화를 편하게 잡으세요.</string>
+    <string name="buttons_skipped_why">다른 앱이나 접근성 기능이 버튼을 사용하고 있을 수 있습니다. 설정 → 독서에서 다시 설정할 수 있습니다.</string>
+    <string name="buttons_try_again">다시 시도</string>
+    <string name="buttons_done">완료</string>
+    <string name="buttons_picture">볼륨 버튼이 있는 휴대전화, %1$d페이지 표시 중</string>
+    <string name="intro_silence_title">읽는 동안 휴대전화를 조용하게</string>
+    <string name="intro_silence_body">책을 읽는 동안 앱이 방해 금지 모드를 대신 켭니다. 전화와 알람은 그대로 울립니다. 책을 닫으면 모든 것이 원래대로 돌아갑니다.</string>
+    <string name="intro_silence_once">이를 위해 Android 권한이 필요합니다. 한 번만 허용하면 됩니다.</string>
+    <string name="intro_silence_next_screen">다음 화면에서</string>
+    <string name="intro_silence_find">목록에서 %1$s 앱을 찾아 스위치를 켠 다음 여기로 돌아오세요.</string>
+    <string name="intro_silence_switch">%1$s 앱의 스위치를 켠 다음 여기로 돌아오세요.</string>
+    <string name="intro_silence_denied">아직 액세스가 켜져 있지 않아 책을 읽는 동안 알림이 계속 옵니다.</string>
+    <string name="intro_silence_where">%1$s 옆의 스위치를 켜세요. 일부 휴대전화에서는 이 목록의 이름이 ‘방해 금지 모드 액세스’ 또는 ‘모드 액세스’입니다.</string>
+    <string name="intro_silence_later">나중에 설정에서 켤 수 있습니다.</string>
+    <string name="intro_done_title">준비가 끝났습니다</string>
+    <string name="intro_done_text">책이 열려 있는 동안 휴대전화는 조용합니다. 책에서 나가려면 메뉴에서 ‘%1$s’ 버튼을 길게 누르세요.</string>
+    <string name="intro_add_book">책 추가</string>
+    <string name="intro_open_book">책 열기</string>
+    <string name="settings_buttons_setup">버튼 설정</string>
+    <string name="settings_buttons_setup_hint">버튼을 확인하고 다음 페이지로 넘길 버튼을 선택합니다</string>
+    <string name="settings_volume_keys_hint_up">볼륨 높이기는 다음 페이지, 볼륨 낮추기는 이전 페이지</string>
+</resources>

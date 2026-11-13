@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 书架 -->
+    <string name="library_continue">继续阅读</string>
+    <string name="library_add_book">添加书籍</string>
+    <string name="library_formats_hint">EPUB、FB2、MOBI、AZW3、PDF、DjVu、DOC、DOCX、ODT、RTF、HTML、Markdown 和 TXT</string>
+    <string name="library_add_description">添加书籍</string>
+    <string name="library_others">其他书籍</string>
+    <string name="library_settings">设置</string>
+    <string name="library_importing">正在添加书籍…</string>
+    <string name="library_importing_many">正在添加书籍：%1$d / %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">无文件</string>
+
+    <string name="card_format">格式</string>
+    <string name="card_size">大小</string>
+    <string name="card_added">添加时间</string>
+    <string name="card_delete">从书架移除</string>
+    <string name="card_close">关闭</string>
+    <string name="delete_title">要移除这本书吗？</string>
+    <string name="delete_text">“%1$s”及其在应用内的文件副本将被移除。原文件仍保留在原处。</string>
+    <string name="delete_confirm">移除</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="action_read">阅读</string>
+
+    <string name="open_failed">无法打开文件：格式不受支持，或文件已损坏。</string>
+    <string name="import_failed_io">无法读取文件。如果它来自其他应用，请先将其保存到手机，再通过“+”添加。</string>
+    <string name="already_in_library">“%1$s”已在书架中。</string>
+    <string name="nothing_to_open">这里没有可打开的文件。请分享书籍文件本身。</string>
+    <string name="book_missing">此设备上没有“%1$s”的文件。再次添加同一个文件，这本书就会回到原来的位置。</string>
+    <string name="open_failed_reading">无法打开这本书：文件已损坏或无法再读取。</string>
+    <string name="reopen_failed">重新打开您的书时，应用意外关闭。阅读模式已关闭，书仍在书架中。</string>
+    <string name="page_failed">书中的这一部分无法排版。您可以通过目录继续阅读。</string>
+
+    <!-- 权限说明 -->
+    <string name="permission_title">让手机在您阅读时保持安静</string>
+    <string name="permission_text">您阅读时，应用会开启勿扰模式。来电和闹钟仍会响起。读完后，一切恢复原样。请在下一个屏幕上开启此应用的开关。</string>
+    <string name="permission_allow">允许</string>
+    <string name="permission_skip">直接阅读</string>
+
+    <!-- 仪式 -->
+    <string name="ritual_silence_on">读完之前，通知保持关闭</string>
+    <string name="ritual_silence_back">通知已恢复</string>
+    <string name="ritual_silence_still_on">“%1$s”模式可能仍处于开启状态：应用已无权将其关闭。您可以在快捷设置中关闭它。</string>
+    <string name="ritual_read_for">您阅读了 %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- 书页 -->
+    <string name="zone_back">上一页</string>
+    <string name="zone_menu">菜单</string>
+    <string name="zone_forward">下一页</string>
+    <string name="end_of_book">全书完</string>
+    <string name="battery_low">电量低</string>
+    <string name="a11y_next_page">下一页</string>
+    <string name="a11y_previous_page">上一页</string>
+
+    <!-- 菜单 -->
+    <string name="menu_progress">已读 %1$d%%</string>
+    <string name="menu_page_of">第 %1$d 页，共 %2$d 页</string>
+    <string name="menu_seek">书中位置</string>
+    <string name="menu_back_to_page">返回第 %1$d 页</string>
+    <string name="menu_back_to_percent">返回 %1$d%%</string>
+    <string name="menu_contents">目录</string>
+    <string name="menu_go_to">跳转</string>
+    <string name="menu_no_contents">这本书没有目录</string>
+    <string name="menu_bookmarks">书签</string>
+    <string name="menu_search">搜索</string>
+    <string name="search_hint">在书中查找</string>
+    <string name="search_nothing">未找到结果</string>
+    <string name="menu_no_bookmarks">还没有书签。菜单中的书签按钮可以标记您当前所在的页面。</string>
+    <string name="bookmark_add">为此页添加书签</string>
+    <string name="bookmark_remove_here">移除此页的书签</string>
+    <string name="bookmark_remove">移除书签</string>
+    <string name="bookmark_page">第 %1$d 页</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">退出</string>
+    <string name="menu_hold_hint">长按退出</string>
+    <string name="menu_hold_short">长按</string>
+    <string name="menu_back">返回菜单</string>
+
+    <string name="appearance_title">外观</string>
+    <string name="appearance_tone">色调</string>
+    <string name="appearance_font">字体</string>
+    <string name="appearance_size">字号</string>
+    <string name="appearance_margins">页边距</string>
+    <string name="appearance_spacing">行距</string>
+    <string name="appearance_alignment">对齐</string>
+    <string name="alignment_left">左对齐</string>
+    <string name="alignment_justified">两端对齐</string>
+    <string name="appearance_orientation">屏幕</string>
+    <string name="orientation_portrait">竖屏</string>
+    <string name="orientation_landscape">横屏，顶部朝左</string>
+    <string name="orientation_reverse_portrait">竖屏，上下颠倒</string>
+    <string name="orientation_reverse_landscape">横屏，顶部朝右</string>
+    <string name="appearance_brightness">亮度</string>
+    <string name="brightness_system">跟随系统</string>
+    <string name="size_smaller">缩小字号</string>
+    <string name="size_larger">放大字号</string>
+
+    <string name="tone_paper">纸张</string>
+    <string name="tone_sepia">棕褐</string>
+    <string name="tone_night">夜间</string>
+    <string name="margins_narrow">窄</string>
+    <string name="margins_medium">中</string>
+    <string name="margins_wide">宽</string>
+
+    <!-- 设置 -->
+    <string name="nav_back">返回</string>
+    <string name="settings_title">设置</string>
+    <string name="settings_reading">阅读</string>
+    <string name="settings_zones">点按区域</string>
+    <string name="settings_zones_hint">点按哪里翻页、打开菜单，以及书籍滚动时在哪里拖动。竖屏和横屏各有一套：点按其中一个即可修改。</string>
+    <string name="settings_zones_edit">编辑</string>
+    <string name="settings_zones_upright">竖屏</string>
+    <string name="settings_zones_sideways">横屏</string>
+    <string name="zones_add">添加区域</string>
+    <string name="zones_delete">删除区域</string>
+    <string name="zones_reset">恢复默认区域</string>
+    <string name="zones_turn">旋转屏幕</string>
+    <string name="zones_done">完成</string>
+    <string name="settings_volume_keys">用音量键翻页</string>
+    <string name="settings_volume_keys_hint">音量减：下一页；音量加：上一页</string>
+    <string name="settings_keys_only">仅用按键</string>
+    <string name="settings_keys_only_hint">屏幕不响应触摸。同时按两个按键或使用返回手势可打开菜单</string>
+    <string name="keys_only_hint_touch">触摸已关闭</string>
+    <string name="keys_only_hint_menu">菜单：同时按两个音量键</string>
+    <string name="settings_swipe_turns">滑动翻页</string>
+    <string name="settings_swipe_turns_hint">可与点按区域同时使用</string>
+    <string name="settings_orientation">屏幕方向</string>
+    <string name="settings_orientation_hint">转动手机不会旋转屏幕。也可在阅读菜单的“Aa”中设置。</string>
+    <string name="settings_folders">书籍文件夹</string>
+    <string name="settings_folders_hint">保存到这些文件夹中的新书会自动加入书架。</string>
+    <string name="settings_folder_add">关联文件夹</string>
+    <string name="settings_folder_remove">取消关联 %1$s</string>
+    <string name="settings_silence">勿扰模式</string>
+    <string name="settings_silence_granted">已授权：阅读时通知保持静音。来电和闹钟仍会响起。</string>
+    <string name="settings_silence_denied">未授权：阅读时会收到通知。</string>
+    <string name="settings_silence_open">打开系统设置</string>
+    <string name="settings_ask_on_entry">阅读前询问</string>
+    <string name="settings_ask_on_entry_hint">打开书籍时说明所需的权限</string>
+    <string name="settings_send_log">发送错误日志</string>
+    <string name="settings_send_log_hint">除非您主动发送，日志只保存在手机上</string>
+    <string name="settings_about">关于</string>
+    <string name="share_log_subject">%1$s 错误日志</string>
+    <string name="log_empty">错误日志为空。</string>
+
+    <string name="about_version">版本 %1$s</string>
+    <string name="about_offline">无需联网即可使用。没有统计分析，没有广告。</string>
+    <string name="about_fonts">字体</string>
+    <string name="about_libraries">第三方库</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">裁剪白边</string>
+    <string name="crop_auto">自动</string>
+    <string name="crop_manual">手动</string>
+    <string name="crop_none">不裁剪</string>
+    <string name="appearance_fixed_mode">翻页方式</string>
+    <string name="fixed_paged">分页</string>
+    <string name="fixed_continuous">连续</string>
+    <string name="about_app_license">应用许可</string>
+    <string name="about_source">自由软件：您可以依照 GNU AGPL 3.0 分享和修改它。</string>
+    <string name="crop_page">第 %1$d 页，共 %2$d 页</string>
+    <string name="crop_odd">奇数页</string>
+    <string name="crop_even">偶数页</string>
+    <string name="crop_previous">这一侧的上一页</string>
+    <string name="crop_next">这一侧的下一页</string>
+    <string name="appearance_columns">双栏</string>
+    <string name="columns_split">逐栏</string>
+    <string name="columns_whole">整页</string>
+    <string name="fixed_scroll">滚动</string>
+    <string name="zone_scroll">滚动</string>
+    <string name="appearance_flow">翻页方式</string>
+    <string name="flow_pages">分页</string>
+    <string name="flow_scroll">滚动</string>
+    <string name="zones_hint_select">点按一个区域即可选中它，然后拖动它或它的四角。</string>
+    <string name="zones_hint_last_menu">最后一个菜单区域会保留：没有它就无法离开书籍。</string>
+    <string name="zones_hint_last_scroll">最后一个滚动区域会保留：没有它，滚动的书就无法移动。</string>
+    <string name="zones_a11y_next">选择下一个区域</string>
+    <string name="zones_a11y_left">向左移动</string>
+    <string name="zones_a11y_right">向右移动</string>
+    <string name="zones_a11y_up">向上移动</string>
+    <string name="zones_a11y_down">向下移动</string>
+    <string name="zones_a11y_larger">放大</string>
+    <string name="zones_a11y_smaller">缩小</string>
+    <string name="crop_hint">拖动边框的边缘，框住要保留在屏幕上的内容。</string>
+    <string name="crop_a11y_smaller">四边多裁一些</string>
+    <string name="crop_a11y_larger">四边少裁一些</string>
+    <string name="permission_denied">权限仍未开启，阅读时会收到通知。</string>
+    <string name="permission_retry">重试</string>
+    <string name="font_add">添加字体</string>
+    <string name="font_remove">移除 %1$s</string>
+    <string name="font_failed">这不是此手机可用的字体文件。支持 TTF 和 OTF 文件。</string>
+    <string name="font_delete_title">要移除这个字体吗？</string>
+    <string name="font_delete_text">“%1$s”将从应用中移除。使用该字体阅读的书会恢复为内置字体。</string>
+
+    <!-- 首次启动引导 -->
+    <string name="intro_skip">跳过</string>
+    <string name="intro_next">下一步</string>
+    <string name="intro_step">第 %1$d 步，共 %2$d 步</string>
+    <string name="intro_title">阅读时，手机只是一本书</string>
+    <string name="intro_text">打开书，手机就安静下来。合上书，它又是手机了。</string>
+    <string name="intro_silence_label">安静。</string>
+    <string name="intro_silence_text">停止阅读之前，通知保持静音。来电和闹钟仍会响起。</string>
+    <string name="intro_page_label">只有书页。</string>
+    <string name="intro_page_text">没有时钟，没有图标。点按屏幕底部的两个角或按音量键即可翻页。</string>
+    <string name="intro_exit_label">长按退出。</string>
+    <string name="intro_exit_text">要合上书，请在菜单中长按“%1$s”。</string>
+    <string name="intro_no_nagging">没有提醒，没有目标，没有广告。</string>
+    <string name="buttons_title">用音量键翻页</string>
+    <string name="buttons_forward_text">我们来确认音量键在这部手机上能否使用。请按下您想用来翻到下一页的音量键。</string>
+    <string name="buttons_back_text">现在按另一个：它用来翻到上一页。</string>
+    <string name="buttons_both_text">最后，同时按下两个键。当书页只响应按键时，这样可以打开菜单。</string>
+    <string name="buttons_same">这是同一个键。请按另一个。</string>
+    <string name="buttons_row_forward">下一页</string>
+    <string name="buttons_row_back">上一页</string>
+    <string name="buttons_row_menu">菜单</string>
+    <string name="buttons_press_forward">请按一个键…</string>
+    <string name="buttons_press_back">请按另一个键…</string>
+    <string name="buttons_press_both">请同时按两个键…</string>
+    <string name="buttons_later">稍后</string>
+    <string name="buttons_volume_up">音量加</string>
+    <string name="buttons_volume_down">音量减</string>
+    <string name="buttons_both">两键同时</string>
+    <string name="buttons_menu_by_touch">点按中间或返回手势</string>
+    <string name="buttons_skip">无法使用？跳过</string>
+    <string name="buttons_skip_both">无法同时按？跳过此步</string>
+    <string name="buttons_ready_title">您可以只用按键阅读了</string>
+    <string name="buttons_ready_text">关闭触摸后，屏幕就只是一张书页，就像电子阅读器一样。点按屏幕或把拇指搭在上面，文字都不会动。</string>
+    <string name="buttons_ready_where">在“设置”→“阅读”中开启“%1$s”。</string>
+    <string name="buttons_work_title">音量键可以使用</string>
+    <string name="buttons_work_text">它们会在每本书中翻页。同时按两个键没有反应，所以要点按中间或使用返回手势打开菜单。</string>
+    <string name="buttons_skipped_title">那就点按翻页</string>
+    <string name="buttons_skipped_text">点按屏幕底部的两个角即可翻页，点按中间可打开菜单。点按其他位置不会有反应，所以手机怎么拿都行。</string>
+    <string name="buttons_skipped_why">其他应用或无障碍功能可能占用了这些按键。您可以在“设置”→“阅读”中重新设置。</string>
+    <string name="buttons_try_again">重试</string>
+    <string name="buttons_done">完成</string>
+    <string name="buttons_picture">一部带音量键的手机，显示第 %1$d 页</string>
+    <string name="intro_silence_title">让手机在您阅读时保持安静</string>
+    <string name="intro_silence_body">您阅读时，应用会为您开启勿扰模式。来电和闹钟仍会响起。合上书，一切恢复如常。</string>
+    <string name="intro_silence_once">Android 需要您授予权限，只需一次。</string>
+    <string name="intro_silence_next_screen">在下一个屏幕上</string>
+    <string name="intro_silence_find">在列表中找到 %1$s，开启开关，然后返回这里。</string>
+    <string name="intro_silence_switch">开启 %1$s 的开关，然后返回这里。</string>
+    <string name="intro_silence_denied">权限尚未开启，阅读时仍会收到通知。</string>
+    <string name="intro_silence_where">开启 %1$s 旁边的开关。在某些手机上，这个列表名为“勿扰权限”或“模式权限”。</string>
+    <string name="intro_silence_later">您可以稍后在“设置”中开启。</string>
+    <string name="intro_done_title">一切就绪</string>
+    <string name="intro_done_text">打开书时，手机会保持安静。要离开书籍，请在菜单中长按“%1$s”。</string>
+    <string name="intro_add_book">添加书籍</string>
+    <string name="intro_open_book">打开书籍</string>
+    <string name="settings_buttons_setup">设置按键</string>
+    <string name="settings_buttons_setup_hint">检查按键，并选择哪个用来翻到下一页</string>
+    <string name="settings_volume_keys_hint_up">音量加：下一页；音量减：上一页</string>
+</resources>

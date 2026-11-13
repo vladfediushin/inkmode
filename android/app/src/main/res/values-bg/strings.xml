@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Библиотека -->
+    <string name="library_continue">Продължи</string>
+    <string name="library_add_book">Добави книга</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown и TXT</string>
+    <string name="library_add_description">Добавяне на книги</string>
+    <string name="library_others">Други книги</string>
+    <string name="library_settings">Настройки</string>
+    <string name="library_importing">Добавям книгата…</string>
+    <string name="library_importing_many">Добавям книги: %1$d от %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">няма файл</string>
+
+    <string name="card_format">Формат</string>
+    <string name="card_size">Размер</string>
+    <string name="card_added">Добавена</string>
+    <string name="card_delete">Премахни от библиотеката</string>
+    <string name="card_close">Затвори</string>
+    <string name="delete_title">Да се премахне ли книгата?</string>
+    <string name="delete_text">„%1$s“ и копието на файла ѝ в приложението ще бъдат премахнати. Оригиналният файл остава на мястото си.</string>
+    <string name="delete_confirm">Премахни</string>
+    <string name="cancel">Отказ</string>
+    <string name="ok">ОК</string>
+    <string name="action_read">Чети</string>
+
+    <string name="open_failed">Файлът не може да се отвори: форматът не се поддържа или файлът е повреден.</string>
+    <string name="import_failed_io">Файлът не може да се прочете. Ако идва от друго приложение, запазете го в телефона и го добавете с „+“.</string>
+    <string name="already_in_library">„%1$s“ вече е в библиотеката.</string>
+    <string name="nothing_to_open">Тук няма файл за отваряне. Споделете самия файл на книгата.</string>
+    <string name="book_missing">Файлът на „%1$s“ не е на това устройство. Добавете същия файл отново и книгата ще се върне на същото място.</string>
+    <string name="open_failed_reading">Книгата не може да се отвори: файлът е повреден или вече не може да се чете.</string>
+    <string name="reopen_failed">Приложението неочаквано се затвори, докато отваряше книгата ви. Режимът на четене е изключен, книгата е в библиотеката.</string>
+    <string name="page_failed">Тази част от книгата не можа да бъде оформена. Можете да продължите от съдържанието.</string>
+
+    <!-- Обяснение на разрешението -->
+    <string name="permission_title">За да мълчи телефонът, докато четете</string>
+    <string name="permission_text">Докато четете, приложението включва „Не безпокойте“. Обажданията и будилниците се чуват. Когато приключите, всичко се връща както е било. На следващия екран включете превключвателя за това приложение.</string>
+    <string name="permission_allow">Разреши</string>
+    <string name="permission_skip">Чети без това</string>
+
+    <!-- Ритуали -->
+    <string name="ritual_silence_on">Известията са изключени до края на четенето</string>
+    <string name="ritual_silence_back">Известията са включени отново</string>
+    <string name="ritual_silence_still_on">Режимът „%1$s“ може още да е включен: приложението вече няма достъп да го изключи. Можете да го изключите от бързите настройки.</string>
+    <string name="ritual_read_for">Четохте %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d минута</item>
+        <item quantity="other">%d минути</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d час</item>
+        <item quantity="other">%d часа</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s и %2$s</string>
+
+    <!-- Страница -->
+    <string name="zone_back">Назад</string>
+    <string name="zone_menu">Меню</string>
+    <string name="zone_forward">Напред</string>
+    <string name="end_of_book">Краят</string>
+    <string name="battery_low">Батерията е изтощена</string>
+    <string name="a11y_next_page">Следваща страница</string>
+    <string name="a11y_previous_page">Предишна страница</string>
+
+    <!-- Меню -->
+    <string name="menu_progress">Прочетено: %1$d%%</string>
+    <string name="menu_page_of">Стр. %1$d от %2$d</string>
+    <string name="menu_seek">Място в книгата</string>
+    <string name="menu_back_to_page">Обратно към стр. %1$d</string>
+    <string name="menu_back_to_percent">Обратно към %1$d%%</string>
+    <string name="menu_contents">Съдържание</string>
+    <string name="menu_go_to">Отиди на</string>
+    <string name="menu_no_contents">Тази книга няма съдържание</string>
+    <string name="menu_bookmarks">Отметки</string>
+    <string name="menu_search">Търсене</string>
+    <string name="search_hint">Търсене в книгата</string>
+    <string name="search_nothing">Няма резултати</string>
+    <string name="menu_no_bookmarks">Още няма отметки. Бутонът с лентичката в менюто отбелязва страницата, на която сте.</string>
+    <string name="bookmark_add">Добави отметка към тази страница</string>
+    <string name="bookmark_remove_here">Премахни отметката от тази страница</string>
+    <string name="bookmark_remove">Премахни отметката</string>
+    <string name="bookmark_page">Стр. %1$d</string>
+    <string name="menu_appearance_short">Аа</string>
+    <string name="menu_exit">Изход</string>
+    <string name="menu_hold_hint">Задръжте за изход</string>
+    <string name="menu_hold_short">задръжте</string>
+    <string name="menu_back">Обратно към менюто</string>
+
+    <string name="appearance_title">Външен вид</string>
+    <string name="appearance_tone">Тон</string>
+    <string name="appearance_font">Шрифт</string>
+    <string name="appearance_size">Размер</string>
+    <string name="appearance_margins">Полета</string>
+    <string name="appearance_spacing">Разредка</string>
+    <string name="appearance_alignment">Подравняване</string>
+    <string name="alignment_left">Отляво</string>
+    <string name="alignment_justified">Двустранно</string>
+    <string name="appearance_orientation">Екран</string>
+    <string name="orientation_portrait">Вертикално</string>
+    <string name="orientation_landscape">Хоризонтално, горе вляво</string>
+    <string name="orientation_reverse_portrait">Вертикално, наобратно</string>
+    <string name="orientation_reverse_landscape">Хоризонтално, горе вдясно</string>
+    <string name="appearance_brightness">Яркост</string>
+    <string name="brightness_system">Както в системата</string>
+    <string name="size_smaller">По-дребен текст</string>
+    <string name="size_larger">По-едър текст</string>
+
+    <string name="tone_paper">Хартия</string>
+    <string name="tone_sepia">Сепия</string>
+    <string name="tone_night">Нощ</string>
+    <string name="margins_narrow">Тесни</string>
+    <string name="margins_medium">Средни</string>
+    <string name="margins_wide">Широки</string>
+
+    <!-- Настройки -->
+    <string name="nav_back">Назад</string>
+    <string name="settings_title">Настройки</string>
+    <string name="settings_reading">Четене</string>
+    <string name="settings_zones">Зони за докосване</string>
+    <string name="settings_zones_hint">Къде да докосвате, за да обръщате страниците и да отваряте менюто, и къде да плъзгате, когато книгата се превърта. Вертикалният и хоризонталният екран имат отделни зони: докоснете някоя, за да я промените.</string>
+    <string name="settings_zones_edit">Промени</string>
+    <string name="settings_zones_upright">Вертикален екран</string>
+    <string name="settings_zones_sideways">Хоризонтален екран</string>
+    <string name="zones_add">Добави зона</string>
+    <string name="zones_delete">Изтрий зоната</string>
+    <string name="zones_reset">Върни зоните по подразбиране</string>
+    <string name="zones_turn">Завърти екрана</string>
+    <string name="zones_done">Готово</string>
+    <string name="settings_volume_keys">Обръщане с бутоните за звука</string>
+    <string name="settings_volume_keys_hint">Намаляването на звука е напред, усилването е назад</string>
+    <string name="settings_keys_only">Само бутони</string>
+    <string name="settings_keys_only_hint">Екранът не реагира на докосване. Менюто се отваря с двата бутона заедно или с жеста за назад</string>
+    <string name="keys_only_hint_touch">Докосването е изключено</string>
+    <string name="keys_only_hint_menu">Меню: двата бутона за звука</string>
+    <string name="settings_swipe_turns">Обръщане с плъзгане</string>
+    <string name="settings_swipe_turns_hint">Освен зоните за докосване</string>
+    <string name="settings_orientation">Ориентация на екрана</string>
+    <string name="settings_orientation_hint">Завъртането на телефона не върти екрана. Може и от менюто за четене, под „Aa“.</string>
+    <string name="settings_folders">Папки с книги</string>
+    <string name="settings_folders_hint">Новите книги, запазени в тези папки, се добавят в библиотеката сами.</string>
+    <string name="settings_folder_add">Свържи папка</string>
+    <string name="settings_folder_remove">Прекъсни връзката с %1$s</string>
+    <string name="settings_silence">Не безпокойте</string>
+    <string name="settings_silence_granted">Има достъп: докато четете, известията мълчат. Обажданията и будилниците се чуват.</string>
+    <string name="settings_silence_denied">Няма достъп: четете с известия.</string>
+    <string name="settings_silence_open">Отвори системните настройки</string>
+    <string name="settings_ask_on_entry">Питай преди четене</string>
+    <string name="settings_ask_on_entry_hint">Обяснява разрешението, когато отворите книга</string>
+    <string name="settings_send_log">Изпрати дневника с грешки</string>
+    <string name="settings_send_log_hint">Дневникът остава в телефона, освен ако не го изпратите</string>
+    <string name="settings_about">Относно</string>
+    <string name="share_log_subject">Дневник с грешки на %1$s</string>
+    <string name="log_empty">Дневникът с грешки е празен.</string>
+
+    <string name="about_version">Версия %1$s</string>
+    <string name="about_offline">Работи без интернет. Без анализи и реклами.</string>
+    <string name="about_fonts">Шрифтове</string>
+    <string name="about_libraries">Библиотеки</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Изрязване на полетата</string>
+    <string name="crop_auto">Авто</string>
+    <string name="crop_manual">Ръчно</string>
+    <string name="crop_none">Без</string>
+    <string name="appearance_fixed_mode">Четене</string>
+    <string name="fixed_paged">По страници</string>
+    <string name="fixed_continuous">Непрекъснато</string>
+    <string name="about_app_license">Лиценз на приложението</string>
+    <string name="about_source">Свободен софтуер: можете да го споделяте и променяте при условията на GNU AGPL 3.0.</string>
+    <string name="crop_page">Страница %1$d от %2$d</string>
+    <string name="crop_odd">Нечетни</string>
+    <string name="crop_even">Четни</string>
+    <string name="crop_previous">Предишна страница от тази страна</string>
+    <string name="crop_next">Следваща страница от тази страна</string>
+    <string name="appearance_columns">Две колони</string>
+    <string name="columns_split">Колона по колона</string>
+    <string name="columns_whole">Цяла страница</string>
+    <string name="fixed_scroll">Превъртане</string>
+    <string name="zone_scroll">Превърти</string>
+    <string name="appearance_flow">Четене</string>
+    <string name="flow_pages">По страници</string>
+    <string name="flow_scroll">Превъртане</string>
+    <string name="zones_hint_select">Докоснете зона, за да я изберете, после дърпайте нея или ъглите ѝ.</string>
+    <string name="zones_hint_last_menu">Последната зона за менюто остава: без нея книгата не може да се напусне.</string>
+    <string name="zones_hint_last_scroll">Последната зона за превъртане остава: без нея книга с превъртане не може да се движи.</string>
+    <string name="zones_a11y_next">Избери следващата зона</string>
+    <string name="zones_a11y_left">Премести наляво</string>
+    <string name="zones_a11y_right">Премести надясно</string>
+    <string name="zones_a11y_up">Премести нагоре</string>
+    <string name="zones_a11y_down">Премести надолу</string>
+    <string name="zones_a11y_larger">Увеличи</string>
+    <string name="zones_a11y_smaller">Намали</string>
+    <string name="crop_hint">Дърпайте краищата на рамката до това, което трябва да остане на екрана.</string>
+    <string name="crop_a11y_smaller">Изрежи повече от всички страни</string>
+    <string name="crop_a11y_larger">Изрежи по-малко от всички страни</string>
+    <string name="permission_denied">Достъпът още е изключен, затова известията ще идват, докато четете.</string>
+    <string name="permission_retry">Опитай отново</string>
+    <string name="font_add">Добави шрифт</string>
+    <string name="font_remove">Премахни %1$s</string>
+    <string name="font_failed">Това не е шрифт, който телефонът може да използва. Работят файлове TTF и OTF.</string>
+    <string name="font_delete_title">Да се премахне ли шрифтът?</string>
+    <string name="font_delete_text">„%1$s“ ще бъде премахнат от приложението. Книгите, четени с него, се връщат към вградения шрифт.</string>
+
+    <!-- Въведение при първо стартиране -->
+    <string name="intro_skip">Пропусни</string>
+    <string name="intro_next">Напред</string>
+    <string name="intro_step">Стъпка %1$d от %2$d</string>
+    <string name="intro_title">Докато четете, телефонът е просто книга</string>
+    <string name="intro_text">Отворите книга и телефонът млъква. Затворите я и пак е телефон.</string>
+    <string name="intro_silence_label">Тишина.</string>
+    <string name="intro_silence_text">Известията мълчат, докато не спрете да четете. Обажданията и будилниците се чуват.</string>
+    <string name="intro_page_label">Само страницата.</string>
+    <string name="intro_page_text">Без часовник, без икони. Страниците се обръщат с долните ъгли на екрана или с бутоните за звука.</string>
+    <string name="intro_exit_label">Задръжте за изход.</string>
+    <string name="intro_exit_text">За да затворите книгата, задръжте „%1$s“ в менюто.</string>
+    <string name="intro_no_nagging">Без напомняния, цели и реклами.</string>
+    <string name="buttons_title">Обръщане с бутоните за звука</string>
+    <string name="buttons_forward_text">Да проверим дали работят на този телефон. Натиснете бутона за звука, с който искате да обръщате напред.</string>
+    <string name="buttons_back_text">Сега натиснете другия: той ще връща назад.</string>
+    <string name="buttons_both_text">Накрая натиснете двата заедно. Когато страницата реагира само на бутоните, така се отваря менюто.</string>
+    <string name="buttons_same">Това е същият бутон. Натиснете другия.</string>
+    <string name="buttons_row_forward">Напред</string>
+    <string name="buttons_row_back">Назад</string>
+    <string name="buttons_row_menu">Меню</string>
+    <string name="buttons_press_forward">натиснете бутон…</string>
+    <string name="buttons_press_back">натиснете другия…</string>
+    <string name="buttons_press_both">натиснете двата…</string>
+    <string name="buttons_later">следва</string>
+    <string name="buttons_volume_up">звук нагоре</string>
+    <string name="buttons_volume_down">звук надолу</string>
+    <string name="buttons_both">двата заедно</string>
+    <string name="buttons_menu_by_touch">център или жест за назад</string>
+    <string name="buttons_skip">Не работи? Пропусни</string>
+    <string name="buttons_skip_both">Не може да натиснете двата? Пропуснете стъпката</string>
+    <string name="buttons_ready_title">Готови сте да четете само с бутони</string>
+    <string name="buttons_ready_text">Изключете докосването и екранът става просто страница, както при електронните четци. Докоснете го или опрете палец: текстът не мърда.</string>
+    <string name="buttons_ready_where">Включете „%1$s“ в „Настройки“ → „Четене“.</string>
+    <string name="buttons_work_title">Бутоните за звука работят</string>
+    <string name="buttons_work_text">Ще обръщат страниците във всяка книга. Двата заедно не проработиха, затова менюто се отваря с докосване в центъра или с жеста за назад.</string>
+    <string name="buttons_skipped_title">Тогава обръщайте с докосване</string>
+    <string name="buttons_skipped_text">Двата долни ъгъла на екрана обръщат страницата, а центърът отваря менюто. Докосване другаде не прави нищо, така че дръжте телефона както ви е удобно.</string>
+    <string name="buttons_skipped_why">Бутоните може да се ползват от друго приложение или от функция за достъпност. Можете да ги настроите отново в „Настройки“ → „Четене“.</string>
+    <string name="buttons_try_again">Опитай отново</string>
+    <string name="buttons_done">Готово</string>
+    <string name="buttons_picture">Телефон с бутони за звука, показва страница %1$d</string>
+    <string name="intro_silence_title">Нека телефонът мълчи, докато четете</string>
+    <string name="intro_silence_body">Докато четете, приложението включва „Не безпокойте“ вместо вас. Обажданията и будилниците се чуват. Затворите ли книгата, всичко се връща както е било.</string>
+    <string name="intro_silence_once">Android иска вашето разрешение за това, само веднъж.</string>
+    <string name="intro_silence_next_screen">На следващия екран</string>
+    <string name="intro_silence_find">Намерете %1$s в списъка, включете превключвателя и се върнете тук.</string>
+    <string name="intro_silence_switch">Включете превключвателя на %1$s и се върнете тук.</string>
+    <string name="intro_silence_denied">Достъпът още не е включен, затова известията ще идват, докато четете.</string>
+    <string name="intro_silence_where">Включете превключвателя до %1$s. На някои телефони списъкът се казва „Достъп до «Не безпокойте»“ или „Достъп до режими“.</string>
+    <string name="intro_silence_later">Можете да го включите по-късно в „Настройки“.</string>
+    <string name="intro_done_title">Всичко е готово</string>
+    <string name="intro_done_text">Докато книгата е отворена, телефонът мълчи. За да излезете от книгата, задръжте „%1$s“ в менюто.</string>
+    <string name="intro_add_book">Добави книга</string>
+    <string name="intro_open_book">Отвори книга</string>
+    <string name="settings_buttons_setup">Настрой бутоните</string>
+    <string name="settings_buttons_setup_hint">Проверете ги и изберете кой обръща напред</string>
+    <string name="settings_volume_keys_hint_up">Усилването на звука е напред, намаляването е назад</string>
+</resources>

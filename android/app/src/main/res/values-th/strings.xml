@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ห้องสมุด -->
+    <string name="library_continue">อ่านต่อ</string>
+    <string name="library_add_book">เพิ่มหนังสือ</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown และ TXT</string>
+    <string name="library_add_description">เพิ่มหนังสือ</string>
+    <string name="library_others">หนังสือเล่มอื่น</string>
+    <string name="library_settings">การตั้งค่า</string>
+    <string name="library_importing">กำลังเพิ่มหนังสือ…</string>
+    <string name="library_importing_many">กำลังเพิ่มหนังสือ: %1$d จาก %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">ไม่มีไฟล์</string>
+
+    <string name="card_format">รูปแบบ</string>
+    <string name="card_size">ขนาด</string>
+    <string name="card_added">เพิ่มเมื่อ</string>
+    <string name="card_delete">นำออกจากห้องสมุด</string>
+    <string name="card_close">ปิด</string>
+    <string name="delete_title">นำหนังสือออกไหม</string>
+    <string name="delete_text">“%1$s” และสำเนาไฟล์ภายในแอปจะถูกลบ ไฟล์ต้นฉบับยังอยู่ที่เดิม</string>
+    <string name="delete_confirm">นำออก</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="ok">ตกลง</string>
+    <string name="action_read">อ่าน</string>
+
+    <string name="open_failed">เปิดไฟล์ไม่ได้: ไม่รองรับรูปแบบนี้หรือไฟล์เสียหาย</string>
+    <string name="import_failed_io">อ่านไฟล์ไม่ได้ หากไฟล์มาจากแอปอื่น ให้บันทึกลงโทรศัพท์ก่อน แล้วเพิ่มด้วย “+”</string>
+    <string name="already_in_library">“%1$s” อยู่ในห้องสมุดแล้ว</string>
+    <string name="nothing_to_open">ไม่มีไฟล์ให้เปิดที่นี่ โปรดแชร์ไฟล์หนังสือโดยตรง</string>
+    <string name="book_missing">ไม่พบไฟล์ของ “%1$s” บนอุปกรณ์นี้ เพิ่มไฟล์เดิมอีกครั้ง แล้วหนังสือจะกลับมาที่หน้าเดิม</string>
+    <string name="open_failed_reading">เปิดหนังสือไม่ได้: ไฟล์เสียหายหรืออ่านไม่ได้อีกต่อไป</string>
+    <string name="reopen_failed">แอปปิดตัวลงโดยไม่คาดคิดขณะเปิดหนังสือของคุณอีกครั้ง โหมดอ่านปิดอยู่ หนังสืออยู่ในห้องสมุด</string>
+    <string name="page_failed">จัดหน้าส่วนนี้ของหนังสือไม่ได้ คุณอ่านต่อจากสารบัญได้</string>
+
+    <!-- คำอธิบายสิทธิ์ -->
+    <string name="permission_title">เพื่อให้โทรศัพท์เงียบขณะที่คุณอ่าน</string>
+    <string name="permission_text">ขณะที่คุณอ่าน แอปจะเปิดโหมดห้ามรบกวน สายเรียกเข้าและนาฬิกาปลุกยังดังตามปกติ เมื่ออ่านจบ ทุกอย่างจะกลับมาเหมือนเดิม ในหน้าจอถัดไป ให้เปิดสวิตช์ของแอปนี้</string>
+    <string name="permission_allow">อนุญาต</string>
+    <string name="permission_skip">อ่านโดยไม่ใช้</string>
+
+    <!-- พิธีกรรมการอ่าน -->
+    <string name="ritual_silence_on">ปิดการแจ้งเตือนจนกว่าคุณจะอ่านจบ</string>
+    <string name="ritual_silence_back">เปิดการแจ้งเตือนอีกครั้งแล้ว</string>
+    <string name="ritual_silence_still_on">โหมด “%1$s” อาจยังเปิดอยู่: แอปไม่มีสิทธิ์เข้าถึงเพื่อปิดโหมดนี้แล้ว คุณปิดได้ในการตั้งค่าด่วน</string>
+    <string name="ritual_read_for">คุณอ่านไป %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d นาที</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d ชั่วโมง</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- หน้าหนังสือ -->
+    <string name="zone_back">ย้อนกลับ</string>
+    <string name="zone_menu">เมนู</string>
+    <string name="zone_forward">ถัดไป</string>
+    <string name="end_of_book">จบ</string>
+    <string name="battery_low">แบตเตอรี่ใกล้หมด</string>
+    <string name="a11y_next_page">หน้าถัดไป</string>
+    <string name="a11y_previous_page">หน้าก่อนหน้า</string>
+
+    <!-- เมนู -->
+    <string name="menu_progress">อ่านแล้ว %1$d%%</string>
+    <string name="menu_page_of">หน้า %1$d จาก %2$d</string>
+    <string name="menu_seek">ตำแหน่งในหนังสือ</string>
+    <string name="menu_back_to_page">กลับไปหน้า %1$d</string>
+    <string name="menu_back_to_percent">กลับไปที่ %1$d%%</string>
+    <string name="menu_contents">สารบัญ</string>
+    <string name="menu_go_to">ไปที่</string>
+    <string name="menu_no_contents">หนังสือเล่มนี้ไม่มีสารบัญ</string>
+    <string name="menu_bookmarks">บุ๊กมาร์ก</string>
+    <string name="menu_search">ค้นหา</string>
+    <string name="search_hint">ค้นหาในหนังสือ</string>
+    <string name="search_nothing">ไม่พบสิ่งที่ค้นหา</string>
+    <string name="menu_no_bookmarks">ยังไม่มีบุ๊กมาร์ก ปุ่มริบบิ้นในเมนูใช้ทำเครื่องหมายหน้าที่คุณกำลังอ่าน</string>
+    <string name="bookmark_add">ใส่บุ๊กมาร์กหน้านี้</string>
+    <string name="bookmark_remove_here">เอาบุ๊กมาร์กออกจากหน้านี้</string>
+    <string name="bookmark_remove">ลบบุ๊กมาร์ก</string>
+    <string name="bookmark_page">หน้า %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">ออก</string>
+    <string name="menu_hold_hint">กดค้างเพื่อออก</string>
+    <string name="menu_hold_short">กดค้าง</string>
+    <string name="menu_back">กลับไปที่เมนู</string>
+
+    <string name="appearance_title">รูปลักษณ์</string>
+    <string name="appearance_tone">โทนสี</string>
+    <string name="appearance_font">แบบอักษร</string>
+    <string name="appearance_size">ขนาด</string>
+    <string name="appearance_margins">ขอบกระดาษ</string>
+    <string name="appearance_spacing">ระยะห่างบรรทัด</string>
+    <string name="appearance_alignment">การจัดแนว</string>
+    <string name="alignment_left">ชิดซ้าย</string>
+    <string name="alignment_justified">กระจายแนว</string>
+    <string name="appearance_orientation">หน้าจอ</string>
+    <string name="orientation_portrait">แนวตั้ง</string>
+    <string name="orientation_landscape">แนวนอน ด้านบนอยู่ซ้าย</string>
+    <string name="orientation_reverse_portrait">แนวตั้ง กลับหัว</string>
+    <string name="orientation_reverse_landscape">แนวนอน ด้านบนอยู่ขวา</string>
+    <string name="appearance_brightness">ความสว่าง</string>
+    <string name="brightness_system">ตามระบบ</string>
+    <string name="size_smaller">ตัวอักษรเล็กลง</string>
+    <string name="size_larger">ตัวอักษรใหญ่ขึ้น</string>
+
+    <string name="tone_paper">กระดาษ</string>
+    <string name="tone_sepia">ซีเปีย</string>
+    <string name="tone_night">กลางคืน</string>
+    <string name="margins_narrow">แคบ</string>
+    <string name="margins_medium">ปานกลาง</string>
+    <string name="margins_wide">กว้าง</string>
+
+    <!-- การตั้งค่า -->
+    <string name="nav_back">กลับ</string>
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="settings_reading">การอ่าน</string>
+    <string name="settings_zones">โซนแตะ</string>
+    <string name="settings_zones_hint">จุดที่แตะเพื่อพลิกหน้าและเปิดเมนู และจุดที่ลากเมื่อหนังสือเลื่อนได้ หน้าจอแนวตั้งและแนวนอนมีโซนของตัวเอง: แตะอันใดอันหนึ่งเพื่อเปลี่ยน</string>
+    <string name="settings_zones_edit">แก้ไข</string>
+    <string name="settings_zones_upright">หน้าจอแนวตั้ง</string>
+    <string name="settings_zones_sideways">หน้าจอแนวนอน</string>
+    <string name="zones_add">เพิ่มโซน</string>
+    <string name="zones_delete">ลบโซน</string>
+    <string name="zones_reset">กลับเป็นโซนเริ่มต้น</string>
+    <string name="zones_turn">หมุนหน้าจอ</string>
+    <string name="zones_done">เสร็จสิ้น</string>
+    <string name="settings_volume_keys">พลิกหน้าด้วยปุ่มปรับระดับเสียง</string>
+    <string name="settings_volume_keys_hint">ปุ่มลดระดับเสียงไปหน้าถัดไป ปุ่มเพิ่มระดับเสียงย้อนกลับ</string>
+    <string name="settings_keys_only">ใช้ปุ่มเท่านั้น</string>
+    <string name="settings_keys_only_hint">หน้าจอจะไม่ตอบสนองต่อการสัมผัส กดสองปุ่มพร้อมกันหรือใช้ท่าทางย้อนกลับเพื่อเปิดเมนู</string>
+    <string name="keys_only_hint_touch">ปิดการสัมผัสอยู่</string>
+    <string name="keys_only_hint_menu">เมนู: กดปุ่มปรับระดับเสียงทั้งสอง</string>
+    <string name="settings_swipe_turns">พลิกหน้าด้วยการปัด</string>
+    <string name="settings_swipe_turns_hint">นอกเหนือจากโซนแตะ</string>
+    <string name="settings_orientation">การวางแนวหน้าจอ</string>
+    <string name="settings_orientation_hint">การหมุนโทรศัพท์จะไม่หมุนหน้าจอ ตั้งค่าได้ในเมนูการอ่านด้วย ที่ Aa</string>
+    <string name="settings_folders">โฟลเดอร์หนังสือ</string>
+    <string name="settings_folders_hint">หนังสือใหม่ที่บันทึกลงในโฟลเดอร์เหล่านี้จะเข้าห้องสมุดเอง</string>
+    <string name="settings_folder_add">เชื่อมต่อโฟลเดอร์</string>
+    <string name="settings_folder_remove">ยกเลิกการเชื่อมต่อ %1$s</string>
+    <string name="settings_silence">ห้ามรบกวน</string>
+    <string name="settings_silence_granted">ให้สิทธิ์แล้ว: การแจ้งเตือนจะเงียบขณะที่คุณอ่าน สายเรียกเข้าและนาฬิกาปลุกยังดังตามปกติ</string>
+    <string name="settings_silence_denied">ไม่มีสิทธิ์: คุณอ่านโดยมีการแจ้งเตือน</string>
+    <string name="settings_silence_open">เปิดการตั้งค่าระบบ</string>
+    <string name="settings_ask_on_entry">ถามก่อนอ่าน</string>
+    <string name="settings_ask_on_entry_hint">อธิบายเรื่องสิทธิ์เมื่อคุณเปิดหนังสือ</string>
+    <string name="settings_send_log">ส่งบันทึกข้อผิดพลาด</string>
+    <string name="settings_send_log_hint">บันทึกจะอยู่ในโทรศัพท์ เว้นแต่คุณจะส่ง</string>
+    <string name="settings_about">เกี่ยวกับ</string>
+    <string name="share_log_subject">บันทึกข้อผิดพลาดของ %1$s</string>
+    <string name="log_empty">บันทึกข้อผิดพลาดว่างเปล่า</string>
+
+    <string name="about_version">เวอร์ชัน %1$s</string>
+    <string name="about_offline">ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต ไม่มีการวิเคราะห์ ไม่มีโฆษณา</string>
+    <string name="about_fonts">แบบอักษร</string>
+    <string name="about_libraries">ไลบรารี</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">ตัดขอบ</string>
+    <string name="crop_auto">อัตโนมัติ</string>
+    <string name="crop_manual">กำหนดเอง</string>
+    <string name="crop_none">ไม่ตัด</string>
+    <string name="appearance_fixed_mode">การอ่าน</string>
+    <string name="fixed_paged">ทีละหน้า</string>
+    <string name="fixed_continuous">ต่อเนื่อง</string>
+    <string name="about_app_license">ใบอนุญาตของแอป</string>
+    <string name="about_source">ซอฟต์แวร์เสรี: คุณแชร์และแก้ไขได้ตาม GNU AGPL 3.0</string>
+    <string name="crop_page">หน้า %1$d จาก %2$d</string>
+    <string name="crop_odd">หน้าคี่</string>
+    <string name="crop_even">หน้าคู่</string>
+    <string name="crop_previous">หน้าก่อนหน้าของด้านนี้</string>
+    <string name="crop_next">หน้าถัดไปของด้านนี้</string>
+    <string name="appearance_columns">สองคอลัมน์</string>
+    <string name="columns_split">ทีละคอลัมน์</string>
+    <string name="columns_whole">ทั้งหน้า</string>
+    <string name="fixed_scroll">เลื่อน</string>
+    <string name="zone_scroll">เลื่อน</string>
+    <string name="appearance_flow">การอ่าน</string>
+    <string name="flow_pages">ทีละหน้า</string>
+    <string name="flow_scroll">เลื่อน</string>
+    <string name="zones_hint_select">แตะโซนเพื่อเลือก แล้วลากโซนหรือมุมของโซน</string>
+    <string name="zones_hint_last_menu">โซนเมนูสุดท้ายจะคงอยู่: หากไม่มี จะปิดหนังสือไม่ได้</string>
+    <string name="zones_hint_last_scroll">โซนเลื่อนสุดท้ายจะคงอยู่: หากไม่มี หนังสือแบบเลื่อนจะเคลื่อนไม่ได้</string>
+    <string name="zones_a11y_next">เลือกโซนถัดไป</string>
+    <string name="zones_a11y_left">ย้ายไปทางซ้าย</string>
+    <string name="zones_a11y_right">ย้ายไปทางขวา</string>
+    <string name="zones_a11y_up">ย้ายขึ้น</string>
+    <string name="zones_a11y_down">ย้ายลง</string>
+    <string name="zones_a11y_larger">ขยายให้ใหญ่ขึ้น</string>
+    <string name="zones_a11y_smaller">ย่อให้เล็กลง</string>
+    <string name="crop_hint">ลากขอบของกรอบไปยังส่วนที่ต้องการให้เหลืออยู่บนหน้าจอ</string>
+    <string name="crop_a11y_smaller">ตัดเพิ่มทุกด้าน</string>
+    <string name="crop_a11y_larger">ตัดน้อยลงทุกด้าน</string>
+    <string name="permission_denied">สิทธิ์เข้าถึงยังปิดอยู่ การแจ้งเตือนจึงจะเข้ามาขณะที่คุณอ่าน</string>
+    <string name="permission_retry">ลองอีกครั้ง</string>
+    <string name="font_add">เพิ่มแบบอักษร</string>
+    <string name="font_remove">ลบ %1$s</string>
+    <string name="font_failed">ไม่ใช่ไฟล์แบบอักษรที่โทรศัพท์เครื่องนี้ใช้ได้ ใช้ไฟล์ TTF และ OTF ได้</string>
+    <string name="font_delete_title">ลบแบบอักษรไหม</string>
+    <string name="font_delete_text">“%1$s” จะถูกลบออกจากแอป หนังสือที่อ่านด้วยแบบอักษรนี้จะกลับไปใช้แบบอักษรที่มากับแอป</string>
+
+    <!-- แนะนำการใช้งานครั้งแรก -->
+    <string name="intro_skip">ข้าม</string>
+    <string name="intro_next">ถัดไป</string>
+    <string name="intro_step">ขั้นตอนที่ %1$d จาก %2$d</string>
+    <string name="intro_title">ขณะที่คุณอ่าน โทรศัพท์ก็เป็นเพียงหนังสือ</string>
+    <string name="intro_text">เปิดหนังสือ โทรศัพท์ก็เงียบลง ปิดหนังสือ มันก็กลับเป็นโทรศัพท์</string>
+    <string name="intro_silence_label">ความเงียบ</string>
+    <string name="intro_silence_text">การแจ้งเตือนจะเงียบจนกว่าคุณจะอ่านจบ สายเรียกเข้าและนาฬิกาปลุกยังดังตามปกติ</string>
+    <string name="intro_page_label">มีแค่หน้าหนังสือ</string>
+    <string name="intro_page_text">ไม่มีนาฬิกา ไม่มีไอคอน พลิกหน้าด้วยมุมล่างของหน้าจอหรือปุ่มปรับระดับเสียง</string>
+    <string name="intro_exit_label">กดค้างเพื่อออก</string>
+    <string name="intro_exit_text">หากต้องการปิดหนังสือ ให้กด “%1$s” ในเมนูค้างไว้</string>
+    <string name="intro_no_nagging">ไม่มีการเตือน ไม่มีเป้าหมาย ไม่มีโฆษณา</string>
+    <string name="buttons_title">พลิกหน้าด้วยปุ่มปรับระดับเสียง</string>
+    <string name="buttons_forward_text">มาตรวจสอบกันว่าปุ่มใช้งานได้บนโทรศัพท์เครื่องนี้หรือไม่ กดปุ่มปรับระดับเสียงที่คุณอยากใช้เพื่อไปหน้าถัดไป</string>
+    <string name="buttons_back_text">ตอนนี้กดอีกปุ่มหนึ่ง: ปุ่มนี้จะย้อนกลับ</string>
+    <string name="buttons_both_text">สุดท้าย กดทั้งสองปุ่มพร้อมกัน เมื่อหน้าหนังสือตอบสนองต่อปุ่มเท่านั้น การกดแบบนี้จะเปิดเมนู</string>
+    <string name="buttons_same">เป็นปุ่มเดิม กดอีกปุ่มหนึ่ง</string>
+    <string name="buttons_row_forward">ถัดไป</string>
+    <string name="buttons_row_back">ย้อนกลับ</string>
+    <string name="buttons_row_menu">เมนู</string>
+    <string name="buttons_press_forward">กดปุ่มใดปุ่มหนึ่ง…</string>
+    <string name="buttons_press_back">กดอีกปุ่มหนึ่ง…</string>
+    <string name="buttons_press_both">กดทั้งสองพร้อมกัน…</string>
+    <string name="buttons_later">ถัดไป</string>
+    <string name="buttons_volume_up">เพิ่มเสียง</string>
+    <string name="buttons_volume_down">ลดเสียง</string>
+    <string name="buttons_both">ทั้งสองปุ่ม</string>
+    <string name="buttons_menu_by_touch">แตะตรงกลางหรือท่าทางย้อนกลับ</string>
+    <string name="buttons_skip">ใช้ไม่ได้ใช่ไหม ข้าม</string>
+    <string name="buttons_skip_both">กดสองปุ่มพร้อมกันไม่ได้ใช่ไหม ข้ามขั้นตอนนี้</string>
+    <string name="buttons_ready_title">คุณพร้อมอ่านด้วยปุ่มเพียงอย่างเดียวแล้ว</string>
+    <string name="buttons_ready_text">ปิดการสัมผัส หน้าจอก็จะเป็นเพียงหน้ากระดาษ เหมือนบนเครื่องอ่านอีบุ๊ก แตะหรือวางนิ้วโป้งไว้ได้ ตัวอักษรจะไม่ขยับ</string>
+    <string name="buttons_ready_where">เปิด “%1$s” ได้ที่ การตั้งค่า → การอ่าน</string>
+    <string name="buttons_work_title">ปุ่มปรับระดับเสียงใช้งานได้</string>
+    <string name="buttons_work_text">ปุ่มเหล่านี้จะพลิกหน้าได้ในทุกเล่ม การกดสองปุ่มพร้อมกันไม่สำเร็จ จึงเปิดเมนูด้วยการแตะตรงกลางหรือท่าทางย้อนกลับ</string>
+    <string name="buttons_skipped_title">งั้นพลิกหน้าด้วยการแตะ</string>
+    <string name="buttons_skipped_text">มุมล่างสองข้างของหน้าจอใช้พลิกหน้า ส่วนตรงกลางเปิดเมนู การแตะที่อื่นไม่มีผลใด ๆ ถือโทรศัพท์ในท่าที่สบายได้เลย</string>
+    <string name="buttons_skipped_why">อาจมีแอปอื่นหรือฟีเจอร์การเข้าถึงใช้ปุ่มเหล่านี้อยู่ คุณตั้งค่าใหม่ได้ที่ การตั้งค่า → การอ่าน</string>
+    <string name="buttons_try_again">ลองอีกครั้ง</string>
+    <string name="buttons_done">เสร็จสิ้น</string>
+    <string name="buttons_picture">โทรศัพท์ที่มีปุ่มปรับระดับเสียง แสดงหน้า %1$d</string>
+    <string name="intro_silence_title">ให้โทรศัพท์เงียบขณะที่คุณอ่าน</string>
+    <string name="intro_silence_body">ขณะที่คุณอ่าน แอปจะเปิดโหมดห้ามรบกวนให้ สายเรียกเข้าและนาฬิกาปลุกยังดังตามปกติ ปิดหนังสือแล้วทุกอย่างจะกลับเป็นปกติ</string>
+    <string name="intro_silence_once">Android ต้องขอสิทธิ์จากคุณสำหรับเรื่องนี้ เพียงครั้งเดียว</string>
+    <string name="intro_silence_next_screen">ในหน้าจอถัดไป</string>
+    <string name="intro_silence_find">หา %1$s ในรายการ เปิดสวิตช์ แล้วกลับมาที่นี่</string>
+    <string name="intro_silence_switch">เปิดสวิตช์ของ %1$s แล้วกลับมาที่นี่</string>
+    <string name="intro_silence_denied">ยังไม่ได้เปิดสิทธิ์เข้าถึง การแจ้งเตือนจึงยังเข้ามาขณะที่คุณอ่าน</string>
+    <string name="intro_silence_where">เปิดสวิตช์ข้าง %1$s ในโทรศัพท์บางรุ่น รายการนี้ชื่อ “สิทธิ์เข้าถึงโหมดห้ามรบกวน” หรือ “สิทธิ์เข้าถึงโหมด”</string>
+    <string name="intro_silence_later">คุณเปิดภายหลังได้ในการตั้งค่า</string>
+    <string name="intro_done_title">พร้อมแล้ว</string>
+    <string name="intro_done_text">ขณะเปิดหนังสืออยู่ โทรศัพท์จะเงียบ หากต้องการออกจากหนังสือ ให้กด “%1$s” ในเมนูค้างไว้</string>
+    <string name="intro_add_book">เพิ่มหนังสือ</string>
+    <string name="intro_open_book">เปิดหนังสือ</string>
+    <string name="settings_buttons_setup">ตั้งค่าปุ่ม</string>
+    <string name="settings_buttons_setup_hint">ตรวจสอบและเลือกปุ่มที่ไปหน้าถัดไป</string>
+    <string name="settings_volume_keys_hint_up">ปุ่มเพิ่มระดับเสียงไปหน้าถัดไป ปุ่มลดระดับเสียงย้อนกลับ</string>
+</resources>

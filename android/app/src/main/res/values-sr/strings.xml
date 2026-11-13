@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Библиотека -->
+    <string name="library_continue">Настави</string>
+    <string name="library_add_book">Додај књигу</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown и TXT</string>
+    <string name="library_add_description">Додај књиге</string>
+    <string name="library_others">Остале књиге</string>
+    <string name="library_settings">Подешавања</string>
+    <string name="library_importing">Додајем књигу…</string>
+    <string name="library_importing_many">Додајем књиге: %1$d од %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">нема датотеке</string>
+
+    <string name="card_format">Формат</string>
+    <string name="card_size">Величина</string>
+    <string name="card_added">Додато</string>
+    <string name="card_delete">Уклони из библиотеке</string>
+    <string name="card_close">Затвори</string>
+    <string name="delete_title">Уклонити књигу?</string>
+    <string name="delete_text">„%1$s“ и копија њене датотеке у апликацији биће уклоњене. Изворна датотека остаје на свом месту.</string>
+    <string name="delete_confirm">Уклони</string>
+    <string name="cancel">Откажи</string>
+    <string name="ok">У реду</string>
+    <string name="action_read">Читај</string>
+
+    <string name="open_failed">Датотеку није могуће отворити: формат није подржан или је датотека оштећена.</string>
+    <string name="import_failed_io">Датотеку није могуће прочитати. Ако долази из друге апликације, сачувајте је на телефон и додајте помоћу „+“.</string>
+    <string name="already_in_library">„%1$s“ је већ у библиотеци.</string>
+    <string name="nothing_to_open">Овде нема датотеке за отварање. Поделите саму датотеку књиге.</string>
+    <string name="book_missing">Датотеке књиге „%1$s“ нема на овом уређају. Поново додајте исту датотеку и књига ће се вратити на исто место.</string>
+    <string name="open_failed_reading">Књигу није могуће отворити: датотека је оштећена или се више не може прочитати.</string>
+    <string name="reopen_failed">Апликација се неочекивано затворила док је поново отварала вашу књигу. Режим читања је искључен, а књига је у библиотеци.</string>
+    <string name="page_failed">Овај део књиге није било могуће сложити. Можете наставити из садржаја.</string>
+
+    <!-- Објашњење дозволе -->
+    <string name="permission_title">Да телефон ћути док читате</string>
+    <string name="permission_text">Док читате, апликација укључује Не узнемиравај. Позиви и аларми се и даље чују. Кад завршите, све се враћа како је било. На следећем екрану укључите прекидач за ову апликацију.</string>
+    <string name="permission_allow">Дозволи</string>
+    <string name="permission_skip">Читај без тога</string>
+
+    <!-- Ритуали -->
+    <string name="ritual_silence_on">Обавештења су искључена док не завршите са читањем</string>
+    <string name="ritual_silence_back">Обавештења су поново укључена</string>
+    <string name="ritual_silence_still_on">Режим „%1$s“ можда је још укључен: апликација више нема приступ да га искључи. Можете га искључити у брзим подешавањима.</string>
+    <string name="ritual_read_for">Читали сте %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d минуту</item>
+        <item quantity="few">%d минуте</item>
+        <item quantity="other">%d минута</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d сат</item>
+        <item quantity="few">%d сата</item>
+        <item quantity="other">%d сати</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s и %2$s</string>
+
+    <!-- Страница -->
+    <string name="zone_back">Назад</string>
+    <string name="zone_menu">Мени</string>
+    <string name="zone_forward">Напред</string>
+    <string name="end_of_book">Крај</string>
+    <string name="battery_low">Слаба батерија</string>
+    <string name="a11y_next_page">Следећа страница</string>
+    <string name="a11y_previous_page">Претходна страница</string>
+
+    <!-- Мени -->
+    <string name="menu_progress">Прочитано %1$d%%</string>
+    <string name="menu_page_of">Стр. %1$d од %2$d</string>
+    <string name="menu_seek">Место у књизи</string>
+    <string name="menu_back_to_page">Назад на стр. %1$d</string>
+    <string name="menu_back_to_percent">Назад на %1$d%%</string>
+    <string name="menu_contents">Садржај</string>
+    <string name="menu_go_to">Иди на</string>
+    <string name="menu_no_contents">Ова књига нема садржај</string>
+    <string name="menu_bookmarks">Обележивачи</string>
+    <string name="menu_search">Претражи</string>
+    <string name="search_hint">Тражи у књизи</string>
+    <string name="search_nothing">Ништа није пронађено</string>
+    <string name="menu_no_bookmarks">Још нема обележивача. Дугме са траком у менију означава страницу на којој сте.</string>
+    <string name="bookmark_add">Додај обележивач на ову страницу</string>
+    <string name="bookmark_remove_here">Уклони обележивач са ове странице</string>
+    <string name="bookmark_remove">Уклони обележивач</string>
+    <string name="bookmark_page">Стр. %1$d</string>
+    <string name="menu_appearance_short">Аа</string>
+    <string name="menu_exit">Изађи</string>
+    <string name="menu_hold_hint">Држите за излаз</string>
+    <string name="menu_hold_short">држите</string>
+    <string name="menu_back">Назад у мени</string>
+
+    <string name="appearance_title">Изглед</string>
+    <string name="appearance_tone">Тон</string>
+    <string name="appearance_font">Фонт</string>
+    <string name="appearance_size">Величина</string>
+    <string name="appearance_margins">Маргине</string>
+    <string name="appearance_spacing">Размак</string>
+    <string name="appearance_alignment">Поравнање</string>
+    <string name="alignment_left">Лево</string>
+    <string name="alignment_justified">Обострано</string>
+    <string name="appearance_orientation">Екран</string>
+    <string name="orientation_portrait">Усправно</string>
+    <string name="orientation_landscape">Положено, врх лево</string>
+    <string name="orientation_reverse_portrait">Усправно, наопако</string>
+    <string name="orientation_reverse_landscape">Положено, врх десно</string>
+    <string name="appearance_brightness">Осветљеност</string>
+    <string name="brightness_system">Као у систему</string>
+    <string name="size_smaller">Мањи текст</string>
+    <string name="size_larger">Већи текст</string>
+
+    <string name="tone_paper">Папир</string>
+    <string name="tone_sepia">Сепија</string>
+    <string name="tone_night">Ноћ</string>
+    <string name="margins_narrow">Уске</string>
+    <string name="margins_medium">Средње</string>
+    <string name="margins_wide">Широке</string>
+
+    <!-- Подешавања -->
+    <string name="nav_back">Назад</string>
+    <string name="settings_title">Подешавања</string>
+    <string name="settings_reading">Читање</string>
+    <string name="settings_zones">Зоне додира</string>
+    <string name="settings_zones_hint">Где додирнути да бисте листали странице и отворили мени и где повлачити када се књига помера. Усправни и положени екран имају засебне зоне: додирните једну да је промените.</string>
+    <string name="settings_zones_edit">Уреди</string>
+    <string name="settings_zones_upright">Усправни екран</string>
+    <string name="settings_zones_sideways">Положени екран</string>
+    <string name="zones_add">Додај зону</string>
+    <string name="zones_delete">Обриши зону</string>
+    <string name="zones_reset">Врати подразумеване зоне</string>
+    <string name="zones_turn">Окрени екран</string>
+    <string name="zones_done">Готово</string>
+    <string name="settings_volume_keys">Листање дугмадима за јачину звука</string>
+    <string name="settings_volume_keys_hint">Утишавање иде напред, појачавање назад</string>
+    <string name="settings_keys_only">Само дугмад</string>
+    <string name="settings_keys_only_hint">Екран игнорише додире. Мени отварају оба дугмета заједно или покрет за повратак</string>
+    <string name="keys_only_hint_touch">Додири су искључени</string>
+    <string name="keys_only_hint_menu">Мени: оба дугмета за јачину звука</string>
+    <string name="settings_swipe_turns">Листање превлачењем</string>
+    <string name="settings_swipe_turns_hint">Поред зона додира</string>
+    <string name="settings_orientation">Оријентација екрана</string>
+    <string name="settings_orientation_hint">Окретање телефона не окреће екран. Исто је и у менију читања, под „Aa“.</string>
+    <string name="settings_folders">Фасцикле са књигама</string>
+    <string name="settings_folders_hint">Нове књиге сачуване у овим фасциклама саме се додају у библиотеку.</string>
+    <string name="settings_folder_add">Повежи фасциклу</string>
+    <string name="settings_folder_remove">Прекини везу са фасциклом %1$s</string>
+    <string name="settings_silence">Не узнемиравај</string>
+    <string name="settings_silence_granted">Приступ је одобрен: док читате, обавештења ћуте. Позиви и аларми се чују.</string>
+    <string name="settings_silence_denied">Нема приступа: читате са обавештењима.</string>
+    <string name="settings_silence_open">Отвори подешавања система</string>
+    <string name="settings_ask_on_entry">Питај пре читања</string>
+    <string name="settings_ask_on_entry_hint">Објасни дозволу када отворите књигу</string>
+    <string name="settings_send_log">Пошаљи евиденцију грешака</string>
+    <string name="settings_send_log_hint">Евиденција остаје на телефону осим ако је пошаљете</string>
+    <string name="settings_about">О апликацији</string>
+    <string name="share_log_subject">Евиденција грешака за %1$s</string>
+    <string name="log_empty">Евиденција грешака је празна.</string>
+
+    <string name="about_version">Верзија %1$s</string>
+    <string name="about_offline">Ради без интернета. Без аналитике и реклама.</string>
+    <string name="about_fonts">Фонтови</string>
+    <string name="about_libraries">Библиотеке</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Опсецање маргина</string>
+    <string name="crop_auto">Ауто</string>
+    <string name="crop_manual">Ручно</string>
+    <string name="crop_none">Ништа</string>
+    <string name="appearance_fixed_mode">Читање</string>
+    <string name="fixed_paged">По страницама</string>
+    <string name="fixed_continuous">Непрекидно</string>
+    <string name="about_app_license">Лиценца апликације</string>
+    <string name="about_source">Слободан софтвер: можете га делити и мењати према лиценци GNU AGPL 3.0.</string>
+    <string name="crop_page">Страница %1$d од %2$d</string>
+    <string name="crop_odd">Непарне странице</string>
+    <string name="crop_even">Парне странице</string>
+    <string name="crop_previous">Претходна страница ове стране</string>
+    <string name="crop_next">Следећа страница ове стране</string>
+    <string name="appearance_columns">Два стуба</string>
+    <string name="columns_split">Стуб по стуб</string>
+    <string name="columns_whole">Цела страница</string>
+    <string name="fixed_scroll">Померање</string>
+    <string name="zone_scroll">Помери</string>
+    <string name="appearance_flow">Читање</string>
+    <string name="flow_pages">По страницама</string>
+    <string name="flow_scroll">Померање</string>
+    <string name="zones_hint_select">Додирните зону да је изаберете, па повуците њу или њене углове.</string>
+    <string name="zones_hint_last_menu">Последња зона менија остаје: без ње се из књиге не би могло изаћи.</string>
+    <string name="zones_hint_last_scroll">Последња зона померања остаје: без ње се књига са померањем не би могла померати.</string>
+    <string name="zones_a11y_next">Изабери следећу зону</string>
+    <string name="zones_a11y_left">Помери улево</string>
+    <string name="zones_a11y_right">Помери удесно</string>
+    <string name="zones_a11y_up">Помери нагоре</string>
+    <string name="zones_a11y_down">Помери надоле</string>
+    <string name="zones_a11y_larger">Повећај</string>
+    <string name="zones_a11y_smaller">Смањи</string>
+    <string name="crop_hint">Повуците ивице оквира на оно што треба да остане на екрану.</string>
+    <string name="crop_a11y_smaller">Опсеци више са свих страна</string>
+    <string name="crop_a11y_larger">Опсеци мање са свих страна</string>
+    <string name="permission_denied">Приступ је још искључен, па ће обавештења стизати док читате.</string>
+    <string name="permission_retry">Покушај поново</string>
+    <string name="font_add">Додај фонт</string>
+    <string name="font_remove">Уклони %1$s</string>
+    <string name="font_failed">То није датотека фонта коју телефон може да користи. Раде датотеке TTF и OTF.</string>
+    <string name="font_delete_title">Уклонити фонт?</string>
+    <string name="font_delete_text">„%1$s“ биће уклоњен из апликације. Књиге које су се читале тим фонтом враћају се на уграђени фонт.</string>
+
+    <!-- Увод при првом покретању -->
+    <string name="intro_skip">Прескочи</string>
+    <string name="intro_next">Даље</string>
+    <string name="intro_step">Корак %1$d од %2$d</string>
+    <string name="intro_title">Док читате, телефон је само књига</string>
+    <string name="intro_text">Отворите књигу и телефон утихне. Затворите је и опет је телефон.</string>
+    <string name="intro_silence_label">Тишина.</string>
+    <string name="intro_silence_text">Обавештења ћуте док не престанете да читате. Позиви и аларми се и даље чују.</string>
+    <string name="intro_page_label">Само страница.</string>
+    <string name="intro_page_text">Без сата, без икона. Странице листате доњим угловима екрана или дугмадима за јачину звука.</string>
+    <string name="intro_exit_label">Држите за излаз.</string>
+    <string name="intro_exit_text">Да бисте затворили књигу, притисните и држите „%1$s“ у менију.</string>
+    <string name="intro_no_nagging">Без подсетника, циљева и реклама.</string>
+    <string name="buttons_title">Листање дугмадима за јачину звука</string>
+    <string name="buttons_forward_text">Хајде да проверимо раде ли на овом телефону. Притисните дугме за јачину звука којим желите да листате напред.</string>
+    <string name="buttons_back_text">Сада притисните друго: оно ће листати назад.</string>
+    <string name="buttons_both_text">На крају притисните оба заједно. Када страница реагује само на дугмад, тако се отвара мени.</string>
+    <string name="buttons_same">То је исто дугме. Притисните друго.</string>
+    <string name="buttons_row_forward">Напред</string>
+    <string name="buttons_row_back">Назад</string>
+    <string name="buttons_row_menu">Мени</string>
+    <string name="buttons_press_forward">притисните дугме…</string>
+    <string name="buttons_press_back">притисните друго…</string>
+    <string name="buttons_press_both">притисните оба…</string>
+    <string name="buttons_later">следеће</string>
+    <string name="buttons_volume_up">појачај</string>
+    <string name="buttons_volume_down">утишај</string>
+    <string name="buttons_both">оба заједно</string>
+    <string name="buttons_menu_by_touch">средина или покрет за повратак</string>
+    <string name="buttons_skip">Не ради? Прескочи</string>
+    <string name="buttons_skip_both">Не можете притиснути оба? Прескочите корак</string>
+    <string name="buttons_ready_title">Спремни сте за читање само дугмадима</string>
+    <string name="buttons_ready_text">Искључите додир и екран постаје само страница, као на е-читачу. Додирните га или наслоните палац: текст остаје на месту.</string>
+    <string name="buttons_ready_where">Укључите „%1$s“ у Подешавања → Читање.</string>
+    <string name="buttons_work_title">Дугмад за јачину звука раде</string>
+    <string name="buttons_work_text">Листаће странице у свакој књизи. Оба заједно нису успела, па се мени отвара додиром у средини или покретом за повратак.</string>
+    <string name="buttons_skipped_title">Онда листајте додиром</string>
+    <string name="buttons_skipped_text">Два доња угла екрана листају страницу, а средина отвара мени. Додири другде не раде ништа, па телефон држите како вам одговара.</string>
+    <string name="buttons_skipped_why">Дугмад можда користи друга апликација или функција приступачности. Можете их поново подесити у Подешавања → Читање.</string>
+    <string name="buttons_try_again">Покушај поново</string>
+    <string name="buttons_done">Готово</string>
+    <string name="buttons_picture">Телефон са дугмадима за јачину звука, приказује страницу %1$d</string>
+    <string name="intro_silence_title">Нека телефон ћути док читате</string>
+    <string name="intro_silence_body">Док читате, апликација уместо вас укључује Не узнемиравај. Позиви и аларми се и даље чују. Затворите књигу и све је као пре.</string>
+    <string name="intro_silence_once">Android за то тражи вашу дозволу, само једном.</string>
+    <string name="intro_silence_next_screen">На следећем екрану</string>
+    <string name="intro_silence_find">Пронађите %1$s на листи, укључите прекидач и вратите се овамо.</string>
+    <string name="intro_silence_switch">Укључите прекидач за %1$s и вратите се овамо.</string>
+    <string name="intro_silence_denied">Приступ још није укључен, па ће обавештења и даље стизати док читате.</string>
+    <string name="intro_silence_where">Укључите прекидач поред %1$s. На неким телефонима листа се зове „Приступ функцији Не узнемиравај“ или „Приступ режимима“.</string>
+    <string name="intro_silence_later">Можете га укључити касније у Подешавањима.</string>
+    <string name="intro_done_title">Све је спремно</string>
+    <string name="intro_done_text">Док је књига отворена, телефон ћути. Да бисте изашли из књиге, притисните и држите „%1$s“ у менију.</string>
+    <string name="intro_add_book">Додај књигу</string>
+    <string name="intro_open_book">Отвори књигу</string>
+    <string name="settings_buttons_setup">Подеси дугмад</string>
+    <string name="settings_buttons_setup_hint">Проверите их и изаберите које листа напред</string>
+    <string name="settings_volume_keys_hint_up">Појачавање иде напред, утишавање назад</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Do Not Disturb access: the user grants it in Settings, there is no runtime dialog. -->
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <!-- A reboot drops the grace-period alarm while the rule stays active. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <queries>
+        <!-- Lets ReadingMode.permissionIntent see the per-app DND access page in Settings. -->
+        <intent>
+            <action android:name="android.settings.NOTIFICATION_POLICY_ACCESS_DETAIL_SETTINGS" />
+            <data android:scheme="package" />
+        </intent>
+    </queries>
+
+    <application>
+        <!-- Not exported: the alarm is ours, and the system delivers its own broadcasts regardless. -->
+        <receiver
+            android:name=".SilenceAlarmReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

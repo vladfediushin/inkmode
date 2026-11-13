@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Library -->
+    <string name="library_continue">தொடர்க</string>
+    <string name="library_add_book">புத்தகத்தைச் சேர்</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown மற்றும் TXT</string>
+    <string name="library_add_description">புத்தகங்களைச் சேர்</string>
+    <string name="library_others">பிற புத்தகங்கள்</string>
+    <string name="library_settings">அமைப்புகள்</string>
+    <string name="library_importing">புத்தகத்தைச் சேர்க்கிறது…</string>
+    <string name="library_importing_many">புத்தகங்களைச் சேர்க்கிறது: %2$d இல் %1$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">கோப்பு இல்லை</string>
+
+    <string name="card_format">வடிவம்</string>
+    <string name="card_size">அளவு</string>
+    <string name="card_added">சேர்த்தது</string>
+    <string name="card_delete">நூலகத்திலிருந்து அகற்று</string>
+    <string name="card_close">மூடு</string>
+    <string name="delete_title">புத்தகத்தை அகற்றவா?</string>
+    <string name="delete_text">“%1$s” புத்தகமும் ஆப்ஸில் உள்ள அதன் கோப்பின் நகலும் அகற்றப்படும். அசல் கோப்பு இருக்கும் இடத்திலேயே இருக்கும்.</string>
+    <string name="delete_confirm">அகற்று</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="ok">சரி</string>
+    <string name="action_read">படி</string>
+
+    <string name="open_failed">கோப்பைத் திறக்க முடியவில்லை: இந்த வடிவம் ஆதரிக்கப்படவில்லை அல்லது கோப்பு சேதமடைந்துள்ளது.</string>
+    <string name="import_failed_io">கோப்பைப் படிக்க முடியவில்லை. அது வேறொரு ஆப்ஸிலிருந்து வந்திருந்தால், அதை மொபைலில் சேமித்து “+” மூலம் சேர்க்கவும்.</string>
+    <string name="already_in_library">“%1$s” ஏற்கெனவே நூலகத்தில் உள்ளது.</string>
+    <string name="nothing_to_open">திறப்பதற்கு இங்கே கோப்பு எதுவும் இல்லை. புத்தகக் கோப்பையே பகிரவும்.</string>
+    <string name="book_missing">“%1$s” புத்தகத்தின் கோப்பு இந்தச் சாதனத்தில் இல்லை. அதே கோப்பை மீண்டும் சேர்த்தால், விட்ட இடத்திலிருந்தே புத்தகம் தொடரும்.</string>
+    <string name="open_failed_reading">புத்தகத்தைத் திறக்க முடியவில்லை: கோப்பு சேதமடைந்துள்ளது அல்லது இனி படிக்க முடியாது.</string>
+    <string name="reopen_failed">உங்கள் புத்தகத்தை மீண்டும் திறக்கும்போது ஆப்ஸ் எதிர்பாராமல் மூடப்பட்டது. வாசிப்புப் பயன்முறை முடக்கப்பட்டுள்ளது; புத்தகம் நூலகத்தில் உள்ளது.</string>
+    <string name="page_failed">புத்தகத்தின் இந்தப் பகுதியைக் காட்ட முடியவில்லை. உள்ளடக்கத்திலிருந்து தொடரலாம்.</string>
+
+    <!-- Permission explainer -->
+    <string name="permission_title">நீங்கள் படிக்கும்போது மொபைல் அமைதியாக இருக்க</string>
+    <string name="permission_text">நீங்கள் படிக்கும்போது, ஆப்ஸ் “தொந்தரவு செய்ய வேண்டாம்” பயன்முறையை இயக்கும். அழைப்புகளும் அலாரங்களும் வழக்கம்போல் வரும். நீங்கள் முடித்ததும், எல்லாம் முன்பு இருந்தபடியே ஆகும். அடுத்த திரையில், இந்த ஆப்ஸுக்கான நிலைமாற்றியை இயக்கவும்.</string>
+    <string name="permission_allow">அனுமதி</string>
+    <string name="permission_skip">அனுமதியின்றி படி</string>
+
+    <!-- Rituals -->
+    <string name="ritual_silence_on">படித்து முடிக்கும் வரை அறிவிப்புகள் முடக்கப்பட்டுள்ளன</string>
+    <string name="ritual_silence_back">அறிவிப்புகள் மீண்டும் இயக்கப்பட்டன</string>
+    <string name="ritual_silence_still_on">“%1$s” பயன்முறை இன்னும் இயக்கத்தில் இருக்கலாம்: அதை முடக்குவதற்கான அணுகல் ஆப்ஸுக்கு இப்போது இல்லை. விரைவு அமைப்புகளில் அதை முடக்கலாம்.</string>
+    <string name="ritual_read_for">நீங்கள் %1$s படித்தீர்கள்</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d நிமிடம்</item>
+        <item quantity="other">%d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d மணிநேரம்</item>
+        <item quantity="other">%d மணிநேரம்</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Page -->
+    <string name="zone_back">பின்செல்</string>
+    <string name="zone_menu">மெனு</string>
+    <string name="zone_forward">முன்செல்</string>
+    <string name="end_of_book">முடிவு</string>
+    <string name="battery_low">பேட்டரி குறைவு</string>
+    <string name="a11y_next_page">அடுத்த பக்கம்</string>
+    <string name="a11y_previous_page">முந்தைய பக்கம்</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">%1$d%% படிக்கப்பட்டது</string>
+    <string name="menu_page_of">பக்கம் %1$d / %2$d</string>
+    <string name="menu_seek">புத்தகத்தில் இடம்</string>
+    <string name="menu_back_to_page">பக்கம் %1$d-க்குத் திரும்பு</string>
+    <string name="menu_back_to_percent">%1$d%%-க்குத் திரும்பு</string>
+    <string name="menu_contents">உள்ளடக்கம்</string>
+    <string name="menu_go_to">செல்</string>
+    <string name="menu_no_contents">இந்தப் புத்தகத்தில் உள்ளடக்கப் பட்டியல் இல்லை</string>
+    <string name="menu_bookmarks">புக்மார்க்குகள்</string>
+    <string name="menu_search">தேடு</string>
+    <string name="search_hint">புத்தகத்தில் தேடுக</string>
+    <string name="search_nothing">எதுவும் கிடைக்கவில்லை</string>
+    <string name="menu_no_bookmarks">இதுவரை புக்மார்க்குகள் இல்லை. மெனுவில் உள்ள ரிப்பன் பட்டன் நீங்கள் இருக்கும் பக்கத்தைக் குறிக்கும்.</string>
+    <string name="bookmark_add">இந்தப் பக்கத்தை புக்மார்க் செய்</string>
+    <string name="bookmark_remove_here">இந்தப் பக்கத்திலிருந்து புக்மார்க்கை அகற்று</string>
+    <string name="bookmark_remove">புக்மார்க்கை அகற்று</string>
+    <string name="bookmark_page">பக்கம் %1$d</string>
+    <string name="menu_appearance_short">அA</string>
+    <string name="menu_exit">வெளியேறு</string>
+    <string name="menu_hold_hint">வெளியேற அழுத்திப் பிடிக்கவும்</string>
+    <string name="menu_hold_short">அழுத்திப் பிடி</string>
+    <string name="menu_back">மெனுவுக்குத் திரும்பு</string>
+
+    <string name="appearance_title">தோற்றம்</string>
+    <string name="appearance_tone">வண்ணம்</string>
+    <string name="appearance_font">எழுத்துரு</string>
+    <string name="appearance_size">அளவு</string>
+    <string name="appearance_margins">ஓரங்கள்</string>
+    <string name="appearance_spacing">இடைவெளி</string>
+    <string name="appearance_alignment">சீரமைப்பு</string>
+    <string name="alignment_left">இடது</string>
+    <string name="alignment_justified">இருபுறமும்</string>
+    <string name="appearance_orientation">திரை</string>
+    <string name="orientation_portrait">போர்ட்ரெய்ட்</string>
+    <string name="orientation_landscape">லேண்ட்ஸ்கேப், மேற்பகுதி இடதுபுறம்</string>
+    <string name="orientation_reverse_portrait">போர்ட்ரெய்ட், தலைகீழாக</string>
+    <string name="orientation_reverse_landscape">லேண்ட்ஸ்கேப், மேற்பகுதி வலதுபுறம்</string>
+    <string name="appearance_brightness">ஒளிர்வு</string>
+    <string name="brightness_system">சிஸ்டத்தில் உள்ளபடி</string>
+    <string name="size_smaller">சிறிய எழுத்து</string>
+    <string name="size_larger">பெரிய எழுத்து</string>
+
+    <string name="tone_paper">காகிதம்</string>
+    <string name="tone_sepia">செபியா</string>
+    <string name="tone_night">இரவு</string>
+    <string name="margins_narrow">குறுகியது</string>
+    <string name="margins_medium">நடுத்தரம்</string>
+    <string name="margins_wide">அகலம்</string>
+
+    <!-- Settings -->
+    <string name="nav_back">பின்செல்</string>
+    <string name="settings_title">அமைப்புகள்</string>
+    <string name="settings_reading">வாசிப்பு</string>
+    <string name="settings_zones">தட்டும் பகுதிகள்</string>
+    <string name="settings_zones_hint">பக்கங்களைப் புரட்டவும் மெனுவைத் திறக்கவும் எங்கே தட்ட வேண்டும், புத்தகம் ஸ்க்ரோல் ஆகும்போது எங்கே இழுக்க வேண்டும் என்பவை. போர்ட்ரெய்ட், லேண்ட்ஸ்கேப் திரைகளுக்குத் தனித்தனிப் பகுதிகள் உண்டு: மாற்ற ஒன்றைத் தட்டவும்.</string>
+    <string name="settings_zones_edit">திருத்து</string>
+    <string name="settings_zones_upright">போர்ட்ரெய்ட் திரை</string>
+    <string name="settings_zones_sideways">லேண்ட்ஸ்கேப் திரை</string>
+    <string name="zones_add">பகுதியைச் சேர்</string>
+    <string name="zones_delete">பகுதியை நீக்கு</string>
+    <string name="zones_reset">இயல்புநிலைப் பகுதிகளை மீட்டமை</string>
+    <string name="zones_turn">திரையைச் சுழற்று</string>
+    <string name="zones_done">முடிந்தது</string>
+    <string name="settings_volume_keys">ஒலியளவு பட்டன்களால் பக்கங்களைப் புரட்டு</string>
+    <string name="settings_volume_keys_hint">ஒலியளவைக் குறைக்கும் பட்டன் முன்னே, அதிகரிக்கும் பட்டன் பின்னே செல்லும்</string>
+    <string name="settings_keys_only">பட்டன்கள் மட்டும்</string>
+    <string name="settings_keys_only_hint">திரை தொடுதல்களை ஏற்காது. இரு பட்டன்களையும் ஒன்றாக அழுத்தினால் அல்லது பின்செல்லும் சைகையால் மெனு திறக்கும்</string>
+    <string name="keys_only_hint_touch">தொடுதல் முடக்கப்பட்டது</string>
+    <string name="keys_only_hint_menu">மெனு: இரு ஒலியளவு பட்டன்களும்</string>
+    <string name="settings_swipe_turns">ஸ்வைப் செய்து பக்கங்களைப் புரட்டு</string>
+    <string name="settings_swipe_turns_hint">தட்டும் பகுதிகளுடன் கூடுதலாக</string>
+    <string name="settings_orientation">திரை திசையமைப்பு</string>
+    <string name="settings_orientation_hint">மொபைலைச் சுழற்றினாலும் திரை சுழலாது. வாசிப்பு மெனுவில் அA என்பதிலும் உள்ளது.</string>
+    <string name="settings_folders">புத்தகக் கோப்புறைகள்</string>
+    <string name="settings_folders_hint">இந்தக் கோப்புறைகளில் சேமிக்கப்படும் புதிய புத்தகங்கள் தானாகவே நூலகத்தில் சேரும்.</string>
+    <string name="settings_folder_add">கோப்புறையை இணை</string>
+    <string name="settings_folder_remove">%1$s இணைப்பைத் துண்டி</string>
+    <string name="settings_silence">தொந்தரவு செய்ய வேண்டாம்</string>
+    <string name="settings_silence_granted">அணுகல் வழங்கப்பட்டது: நீங்கள் படிக்கும்போது அறிவிப்புகள் ஒலிக்காது. அழைப்புகளும் அலாரங்களும் வரும்.</string>
+    <string name="settings_silence_denied">அணுகல் இல்லை: அறிவிப்புகளுடன் படிக்கிறீர்கள்.</string>
+    <string name="settings_silence_open">சிஸ்டம் அமைப்புகளைத் திற</string>
+    <string name="settings_ask_on_entry">படிப்பதற்கு முன் கேள்</string>
+    <string name="settings_ask_on_entry_hint">புத்தகத்தைத் திறக்கும்போது அனுமதி பற்றி விளக்கும்</string>
+    <string name="settings_send_log">பிழைப் பதிவை அனுப்பு</string>
+    <string name="settings_send_log_hint">நீங்கள் அனுப்பும் வரை பதிவு மொபைலிலேயே இருக்கும்</string>
+    <string name="settings_about">அறிமுகம்</string>
+    <string name="share_log_subject">%1$s பிழைப் பதிவு</string>
+    <string name="log_empty">பிழைப் பதிவு காலியாக உள்ளது.</string>
+
+    <string name="about_version">பதிப்பு %1$s</string>
+    <string name="about_offline">இணையம் இல்லாமலே இயங்கும். பகுப்பாய்வும் இல்லை, விளம்பரங்களும் இல்லை.</string>
+    <string name="about_fonts">எழுத்துருக்கள்</string>
+    <string name="about_libraries">லைப்ரரிகள்</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">ஓரங்களைச் செதுக்கு</string>
+    <string name="crop_auto">தானியங்கு</string>
+    <string name="crop_manual">கைமுறை</string>
+    <string name="crop_none">வேண்டாம்</string>
+    <string name="appearance_fixed_mode">வாசிப்பு</string>
+    <string name="fixed_paged">பக்கம் பக்கமாக</string>
+    <string name="fixed_continuous">தொடர்ச்சியாக</string>
+    <string name="about_app_license">ஆப்ஸ் உரிமம்</string>
+    <string name="about_source">இது கட்டற்ற மென்பொருள்: GNU AGPL 3.0 உரிமத்தின் கீழ் இதைப் பகிரலாம், மாற்றலாம்.</string>
+    <string name="crop_page">பக்கம் %1$d / %2$d</string>
+    <string name="crop_odd">ஒற்றைப்படைப் பக்கங்கள்</string>
+    <string name="crop_even">இரட்டைப்படைப் பக்கங்கள்</string>
+    <string name="crop_previous">இதே வகையின் முந்தைய பக்கம்</string>
+    <string name="crop_next">இதே வகையின் அடுத்த பக்கம்</string>
+    <string name="appearance_columns">இரண்டு நெடுவரிசைகள்</string>
+    <string name="columns_split">நெடுவரிசை வாரியாக</string>
+    <string name="columns_whole">முழுப் பக்கம்</string>
+    <string name="fixed_scroll">ஸ்க்ரோல்</string>
+    <string name="zone_scroll">ஸ்க்ரோல்</string>
+    <string name="appearance_flow">வாசிப்பு</string>
+    <string name="flow_pages">பக்கம் பக்கமாக</string>
+    <string name="flow_scroll">ஸ்க்ரோல்</string>
+    <string name="zones_hint_select">ஒரு பகுதியைத் தேர்ந்தெடுக்க அதைத் தட்டவும், பிறகு அதையோ அதன் மூலைகளையோ இழுக்கவும்.</string>
+    <string name="zones_hint_last_menu">கடைசி மெனு பகுதி நீக்கப்படாது: அது இல்லாமல் புத்தகத்திலிருந்து வெளியேற முடியாது.</string>
+    <string name="zones_hint_last_scroll">கடைசி ஸ்க்ரோல் பகுதி நீக்கப்படாது: அது இல்லாமல் ஸ்க்ரோல் ஆகும் புத்தகம் நகராது.</string>
+    <string name="zones_a11y_next">அடுத்த பகுதியைத் தேர்ந்தெடு</string>
+    <string name="zones_a11y_left">இடதுபுறம் நகர்த்து</string>
+    <string name="zones_a11y_right">வலதுபுறம் நகர்த்து</string>
+    <string name="zones_a11y_up">மேலே நகர்த்து</string>
+    <string name="zones_a11y_down">கீழே நகர்த்து</string>
+    <string name="zones_a11y_larger">பெரிதாக்கு</string>
+    <string name="zones_a11y_smaller">சிறிதாக்கு</string>
+    <string name="crop_hint">திரையில் இருக்க வேண்டிய பகுதி வரை சட்டகத்தின் விளிம்புகளை இழுக்கவும்.</string>
+    <string name="crop_a11y_smaller">எல்லாப் பக்கங்களிலும் அதிகமாகச் செதுக்கு</string>
+    <string name="crop_a11y_larger">எல்லாப் பக்கங்களிலும் குறைவாகச் செதுக்கு</string>
+    <string name="permission_denied">அணுகல் இன்னும் முடக்கத்தில் உள்ளது, எனவே நீங்கள் படிக்கும்போது அறிவிப்புகள் வரும்.</string>
+    <string name="permission_retry">மீண்டும் முயல்க</string>
+    <string name="font_add">எழுத்துருவைச் சேர்</string>
+    <string name="font_remove">%1$s ஐ அகற்று</string>
+    <string name="font_failed">இது இந்த மொபைலில் பயன்படுத்தக்கூடிய எழுத்துருக் கோப்பு அல்ல. TTF, OTF கோப்புகள் வேலை செய்யும்.</string>
+    <string name="font_delete_title">எழுத்துருவை அகற்றவா?</string>
+    <string name="font_delete_text">“%1$s” ஆப்ஸிலிருந்து அகற்றப்படும். அதில் படிக்கப்பட்ட புத்தகங்கள் உள்ளமைந்த எழுத்துருவுக்குத் திரும்பும்.</string>
+
+    <!-- First-run intro -->
+    <string name="intro_skip">தவிர்</string>
+    <string name="intro_next">அடுத்து</string>
+    <string name="intro_step">படி %1$d / %2$d</string>
+    <string name="intro_title">நீங்கள் படிக்கும்போது, உங்கள் மொபைல் வெறும் புத்தகம்</string>
+    <string name="intro_text">புத்தகத்தைத் திறந்தால் மொபைல் அமைதியாகும். மூடினால் மீண்டும் மொபைலாகும்.</string>
+    <string name="intro_silence_label">அமைதி.</string>
+    <string name="intro_silence_text">நீங்கள் படித்து முடிக்கும் வரை அறிவிப்புகள் ஒலிக்காது. அழைப்புகளும் அலாரங்களும் வரும்.</string>
+    <string name="intro_page_label">பக்கம் மட்டுமே.</string>
+    <string name="intro_page_text">கடிகாரம் இல்லை, ஐகான்கள் இல்லை. திரையின் கீழ் மூலைகள் அல்லது ஒலியளவு பட்டன்களால் பக்கங்களைப் புரட்டலாம்.</string>
+    <string name="intro_exit_label">வெளியேற அழுத்திப் பிடி.</string>
+    <string name="intro_exit_text">புத்தகத்தை மூட, மெனுவில் உள்ள “%1$s” என்பதை அழுத்திப் பிடிக்கவும்.</string>
+    <string name="intro_no_nagging">நினைவூட்டல்கள் இல்லை, இலக்குகள் இல்லை, விளம்பரங்கள் இல்லை.</string>
+    <string name="buttons_title">ஒலியளவு பட்டன்களால் பக்கங்களைப் புரட்டலாம்</string>
+    <string name="buttons_forward_text">இந்த மொபைலில் அவை வேலை செய்கின்றனவா எனப் பார்ப்போம். முன்னே செல்ல நீங்கள் பயன்படுத்த விரும்பும் ஒலியளவு பட்டனை அழுத்தவும்.</string>
+    <string name="buttons_back_text">இப்போது மற்றொன்றை அழுத்தவும்: அது பின்னே செல்லும்.</string>
+    <string name="buttons_both_text">கடைசியாக, இரண்டையும் ஒன்றாக அழுத்தவும். பக்கம் பட்டன்களுக்கு மட்டும் பதிலளிக்கும்போது, இது மெனுவைத் திறக்கும்.</string>
+    <string name="buttons_same">இது அதே பட்டன். மற்றொன்றை அழுத்தவும்.</string>
+    <string name="buttons_row_forward">முன்செல்</string>
+    <string name="buttons_row_back">பின்செல்</string>
+    <string name="buttons_row_menu">மெனு</string>
+    <string name="buttons_press_forward">ஒரு பட்டனை அழுத்தவும்…</string>
+    <string name="buttons_press_back">மற்றொன்றை அழுத்தவும்…</string>
+    <string name="buttons_press_both">இரண்டையும் ஒன்றாக அழுத்தவும்…</string>
+    <string name="buttons_later">அடுத்து</string>
+    <string name="buttons_volume_up">ஒலியளவை அதிகரி</string>
+    <string name="buttons_volume_down">ஒலியளவைக் குறை</string>
+    <string name="buttons_both">இரண்டும் ஒன்றாக</string>
+    <string name="buttons_menu_by_touch">மையத்தில் தட்டல் அல்லது பின்செல்லும் சைகை</string>
+    <string name="buttons_skip">வேலை செய்யவில்லையா? தவிர்</string>
+    <string name="buttons_skip_both">இரண்டையும் அழுத்த முடியவில்லையா? இந்தப் படியைத் தவிர்</string>
+    <string name="buttons_ready_title">பட்டன்கள் மூலம் மட்டுமே படிக்கத் தயார்</string>
+    <string name="buttons_ready_text">தொடுதலை முடக்கினால், மின்புத்தக ரீடரைப் போல திரை வெறும் பக்கமாகிவிடும். அதைத் தட்டினாலும் கட்டைவிரலை வைத்தாலும் உரை நகராது.</string>
+    <string name="buttons_ready_where">அமைப்புகள் → வாசிப்பு என்பதில் “%1$s” என்பதை இயக்கவும்.</string>
+    <string name="buttons_work_title">ஒலியளவு பட்டன்கள் வேலை செய்கின்றன</string>
+    <string name="buttons_work_text">எல்லாப் புத்தகங்களிலும் அவை பக்கங்களைப் புரட்டும். இரண்டையும் ஒன்றாக அழுத்துவது வேலை செய்யவில்லை, எனவே மையத்தில் தட்டியோ பின்செல்லும் சைகையாலோ மெனுவைத் திறக்கலாம்.</string>
+    <string name="buttons_skipped_title">அப்படியெனில் தட்டிப் பக்கங்களைப் புரட்டலாம்</string>
+    <string name="buttons_skipped_text">திரையின் இரண்டு கீழ் மூலைகளும் பக்கத்தைப் புரட்டும், மையம் மெனுவைத் திறக்கும். வேறு எங்கு தட்டினாலும் எதுவும் நடக்காது, எனவே மொபைலை உங்களுக்கு வசதியானபடி பிடிக்கலாம்.</string>
+    <string name="buttons_skipped_why">வேறொரு ஆப்ஸோ அணுகல்தன்மை அம்சமோ பட்டன்களைப் பயன்படுத்தக்கூடும். அமைப்புகள் → வாசிப்பு என்பதில் அவற்றை மீண்டும் அமைக்கலாம்.</string>
+    <string name="buttons_try_again">மீண்டும் முயல்க</string>
+    <string name="buttons_done">முடிந்தது</string>
+    <string name="buttons_picture">ஒலியளவு பட்டன்களுடன் கூடிய மொபைல், பக்கம் %1$d காட்டப்படுகிறது</string>
+    <string name="intro_silence_title">நீங்கள் படிக்கும்போது மொபைலை அமைதியாக வைத்திருங்கள்</string>
+    <string name="intro_silence_body">நீங்கள் படிக்கும்போது, ஆப்ஸ் தானாகவே “தொந்தரவு செய்ய வேண்டாம்” பயன்முறையை இயக்கும். அழைப்புகளும் அலாரங்களும் வரும். புத்தகத்தை மூடியதும் எல்லாம் வழக்கம்போல் ஆகும்.</string>
+    <string name="intro_silence_once">இதற்கு Android உங்கள் அனுமதியை ஒருமுறை மட்டும் கேட்கும்.</string>
+    <string name="intro_silence_next_screen">அடுத்த திரையில்</string>
+    <string name="intro_silence_find">பட்டியலில் %1$s என்பதைக் கண்டறிந்து, நிலைமாற்றியை இயக்கி, இங்கே திரும்பி வரவும்.</string>
+    <string name="intro_silence_switch">%1$s என்பதற்கான நிலைமாற்றியை இயக்கி, இங்கே திரும்பி வரவும்.</string>
+    <string name="intro_silence_denied">அணுகல் இன்னும் இயக்கப்படவில்லை, எனவே நீங்கள் படிக்கும்போதும் அறிவிப்புகள் வரும்.</string>
+    <string name="intro_silence_where">%1$s என்பதற்கு அருகிலுள்ள நிலைமாற்றியை இயக்கவும். சில மொபைல்களில் இந்தப் பட்டியல் “தொந்தரவு செய்ய வேண்டாம் அணுகல்” அல்லது “பயன்முறைகளுக்கான அணுகல்” என அழைக்கப்படும்.</string>
+    <string name="intro_silence_later">பின்னர் அமைப்புகளில் இதை இயக்கலாம்.</string>
+    <string name="intro_done_title">எல்லாம் தயார்</string>
+    <string name="intro_done_text">புத்தகம் திறந்திருக்கும்போது மொபைல் அமைதியாக இருக்கும். புத்தகத்திலிருந்து வெளியேற, மெனுவில் உள்ள “%1$s” என்பதை அழுத்திப் பிடிக்கவும்.</string>
+    <string name="intro_add_book">புத்தகத்தைச் சேர்</string>
+    <string name="intro_open_book">புத்தகத்தைத் திற</string>
+    <string name="settings_buttons_setup">பட்டன்களை அமை</string>
+    <string name="settings_buttons_setup_hint">அவற்றைச் சரிபார்த்து, எது முன்னே செல்லும் எனத் தேர்வுசெய்யவும்</string>
+    <string name="settings_volume_keys_hint_up">ஒலியளவை அதிகரிக்கும் பட்டன் முன்னே, குறைக்கும் பட்டன் பின்னே செல்லும்</string>
+</resources>

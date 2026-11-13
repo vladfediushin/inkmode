@@ -1,0 +1,26 @@
+name: Bug report
+description: Something works or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got. Screenshots can be pasted here.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The screen, the book format, font settings, anything that helps reproduce it
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      description: For example, Pixel 8, Android 15
+  - type: input
+    id: version
+    attributes:
+      label: Inkmode version
+      description: Settings → About

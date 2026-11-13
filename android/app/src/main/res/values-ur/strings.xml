@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Library -->
+    <string name="library_continue">جاری رکھیں</string>
+    <string name="library_add_book">کتاب شامل کریں</string>
+    <string name="library_formats_hint">EPUB،\u200F FB2،\u200F MOBI،\u200F AZW3،\u200F PDF،\u200F DjVu،\u200F DOC،\u200F DOCX،\u200F ODT،\u200F RTF،\u200F HTML،\u200F Markdown اور TXT</string>
+    <string name="library_add_description">کتابیں شامل کریں</string>
+    <string name="library_others">دیگر کتابیں</string>
+    <string name="library_settings">ترتیبات</string>
+    <string name="library_importing">کتاب شامل کی جا رہی ہے…</string>
+    <string name="library_importing_many">کتابیں شامل کی جا رہی ہیں: %1$d از %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">فائل نہیں</string>
+
+    <string name="card_format">فارمیٹ</string>
+    <string name="card_size">سائز</string>
+    <string name="card_added">شامل کی گئی</string>
+    <string name="card_delete">لائبریری سے ہٹائیں</string>
+    <string name="card_close">بند کریں</string>
+    <string name="delete_title">کتاب ہٹائیں؟</string>
+    <string name="delete_text">کتاب “%1$s” اور ایپ کے اندر اس کی فائل کی کاپی ہٹا دی جائیں گی۔ اصل فائل اپنی جگہ پر رہے گی۔</string>
+    <string name="delete_confirm">ہٹائیں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="ok">ٹھیک ہے</string>
+    <string name="action_read">پڑھیں</string>
+
+    <string name="open_failed">فائل نہیں کھل سکی: فارمیٹ تعاون یافتہ نہیں یا فائل خراب ہے۔</string>
+    <string name="import_failed_io">فائل پڑھی نہیں جا سکی۔ اگر یہ کسی اور ایپ سے آئی ہے تو اسے فون میں محفوظ کریں اور “+” سے شامل کریں۔</string>
+    <string name="already_in_library">کتاب “%1$s” پہلے سے لائبریری میں ہے۔</string>
+    <string name="nothing_to_open">یہاں کھولنے کے لیے کوئی فائل نہیں۔ کتاب کی فائل ہی شیئر کریں۔</string>
+    <string name="book_missing">کتاب “%1$s” کی فائل اس آلے پر نہیں ہے۔ وہی فائل دوبارہ شامل کریں تو کتاب اسی جگہ واپس آ جائے گی۔</string>
+    <string name="open_failed_reading">کتاب نہیں کھل سکی: فائل خراب ہے یا اب پڑھی نہیں جا سکتی۔</string>
+    <string name="reopen_failed">آپ کی کتاب دوبارہ کھولتے ہوئے ایپ غیر متوقع طور پر بند ہو گئی۔ مطالعہ موڈ آف ہے؛ کتاب لائبریری میں ہے۔</string>
+    <string name="page_failed">کتاب کا یہ حصہ ترتیب نہیں دیا جا سکا۔ آپ فہرست سے آگے پڑھ سکتے ہیں۔</string>
+
+    <!-- Permission explainer -->
+    <string name="permission_title">تاکہ پڑھتے وقت آپ کا فون خاموش رہے</string>
+    <string name="permission_text">پڑھتے وقت ایپ “ڈسٹرب نہ کریں” آن کر دیتی ہے۔ کالز اور الارمز پھر بھی آتے ہیں۔ جب آپ پڑھ چکیں تو سب کچھ پہلے جیسا ہو جاتا ہے۔ اگلی اسکرین پر اس ایپ کا سوئچ آن کریں۔</string>
+    <string name="permission_allow">اجازت دیں</string>
+    <string name="permission_skip">اس کے بغیر پڑھیں</string>
+
+    <!-- Rituals -->
+    <string name="ritual_silence_on">پڑھائی ختم ہونے تک اطلاعات بند ہیں</string>
+    <string name="ritual_silence_back">اطلاعات دوبارہ آن ہیں</string>
+    <string name="ritual_silence_still_on">ہو سکتا ہے “%1$s” موڈ ابھی بھی آن ہو: ایپ کے پاس اب اسے آف کرنے کی رسائی نہیں ہے۔ آپ اسے فوری ترتیبات میں آف کر سکتے ہیں۔</string>
+    <string name="ritual_read_for">آپ نے %1$s پڑھا</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d منٹ</item>
+        <item quantity="other">%d منٹ</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d گھنٹہ</item>
+        <item quantity="other">%d گھنٹے</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Page -->
+    <string name="zone_back">پیچھے</string>
+    <string name="zone_menu">مینو</string>
+    <string name="zone_forward">آگے</string>
+    <string name="end_of_book">اختتام</string>
+    <string name="battery_low">بیٹری کم ہے</string>
+    <string name="a11y_next_page">اگلا صفحہ</string>
+    <string name="a11y_previous_page">پچھلا صفحہ</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">%1$d%% پڑھا گیا</string>
+    <string name="menu_page_of">صفحہ %1$d از %2$d</string>
+    <string name="menu_seek">کتاب میں مقام</string>
+    <string name="menu_back_to_page">صفحہ %1$d پر واپس جائیں</string>
+    <string name="menu_back_to_percent">%1$d%% پر واپس جائیں</string>
+    <string name="menu_contents">فہرست</string>
+    <string name="menu_go_to">جائیں</string>
+    <string name="menu_no_contents">اس کتاب میں فہرست نہیں ہے</string>
+    <string name="menu_bookmarks">بُک مارکس</string>
+    <string name="menu_search">تلاش</string>
+    <string name="search_hint">کتاب میں تلاش کریں</string>
+    <string name="search_nothing">کچھ نہیں ملا</string>
+    <string name="menu_no_bookmarks">ابھی کوئی بُک مارک نہیں۔ مینو میں ربن والا بٹن اس صفحے کو نشان زد کرتا ہے جس پر آپ ہیں۔</string>
+    <string name="bookmark_add">اس صفحے کو بُک مارک کریں</string>
+    <string name="bookmark_remove_here">اس صفحے سے بُک مارک ہٹائیں</string>
+    <string name="bookmark_remove">بُک مارک ہٹائیں</string>
+    <string name="bookmark_page">صفحہ %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">باہر نکلیں</string>
+    <string name="menu_hold_hint">باہر نکلنے کے لیے دبائے رکھیں</string>
+    <string name="menu_hold_short">دبائے رکھیں</string>
+    <string name="menu_back">مینو پر واپس</string>
+
+    <string name="appearance_title">ظاہری شکل</string>
+    <string name="appearance_tone">رنگ</string>
+    <string name="appearance_font">فونٹ</string>
+    <string name="appearance_size">سائز</string>
+    <string name="appearance_margins">حاشیے</string>
+    <string name="appearance_spacing">فاصلہ</string>
+    <string name="appearance_alignment">سیدھ</string>
+    <!-- Text is aligned to the start of the line (right for Urdu books, left for Latin ones) -->
+    <string name="alignment_left">عام</string>
+    <string name="alignment_justified">دونوں طرف</string>
+    <string name="appearance_orientation">اسکرین</string>
+    <string name="orientation_portrait">عمودی</string>
+    <string name="orientation_landscape">افقی، اوپری حصہ بائیں</string>
+    <string name="orientation_reverse_portrait">عمودی، الٹا</string>
+    <string name="orientation_reverse_landscape">افقی، اوپری حصہ دائیں</string>
+    <string name="appearance_brightness">چمک</string>
+    <string name="brightness_system">سسٹم کے مطابق</string>
+    <string name="size_smaller">چھوٹا متن</string>
+    <string name="size_larger">بڑا متن</string>
+
+    <string name="tone_paper">کاغذ</string>
+    <string name="tone_sepia">سیپیا</string>
+    <string name="tone_night">رات</string>
+    <string name="margins_narrow">تنگ</string>
+    <string name="margins_medium">درمیانے</string>
+    <string name="margins_wide">چوڑے</string>
+
+    <!-- Settings -->
+    <string name="nav_back">پیچھے</string>
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_reading">مطالعہ</string>
+    <string name="settings_zones">تھپتھپانے کے زونز</string>
+    <string name="settings_zones_hint">صفحے پلٹنے اور مینو کھولنے کے لیے کہاں تھپتھپائیں، اور جب کتاب اسکرول ہوتی ہو تو کہاں گھسیٹیں۔ عمودی اور افقی اسکرین کے اپنے اپنے زونز ہیں: تبدیل کرنے کے لیے کسی ایک کو تھپتھپائیں۔</string>
+    <string name="settings_zones_edit">ترمیم کریں</string>
+    <string name="settings_zones_upright">عمودی اسکرین</string>
+    <string name="settings_zones_sideways">افقی اسکرین</string>
+    <string name="zones_add">زون شامل کریں</string>
+    <string name="zones_delete">زون حذف کریں</string>
+    <string name="zones_reset">ڈیفالٹ زونز پر واپس جائیں</string>
+    <string name="zones_turn">اسکرین گھمائیں</string>
+    <string name="zones_done">ہو گیا</string>
+    <string name="settings_volume_keys">والیوم بٹنز سے صفحے پلٹیں</string>
+    <string name="settings_volume_keys_hint">والیوم کم کرنے کا بٹن آگے لے جاتا ہے، بڑھانے کا پیچھے</string>
+    <string name="settings_keys_only">صرف بٹنز</string>
+    <string name="settings_keys_only_hint">اسکرین ٹچ کو نظر انداز کرتی ہے۔ دونوں بٹن ایک ساتھ دبانے سے مینو کھلتا ہے، اور پیچھے جانے کے اشارے سے بھی</string>
+    <string name="keys_only_hint_touch">ٹچ بند ہے</string>
+    <string name="keys_only_hint_menu">مینو: دونوں والیوم بٹن</string>
+    <string name="settings_swipe_turns">سوائپ سے صفحے پلٹیں</string>
+    <string name="settings_swipe_turns_hint">تھپتھپانے کے زونز کے علاوہ</string>
+    <string name="settings_orientation">اسکرین کی سمت بندی</string>
+    <string name="settings_orientation_hint">فون گھمانے سے اسکرین نہیں گھومتی۔ یہ مطالعہ کے مینو میں Aa کے تحت بھی ہے۔</string>
+    <string name="settings_folders">کتابوں کے فولڈرز</string>
+    <string name="settings_folders_hint">ان فولڈرز میں محفوظ کی گئی نئی کتابیں خود بخود لائبریری میں شامل ہو جاتی ہیں۔</string>
+    <string name="settings_folder_add">فولڈر منسلک کریں</string>
+    <string name="settings_folder_remove">غیر منسلک کریں: %1$s</string>
+    <string name="settings_silence">ڈسٹرب نہ کریں</string>
+    <string name="settings_silence_granted">رسائی دی گئی: پڑھتے وقت اطلاعات خاموش رہتی ہیں۔ کالز اور الارمز آتے ہیں۔</string>
+    <string name="settings_silence_denied">رسائی نہیں: آپ اطلاعات کے ساتھ پڑھتے ہیں۔</string>
+    <string name="settings_silence_open">سسٹم کی ترتیبات کھولیں</string>
+    <string name="settings_ask_on_entry">پڑھنے سے پہلے پوچھیں</string>
+    <string name="settings_ask_on_entry_hint">کتاب کھولتے وقت اجازت کی وضاحت کریں</string>
+    <string name="settings_send_log">خرابی کا لاگ بھیجیں</string>
+    <string name="settings_send_log_hint">لاگ فون پر ہی رہتا ہے جب تک آپ اسے نہ بھیجیں</string>
+    <string name="settings_about">ایپ کے بارے میں</string>
+    <string name="share_log_subject">خرابی کا لاگ: %1$s</string>
+    <string name="log_empty">خرابی کا لاگ خالی ہے۔</string>
+
+    <string name="about_version">ورژن %1$s</string>
+    <string name="about_offline">انٹرنیٹ کے بغیر کام کرتی ہے۔ نہ تجزیات، نہ اشتہارات۔</string>
+    <string name="about_fonts">فونٹس</string>
+    <string name="about_libraries">سافٹ ویئر لائبریریاں</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">حاشیے کاٹیں</string>
+    <string name="crop_auto">خودکار</string>
+    <string name="crop_manual">دستی</string>
+    <string name="crop_none">کوئی نہیں</string>
+    <string name="appearance_fixed_mode">مطالعہ</string>
+    <string name="fixed_paged">صفحہ بہ صفحہ</string>
+    <string name="fixed_continuous">مسلسل</string>
+    <string name="about_app_license">ایپ کا لائسنس</string>
+    <string name="about_source">آزاد سافٹ ویئر: آپ اسے GNU AGPL 3.0 کے تحت شیئر اور تبدیل کر سکتے ہیں۔</string>
+    <string name="crop_page">صفحہ %1$d از %2$d</string>
+    <string name="crop_odd">طاق صفحات</string>
+    <string name="crop_even">جفت صفحات</string>
+    <string name="crop_previous">اس طرف کا پچھلا صفحہ</string>
+    <string name="crop_next">اس طرف کا اگلا صفحہ</string>
+    <string name="appearance_columns">دو کالم</string>
+    <string name="columns_split">کالم بہ کالم</string>
+    <string name="columns_whole">پورا صفحہ</string>
+    <string name="fixed_scroll">اسکرولنگ</string>
+    <string name="zone_scroll">اسکرول</string>
+    <string name="appearance_flow">مطالعہ</string>
+    <string name="flow_pages">صفحہ بہ صفحہ</string>
+    <string name="flow_scroll">اسکرولنگ</string>
+    <string name="zones_hint_select">زون منتخب کرنے کے لیے اسے تھپتھپائیں، پھر اسے یا اس کے کونوں کو گھسیٹیں۔</string>
+    <string name="zones_hint_last_menu">مینو کا آخری زون رہتا ہے: اس کے بغیر کتاب سے باہر نہیں نکلا جا سکتا۔</string>
+    <string name="zones_hint_last_scroll">اسکرول کا آخری زون رہتا ہے: اس کے بغیر اسکرول ہونے والی کتاب حرکت نہیں کر سکتی۔</string>
+    <string name="zones_a11y_next">اگلا زون منتخب کریں</string>
+    <string name="zones_a11y_left">بائیں منتقل کریں</string>
+    <string name="zones_a11y_right">دائیں منتقل کریں</string>
+    <string name="zones_a11y_up">اوپر منتقل کریں</string>
+    <string name="zones_a11y_down">نیچے منتقل کریں</string>
+    <string name="zones_a11y_larger">بڑا کریں</string>
+    <string name="zones_a11y_smaller">چھوٹا کریں</string>
+    <string name="crop_hint">فریم کے کناروں کو وہاں تک گھسیٹیں جو اسکرین پر رہنا چاہیے۔</string>
+    <string name="crop_a11y_smaller">ہر طرف سے زیادہ کاٹیں</string>
+    <string name="crop_a11y_larger">ہر طرف سے کم کاٹیں</string>
+    <string name="permission_denied">رسائی ابھی بھی بند ہے، اس لیے پڑھتے وقت اطلاعات آئیں گی۔</string>
+    <string name="permission_retry">دوبارہ کوشش کریں</string>
+    <string name="font_add">فونٹ شامل کریں</string>
+    <string name="font_remove">ہٹائیں: %1$s</string>
+    <string name="font_failed">یہ فونٹ فائل نہیں ہے جسے یہ فون استعمال کر سکے۔ TTF اور OTF فائلیں کام کرتی ہیں۔</string>
+    <string name="font_delete_title">فونٹ ہٹائیں؟</string>
+    <string name="font_delete_text">فونٹ “%1$s” ایپ سے ہٹا دیا جائے گا۔ جو کتابیں اس میں پڑھی جا رہی تھیں وہ بلٹ ان فونٹ پر واپس آ جائیں گی۔</string>
+
+    <!-- First-run intro -->
+    <string name="intro_skip">نظر انداز کریں</string>
+    <string name="intro_next">اگلا</string>
+    <string name="intro_step">مرحلہ %1$d از %2$d</string>
+    <string name="intro_title">پڑھتے وقت آپ کا فون صرف ایک کتاب ہے</string>
+    <string name="intro_text">کتاب کھولیں اور فون خاموش ہو جاتا ہے۔ بند کریں، اور یہ پھر سے فون ہے۔</string>
+    <string name="intro_silence_label">خاموشی۔</string>
+    <string name="intro_silence_text">جب تک آپ پڑھنا بند نہ کریں، اطلاعات خاموش رہتی ہیں۔ کالز اور الارمز پھر بھی آتے ہیں۔</string>
+    <string name="intro_page_label">بس صفحہ۔</string>
+    <string name="intro_page_text">نہ گھڑی، نہ آئیکنز۔ اسکرین کے نچلے کونوں یا والیوم بٹنز سے صفحے پلٹیں۔</string>
+    <string name="intro_exit_label">باہر نکلنے کے لیے دبائے رکھیں۔</string>
+    <string name="intro_exit_text">کتاب بند کرنے کے لیے مینو میں “%1$s” کو دبائے رکھیں۔</string>
+    <string name="intro_no_nagging">نہ یاد دہانیاں، نہ اہداف، نہ اشتہارات۔</string>
+    <string name="buttons_title">والیوم بٹنز سے صفحے پلٹیں</string>
+    <string name="buttons_forward_text">آئیں دیکھیں کہ یہ اس فون پر کام کرتے ہیں یا نہیں۔ وہ والیوم بٹن دبائیں جس سے آپ آگے جانا چاہتے ہیں۔</string>
+    <string name="buttons_back_text">اب دوسرا دبائیں: یہ پیچھے لے جائے گا۔</string>
+    <string name="buttons_both_text">آخر میں، دونوں ایک ساتھ دبائیں۔ جب صفحہ صرف بٹنز کو جواب دیتا ہو، تو اس سے مینو کھلتا ہے۔</string>
+    <string name="buttons_same">یہ وہی بٹن ہے۔ دوسرا دبائیں۔</string>
+    <string name="buttons_row_forward">آگے</string>
+    <string name="buttons_row_back">پیچھے</string>
+    <string name="buttons_row_menu">مینو</string>
+    <string name="buttons_press_forward">کوئی بٹن دبائیں…</string>
+    <string name="buttons_press_back">دوسرا دبائیں…</string>
+    <string name="buttons_press_both">دونوں ایک ساتھ دبائیں…</string>
+    <string name="buttons_later">اگلا</string>
+    <string name="buttons_volume_up">والیوم بڑھائیں</string>
+    <string name="buttons_volume_down">والیوم کم کریں</string>
+    <string name="buttons_both">دونوں ایک ساتھ</string>
+    <string name="buttons_menu_by_touch">درمیان میں تھپتھپائیں یا پیچھے کا اشارہ</string>
+    <string name="buttons_skip">کام نہیں کر رہا؟ نظر انداز کریں</string>
+    <string name="buttons_skip_both">دونوں ایک ساتھ نہیں دب رہے؟ یہ مرحلہ نظر انداز کریں</string>
+    <string name="buttons_ready_title">آپ صرف بٹنز سے پڑھنے کے لیے تیار ہیں</string>
+    <string name="buttons_ready_text">ٹچ بند کریں، اور اسکرین بس ایک صفحہ بن جاتی ہے، جیسے ای ریڈر پر۔ اسے تھپتھپائیں یا اس پر انگوٹھا رکھیں: متن اپنی جگہ رہتا ہے۔</string>
+    <string name="buttons_ready_where">ترتیبات ← مطالعہ میں “%1$s” آن کریں۔</string>
+    <string name="buttons_work_title">والیوم بٹنز کام کرتے ہیں</string>
+    <string name="buttons_work_text">یہ ہر کتاب میں صفحے پلٹیں گے۔ دونوں ایک ساتھ دبانے سے کام نہیں ہوا، اس لیے مینو درمیان میں تھپتھپانے یا پیچھے کے اشارے سے کھلتا ہے۔</string>
+    <string name="buttons_skipped_title">تو تھپتھپا کر صفحے پلٹیں</string>
+    <string name="buttons_skipped_text">اسکرین کے دونوں نچلے کونے صفحہ پلٹتے ہیں، اور درمیان مینو کھولتا ہے۔ کہیں اور تھپتھپانے سے کچھ نہیں ہوتا، اس لیے فون جیسے چاہیں پکڑیں۔</string>
+    <string name="buttons_skipped_why">ہو سکتا ہے کوئی اور ایپ یا ایکسیسبیلٹی کی کوئی خصوصیت ان بٹنز کو استعمال کر رہی ہو۔ آپ انہیں ترتیبات ← مطالعہ میں دوبارہ سیٹ اپ کر سکتے ہیں۔</string>
+    <string name="buttons_try_again">دوبارہ کوشش کریں</string>
+    <string name="buttons_done">ہو گیا</string>
+    <string name="buttons_picture">والیوم بٹنز والا فون، جس پر صفحہ %1$d دکھ رہا ہے</string>
+    <string name="intro_silence_title">پڑھتے وقت اپنا فون خاموش رکھیں</string>
+    <string name="intro_silence_body">پڑھتے وقت ایپ آپ کے لیے “ڈسٹرب نہ کریں” آن کر دیتی ہے۔ کالز اور الارمز پھر بھی آتے ہیں۔ کتاب بند کریں اور سب کچھ معمول پر آ جاتا ہے۔</string>
+    <string name="intro_silence_once">اس کے لیے Android کو آپ کی اجازت چاہیے، صرف ایک بار۔</string>
+    <string name="intro_silence_next_screen">اگلی اسکرین پر</string>
+    <string name="intro_silence_find">فہرست میں %1$s تلاش کریں، سوئچ آن کریں، پھر یہاں واپس آئیں۔</string>
+    <string name="intro_silence_switch">اب %1$s کا سوئچ آن کریں، پھر یہاں واپس آئیں۔</string>
+    <string name="intro_silence_denied">رسائی ابھی آن نہیں ہے، اس لیے پڑھتے وقت اطلاعات اب بھی آئیں گی۔</string>
+    <string name="intro_silence_where">فہرست میں %1$s کے ساتھ والا سوئچ آن کریں۔ کچھ فونز پر اس فہرست کا نام “ڈسٹرب نہ کریں تک رسائی” یا “موڈز تک رسائی” ہوتا ہے۔</string>
+    <string name="intro_silence_later">آپ اسے بعد میں ترتیبات میں آن کر سکتے ہیں۔</string>
+    <string name="intro_done_title">سب تیار ہے</string>
+    <string name="intro_done_text">جب تک کتاب کھلی ہے، آپ کا فون خاموش رہتا ہے۔ کتاب سے باہر نکلنے کے لیے مینو میں “%1$s” کو دبائے رکھیں۔</string>
+    <string name="intro_add_book">کتاب شامل کریں</string>
+    <string name="intro_open_book">کتاب کھولیں</string>
+    <string name="settings_buttons_setup">بٹنز سیٹ اپ کریں</string>
+    <string name="settings_buttons_setup_hint">انہیں چیک کریں اور چنیں کہ کون سا آگے لے جائے</string>
+    <string name="settings_volume_keys_hint_up">والیوم بڑھانے کا بٹن آگے لے جاتا ہے، کم کرنے کا پیچھے</string>
+</resources>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Knihovna -->
+    <string name="library_continue">Pokračovat</string>
+    <string name="library_add_book">Přidat knihu</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown a TXT</string>
+    <string name="library_add_description">Přidat knihy</string>
+    <string name="library_others">Další knihy</string>
+    <string name="library_settings">Nastavení</string>
+    <string name="library_importing">Přidávám knihu…</string>
+    <string name="library_importing_many">Přidávám knihy: %1$d z %2$d</string>
+    <string name="library_percent">%1$d %%</string>
+    <string name="library_missing">chybí soubor</string>
+
+    <string name="card_format">Formát</string>
+    <string name="card_size">Velikost</string>
+    <string name="card_added">Přidáno</string>
+    <string name="card_delete">Odebrat z knihovny</string>
+    <string name="card_close">Zavřít</string>
+    <string name="delete_title">Odebrat knihu?</string>
+    <string name="delete_text">Kniha „%1$s“ a kopie jejího souboru uvnitř aplikace budou odebrány. Původní soubor zůstane, kde je.</string>
+    <string name="delete_confirm">Odebrat</string>
+    <string name="cancel">Zrušit</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Číst</string>
+
+    <string name="open_failed">Soubor se nepodařilo otevřít: formát není podporován nebo je soubor poškozený.</string>
+    <string name="import_failed_io">Soubor se nepodařilo přečíst. Pokud pochází z jiné aplikace, uložte ho do telefonu a přidejte přes „+“.</string>
+    <string name="already_in_library">Kniha „%1$s“ už v knihovně je.</string>
+    <string name="nothing_to_open">Není tu žádný soubor k otevření. Sdílejte přímo soubor s knihou.</string>
+    <string name="book_missing">Soubor knihy „%1$s“ není v tomto zařízení. Přidejte stejný soubor znovu a kniha se vrátí na stejné místo.</string>
+    <string name="open_failed_reading">Knihu se nepodařilo otevřít: soubor je poškozený nebo ho už nelze přečíst.</string>
+    <string name="reopen_failed">Aplikace se při opětovném otevírání knihy neočekávaně zavřela. Režim čtení je vypnutý, kniha je v knihovně.</string>
+    <string name="page_failed">Tuto část knihy se nepodařilo vysázet. Můžete pokračovat z obsahu.</string>
+
+    <!-- Vysvětlení oprávnění -->
+    <string name="permission_title">Aby byl telefon při čtení potichu</string>
+    <string name="permission_text">Po dobu čtení aplikace zapne režim Nerušit. Hovory a budíky projdou. Až skončíte, vše se vrátí do původního stavu. Na další obrazovce zapněte přepínač u této aplikace.</string>
+    <string name="permission_allow">Povolit</string>
+    <string name="permission_skip">Číst bez toho</string>
+
+    <!-- Rituály -->
+    <string name="ritual_silence_on">Oznámení jsou vypnutá do konce čtení</string>
+    <string name="ritual_silence_back">Oznámení jsou znovu zapnutá</string>
+    <string name="ritual_silence_still_on">Režim „%1$s“ může být ještě zapnutý: aplikace už nemá přístup, aby ho vypnula. Vypnout ho můžete v rychlém nastavení.</string>
+    <string name="ritual_read_for">Četli jste %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minutu</item>
+        <item quantity="few">%d minuty</item>
+        <item quantity="many">%d minuty</item>
+        <item quantity="other">%d minut</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hodinu</item>
+        <item quantity="few">%d hodiny</item>
+        <item quantity="many">%d hodiny</item>
+        <item quantity="other">%d hodin</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Stránka -->
+    <string name="zone_back">Zpět</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Vpřed</string>
+    <string name="end_of_book">Konec</string>
+    <string name="battery_low">Slabá baterie</string>
+    <string name="a11y_next_page">Další stránka</string>
+    <string name="a11y_previous_page">Předchozí stránka</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">Přečteno %1$d %%</string>
+    <string name="menu_page_of">Strana %1$d z %2$d</string>
+    <string name="menu_seek">Místo v knize</string>
+    <string name="menu_back_to_page">Zpět na stranu %1$d</string>
+    <string name="menu_back_to_percent">Zpět na %1$d %%</string>
+    <string name="menu_contents">Obsah</string>
+    <string name="menu_go_to">Přejít</string>
+    <string name="menu_no_contents">Tato kniha nemá obsah</string>
+    <string name="menu_bookmarks">Záložky</string>
+    <string name="menu_search">Hledat</string>
+    <string name="search_hint">Hledat v knize</string>
+    <string name="search_nothing">Nic nenalezeno</string>
+    <string name="menu_no_bookmarks">Zatím žádné záložky. Tlačítko se stužkou v menu označí stránku, na které právě jste.</string>
+    <string name="bookmark_add">Přidat záložku na tuto stránku</string>
+    <string name="bookmark_remove_here">Odebrat záložku z této stránky</string>
+    <string name="bookmark_remove">Odebrat záložku</string>
+    <string name="bookmark_page">Strana %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Ukončit</string>
+    <string name="menu_hold_hint">Podržením ukončíte čtení</string>
+    <string name="menu_hold_short">podržet</string>
+    <string name="menu_back">Zpět do menu</string>
+
+    <string name="appearance_title">Vzhled</string>
+    <string name="appearance_tone">Odstín</string>
+    <string name="appearance_font">Písmo</string>
+    <string name="appearance_size">Velikost</string>
+    <string name="appearance_margins">Okraje</string>
+    <string name="appearance_spacing">Řádkování</string>
+    <string name="appearance_alignment">Zarovnání</string>
+    <string name="alignment_left">Vlevo</string>
+    <string name="alignment_justified">Do bloku</string>
+    <string name="appearance_orientation">Obrazovka</string>
+    <string name="orientation_portrait">Na výšku</string>
+    <string name="orientation_landscape">Na šířku, horní okraj vlevo</string>
+    <string name="orientation_reverse_portrait">Na výšku, dolů hlavou</string>
+    <string name="orientation_reverse_landscape">Na šířku, horní okraj vpravo</string>
+    <string name="appearance_brightness">Jas</string>
+    <string name="brightness_system">Podle systému</string>
+    <string name="size_smaller">Menší text</string>
+    <string name="size_larger">Větší text</string>
+
+    <string name="tone_paper">Papír</string>
+    <string name="tone_sepia">Sépie</string>
+    <string name="tone_night">Noc</string>
+    <string name="margins_narrow">Úzké</string>
+    <string name="margins_medium">Střední</string>
+    <string name="margins_wide">Široké</string>
+
+    <!-- Nastavení -->
+    <string name="nav_back">Zpět</string>
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_reading">Čtení</string>
+    <string name="settings_zones">Oblasti klepnutí</string>
+    <string name="settings_zones_hint">Kam klepnout, aby se listovalo a otevřelo menu, a kudy táhnout, když se kniha posouvá. Pro obrazovku na výšku a na šířku jsou zvlášť: klepnutím vyberte, kterou upravit.</string>
+    <string name="settings_zones_edit">Upravit</string>
+    <string name="settings_zones_upright">Obrazovka na výšku</string>
+    <string name="settings_zones_sideways">Obrazovka na šířku</string>
+    <string name="zones_add">Přidat oblast</string>
+    <string name="zones_delete">Smazat oblast</string>
+    <string name="zones_reset">Obnovit výchozí oblasti</string>
+    <string name="zones_turn">Otočit obrazovku</string>
+    <string name="zones_done">Hotovo</string>
+    <string name="settings_volume_keys">Listovat tlačítky hlasitosti</string>
+    <string name="settings_volume_keys_hint">Snížení hlasitosti listuje vpřed, zvýšení zpět</string>
+    <string name="settings_keys_only">Jen tlačítka</string>
+    <string name="settings_keys_only_hint">Obrazovka na dotyk nereaguje. Menu otevřou obě tlačítka společně nebo gesto zpět</string>
+    <string name="keys_only_hint_touch">Dotyk je vypnutý</string>
+    <string name="keys_only_hint_menu">Menu: obě tlačítka hlasitosti</string>
+    <string name="settings_swipe_turns">Listovat přejetím</string>
+    <string name="settings_swipe_turns_hint">Navíc k oblastem klepnutí</string>
+    <string name="settings_orientation">Orientace obrazovky</string>
+    <string name="settings_orientation_hint">Otočení telefonu obrazovku neotočí. Totéž najdete i v menu čtení pod Aa.</string>
+    <string name="settings_folders">Složky s knihami</string>
+    <string name="settings_folders_hint">Nové knihy uložené do těchto složek se do knihovny přidají samy.</string>
+    <string name="settings_folder_add">Připojit složku</string>
+    <string name="settings_folder_remove">Odpojit složku %1$s</string>
+    <string name="settings_silence">Nerušit</string>
+    <string name="settings_silence_granted">Přístup je povolen: při čtení jsou oznámení ztlumená. Hovory a budíky projdou.</string>
+    <string name="settings_silence_denied">Bez přístupu: čtete s oznámeními.</string>
+    <string name="settings_silence_open">Otevřít nastavení systému</string>
+    <string name="settings_ask_on_entry">Zeptat se před čtením</string>
+    <string name="settings_ask_on_entry_hint">Při otevření knihy vysvětlit, proč je oprávnění potřeba</string>
+    <string name="settings_send_log">Odeslat protokol chyb</string>
+    <string name="settings_send_log_hint">Protokol zůstává v telefonu, dokud ho neodešlete</string>
+    <string name="settings_about">O aplikaci</string>
+    <string name="share_log_subject">Protokol chyb aplikace %1$s</string>
+    <string name="log_empty">Protokol chyb je prázdný.</string>
+
+    <string name="about_version">Verze %1$s</string>
+    <string name="about_offline">Funguje bez internetu. Bez analytiky a reklam.</string>
+    <string name="about_fonts">Písma</string>
+    <string name="about_libraries">Knihovny</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Oříznutí okrajů</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Ručně</string>
+    <string name="crop_none">Žádné</string>
+    <string name="appearance_fixed_mode">Čtení</string>
+    <string name="fixed_paged">Po stranách</string>
+    <string name="fixed_continuous">Plynule</string>
+    <string name="about_app_license">Licence aplikace</string>
+    <string name="about_source">Svobodný software: můžete ho šířit a upravovat podle licence GNU AGPL 3.0.</string>
+    <string name="crop_page">Strana %1$d z %2$d</string>
+    <string name="crop_odd">Liché strany</string>
+    <string name="crop_even">Sudé strany</string>
+    <string name="crop_previous">Předchozí strana této skupiny</string>
+    <string name="crop_next">Další strana této skupiny</string>
+    <string name="appearance_columns">Dva sloupce</string>
+    <string name="columns_split">Po sloupcích</string>
+    <string name="columns_whole">Celá strana</string>
+    <string name="fixed_scroll">Posouváním</string>
+    <string name="zone_scroll">Posun</string>
+    <string name="appearance_flow">Čtení</string>
+    <string name="flow_pages">Po stranách</string>
+    <string name="flow_scroll">Posouváním</string>
+    <string name="zones_hint_select">Klepnutím oblast vyberte, pak táhněte oblast nebo její rohy.</string>
+    <string name="zones_hint_last_menu">Poslední oblast menu zůstane: bez ní by nešlo z knihy odejít.</string>
+    <string name="zones_hint_last_scroll">Poslední oblast posunu zůstane: bez ní by se kniha nedala posouvat.</string>
+    <string name="zones_a11y_next">Vybrat další oblast</string>
+    <string name="zones_a11y_left">Posunout doleva</string>
+    <string name="zones_a11y_right">Posunout doprava</string>
+    <string name="zones_a11y_up">Posunout nahoru</string>
+    <string name="zones_a11y_down">Posunout dolů</string>
+    <string name="zones_a11y_larger">Zvětšit</string>
+    <string name="zones_a11y_smaller">Zmenšit</string>
+    <string name="crop_hint">Přetáhněte okraje rámečku k tomu, co má na obrazovce zůstat.</string>
+    <string name="crop_a11y_smaller">Oříznout víc ze všech stran</string>
+    <string name="crop_a11y_larger">Oříznout méně ze všech stran</string>
+    <string name="permission_denied">Přístup stále není zapnutý, takže při čtení budou chodit oznámení.</string>
+    <string name="permission_retry">Zkusit znovu</string>
+    <string name="font_add">Přidat písmo</string>
+    <string name="font_remove">Odebrat %1$s</string>
+    <string name="font_failed">Toto není soubor písma, který telefon umí použít. Fungují soubory TTF a OTF.</string>
+    <string name="font_delete_title">Odebrat písmo?</string>
+    <string name="font_delete_text">Písmo „%1$s“ bude z aplikace odebráno. Knihy čtené tímto písmem se vrátí k vestavěnému.</string>
+
+    <!-- Úvod při prvním spuštění -->
+    <string name="intro_skip">Přeskočit</string>
+    <string name="intro_next">Dále</string>
+    <string name="intro_step">Krok %1$d z %2$d</string>
+    <string name="intro_title">Když čtete, je telefon jen kniha</string>
+    <string name="intro_text">Otevřete knihu a telefon ztichne. Zavřete ji a je to zase telefon.</string>
+    <string name="intro_silence_label">Ticho.</string>
+    <string name="intro_silence_text">Oznámení mlčí, dokud nepřestanete číst. Hovory a budíky projdou.</string>
+    <string name="intro_page_label">Jen stránka.</string>
+    <string name="intro_page_text">Žádné hodiny, žádné ikony. Listuje se spodními rohy obrazovky nebo tlačítky hlasitosti.</string>
+    <string name="intro_exit_label">Ukončení podržením.</string>
+    <string name="intro_exit_text">Knihu zavřete podržením tlačítka „%1$s“ v menu.</string>
+    <string name="intro_no_nagging">Bez upomínek, cílů a reklam.</string>
+    <string name="buttons_title">Listování tlačítky hlasitosti</string>
+    <string name="buttons_forward_text">Ověříme, že fungují i na tomto telefonu. Stiskněte tlačítko hlasitosti, kterým chcete listovat vpřed.</string>
+    <string name="buttons_back_text">Teď stiskněte to druhé: bude listovat zpět.</string>
+    <string name="buttons_both_text">Nakonec stiskněte obě naráz. Když stránka reaguje jen na tlačítka, takto se otevře menu.</string>
+    <string name="buttons_same">To je stejné tlačítko. Stiskněte to druhé.</string>
+    <string name="buttons_row_forward">Vpřed</string>
+    <string name="buttons_row_back">Zpět</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">stiskněte tlačítko…</string>
+    <string name="buttons_press_back">stiskněte to druhé…</string>
+    <string name="buttons_press_both">stiskněte obě naráz…</string>
+    <string name="buttons_later">další</string>
+    <string name="buttons_volume_up">zvýšit hlasitost</string>
+    <string name="buttons_volume_down">snížit hlasitost</string>
+    <string name="buttons_both">obě společně</string>
+    <string name="buttons_menu_by_touch">klepnutí doprostřed nebo gesto zpět</string>
+    <string name="buttons_skip">Nefunguje to? Přeskočit</string>
+    <string name="buttons_skip_both">Nejde stisknout obě? Přeskočit krok</string>
+    <string name="buttons_ready_title">Můžete číst jen tlačítky</string>
+    <string name="buttons_ready_text">Vypněte dotyk a obrazovka bude jen stránka, jako v elektronické čtečce. Klepněte na ni nebo na ni položte palec: text se nepohne.</string>
+    <string name="buttons_ready_where">Zapnete v Nastavení → Čtení → „%1$s“.</string>
+    <string name="buttons_work_title">Tlačítka hlasitosti fungují</string>
+    <string name="buttons_work_text">Budou listovat v každé knize. Obě společně nefungovaly, takže menu se otevře klepnutím doprostřed nebo gestem zpět.</string>
+    <string name="buttons_skipped_title">Pak listujte klepnutím</string>
+    <string name="buttons_skipped_text">Stránku obrací dva spodní rohy obrazovky, menu se otevře uprostřed. Klepnutí jinde nic nedělá, takže telefon držte, jak je vám příjemné.</string>
+    <string name="buttons_skipped_why">Tlačítka může používat jiná aplikace nebo funkce usnadnění. Znovu je nastavíte v Nastavení → Čtení.</string>
+    <string name="buttons_try_again">Zkusit znovu</string>
+    <string name="buttons_done">Hotovo</string>
+    <string name="buttons_picture">Telefon s tlačítky hlasitosti, zobrazuje stranu %1$d</string>
+    <string name="intro_silence_title">Mějte telefon při čtení potichu</string>
+    <string name="intro_silence_body">Po dobu čtení za vás aplikace zapne režim Nerušit. Hovory a budíky projdou. Zavřete knihu a vše je zase jako dřív.</string>
+    <string name="intro_silence_once">Android k tomu potřebuje vaše svolení, jen jednou.</string>
+    <string name="intro_silence_next_screen">Na další obrazovce</string>
+    <string name="intro_silence_find">Najděte v seznamu %1$s, zapněte přepínač a vraťte se sem.</string>
+    <string name="intro_silence_switch">Zapněte přepínač u aplikace %1$s a vraťte se sem.</string>
+    <string name="intro_silence_denied">Přístup ještě není zapnutý, takže při čtení budou oznámení dál chodit.</string>
+    <string name="intro_silence_where">Zapněte přepínač u aplikace %1$s. Na některých telefonech se seznam jmenuje „Přístup k režimu Nerušit“ nebo „Přístup k režimům“.</string>
+    <string name="intro_silence_later">Zapnout to můžete později v Nastavení.</string>
+    <string name="intro_done_title">Je hotovo</string>
+    <string name="intro_done_text">Dokud je kniha otevřená, telefon je potichu. Knihu opustíte podržením tlačítka „%1$s“ v menu.</string>
+    <string name="intro_add_book">Přidat knihu</string>
+    <string name="intro_open_book">Otevřít knihu</string>
+    <string name="settings_buttons_setup">Nastavit tlačítka</string>
+    <string name="settings_buttons_setup_hint">Ověřit je a vybrat, které listuje vpřed</string>
+    <string name="settings_volume_keys_hint_up">Zvýšení hlasitosti listuje vpřed, snížení zpět</string>
+</resources>

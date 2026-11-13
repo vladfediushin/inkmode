@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thư viện -->
+    <string name="library_continue">Đọc tiếp</string>
+    <string name="library_add_book">Thêm sách</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown và TXT</string>
+    <string name="library_add_description">Thêm sách</string>
+    <string name="library_others">Sách khác</string>
+    <string name="library_settings">Cài đặt</string>
+    <string name="library_importing">Đang thêm sách…</string>
+    <string name="library_importing_many">Đang thêm sách: %1$d/%2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">không có tệp</string>
+
+    <string name="card_format">Định dạng</string>
+    <string name="card_size">Dung lượng</string>
+    <string name="card_added">Ngày thêm</string>
+    <string name="card_delete">Xóa khỏi thư viện</string>
+    <string name="card_close">Đóng</string>
+    <string name="delete_title">Xóa sách?</string>
+    <string name="delete_text">“%1$s” và bản sao tệp trong ứng dụng sẽ bị xóa. Tệp gốc vẫn ở nguyên chỗ cũ.</string>
+    <string name="delete_confirm">Xóa</string>
+    <string name="cancel">Hủy</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Đọc</string>
+
+    <string name="open_failed">Không mở được tệp: định dạng không được hỗ trợ hoặc tệp bị hỏng.</string>
+    <string name="import_failed_io">Không đọc được tệp. Nếu tệp đến từ ứng dụng khác, hãy lưu vào điện thoại rồi thêm bằng nút “+”.</string>
+    <string name="already_in_library">“%1$s” đã có trong thư viện.</string>
+    <string name="nothing_to_open">Không có tệp nào để mở ở đây. Hãy chia sẻ chính tệp sách.</string>
+    <string name="book_missing">Tệp của “%1$s” không có trên thiết bị này. Hãy thêm lại đúng tệp đó và sách sẽ trở về đúng chỗ cũ.</string>
+    <string name="open_failed_reading">Không mở được sách: tệp bị hỏng hoặc không thể đọc được nữa.</string>
+    <string name="reopen_failed">Ứng dụng đã đóng đột ngột khi mở lại sách của bạn. Chế độ đọc đã tắt; sách vẫn nằm trong thư viện.</string>
+    <string name="page_failed">Không thể dàn trang phần này của sách. Bạn có thể đọc tiếp từ mục lục.</string>
+
+    <!-- Giải thích quyền -->
+    <string name="permission_title">Để điện thoại yên tĩnh khi bạn đọc</string>
+    <string name="permission_text">Khi bạn đọc, ứng dụng sẽ bật chế độ Không làm phiền. Cuộc gọi và báo thức vẫn được phép. Khi đọc xong, mọi thứ trở lại như cũ. Ở màn hình tiếp theo, hãy bật công tắc cho ứng dụng này.</string>
+    <string name="permission_allow">Cho phép</string>
+    <string name="permission_skip">Đọc không cần quyền này</string>
+
+    <!-- Nghi thức -->
+    <string name="ritual_silence_on">Thông báo được tắt cho đến khi bạn đọc xong</string>
+    <string name="ritual_silence_back">Thông báo đã bật lại</string>
+    <string name="ritual_silence_still_on">Chế độ “%1$s” có thể vẫn đang bật: ứng dụng không còn quyền truy cập để tắt chế độ này. Bạn có thể tắt trong Cài đặt nhanh.</string>
+    <string name="ritual_read_for">Bạn đã đọc trong %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Trang -->
+    <string name="zone_back">Lùi</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Tiến</string>
+    <string name="end_of_book">Hết</string>
+    <string name="battery_low">Pin yếu</string>
+    <string name="a11y_next_page">Trang tiếp theo</string>
+    <string name="a11y_previous_page">Trang trước</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">Đã đọc %1$d%%</string>
+    <string name="menu_page_of">Trang %1$d/%2$d</string>
+    <string name="menu_seek">Vị trí trong sách</string>
+    <string name="menu_back_to_page">Quay lại trang %1$d</string>
+    <string name="menu_back_to_percent">Quay lại %1$d%%</string>
+    <string name="menu_contents">Mục lục</string>
+    <string name="menu_go_to">Đi tới</string>
+    <string name="menu_no_contents">Sách này không có mục lục</string>
+    <string name="menu_bookmarks">Dấu trang</string>
+    <string name="menu_search">Tìm</string>
+    <string name="search_hint">Tìm trong sách</string>
+    <string name="search_nothing">Không tìm thấy gì</string>
+    <string name="menu_no_bookmarks">Chưa có dấu trang. Nút hình dải ruy băng trong menu sẽ đánh dấu trang bạn đang đọc.</string>
+    <string name="bookmark_add">Đánh dấu trang này</string>
+    <string name="bookmark_remove_here">Bỏ dấu trang ở trang này</string>
+    <string name="bookmark_remove">Xóa dấu trang</string>
+    <string name="bookmark_page">Trang %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Thoát</string>
+    <string name="menu_hold_hint">Nhấn giữ để thoát</string>
+    <string name="menu_hold_short">nhấn giữ</string>
+    <string name="menu_back">Quay lại menu</string>
+
+    <string name="appearance_title">Giao diện</string>
+    <string name="appearance_tone">Tông màu</string>
+    <string name="appearance_font">Phông chữ</string>
+    <string name="appearance_size">Cỡ chữ</string>
+    <string name="appearance_margins">Lề</string>
+    <string name="appearance_spacing">Giãn dòng</string>
+    <string name="appearance_alignment">Căn lề</string>
+    <string name="alignment_left">Căn trái</string>
+    <string name="alignment_justified">Căn đều</string>
+    <string name="appearance_orientation">Màn hình</string>
+    <string name="orientation_portrait">Dọc</string>
+    <string name="orientation_landscape">Ngang, đỉnh bên trái</string>
+    <string name="orientation_reverse_portrait">Dọc, lộn ngược</string>
+    <string name="orientation_reverse_landscape">Ngang, đỉnh bên phải</string>
+    <string name="appearance_brightness">Độ sáng</string>
+    <string name="brightness_system">Theo hệ thống</string>
+    <string name="size_smaller">Chữ nhỏ hơn</string>
+    <string name="size_larger">Chữ lớn hơn</string>
+
+    <string name="tone_paper">Giấy</string>
+    <string name="tone_sepia">Nâu đỏ</string>
+    <string name="tone_night">Đêm</string>
+    <string name="margins_narrow">Hẹp</string>
+    <string name="margins_medium">Vừa</string>
+    <string name="margins_wide">Rộng</string>
+
+    <!-- Cài đặt -->
+    <string name="nav_back">Quay lại</string>
+    <string name="settings_title">Cài đặt</string>
+    <string name="settings_reading">Đọc sách</string>
+    <string name="settings_zones">Vùng chạm</string>
+    <string name="settings_zones_hint">Nơi chạm để lật trang và mở menu, và nơi vuốt khi sách cuộn. Màn hình dọc và màn hình ngang có vùng riêng: chạm vào một loại để thay đổi.</string>
+    <string name="settings_zones_edit">Sửa</string>
+    <string name="settings_zones_upright">Màn hình dọc</string>
+    <string name="settings_zones_sideways">Màn hình ngang</string>
+    <string name="zones_add">Thêm vùng</string>
+    <string name="zones_delete">Xóa vùng</string>
+    <string name="zones_reset">Về các vùng mặc định</string>
+    <string name="zones_turn">Xoay màn hình</string>
+    <string name="zones_done">Xong</string>
+    <string name="settings_volume_keys">Lật trang bằng nút âm lượng</string>
+    <string name="settings_volume_keys_hint">Nút giảm âm lượng để tiến, nút tăng âm lượng để lùi</string>
+    <string name="settings_keys_only">Chỉ dùng nút</string>
+    <string name="settings_keys_only_hint">Màn hình bỏ qua mọi lần chạm. Nhấn cả hai nút cùng lúc hoặc dùng cử chỉ quay lại để mở menu</string>
+    <string name="keys_only_hint_touch">Đã tắt cảm ứng</string>
+    <string name="keys_only_hint_menu">Menu: cả hai nút âm lượng</string>
+    <string name="settings_swipe_turns">Lật trang bằng cách vuốt</string>
+    <string name="settings_swipe_turns_hint">Ngoài các vùng chạm</string>
+    <string name="settings_orientation">Hướng màn hình</string>
+    <string name="settings_orientation_hint">Xoay điện thoại không làm xoay màn hình. Cũng có trong menu đọc, dưới mục Aa.</string>
+    <string name="settings_folders">Thư mục sách</string>
+    <string name="settings_folders_hint">Sách mới lưu vào các thư mục này sẽ tự vào thư viện.</string>
+    <string name="settings_folder_add">Kết nối thư mục</string>
+    <string name="settings_folder_remove">Ngắt kết nối %1$s</string>
+    <string name="settings_silence">Không làm phiền</string>
+    <string name="settings_silence_granted">Đã cấp quyền: thông báo im lặng khi bạn đọc. Cuộc gọi và báo thức vẫn được phép.</string>
+    <string name="settings_silence_denied">Chưa có quyền: bạn đọc cùng với thông báo.</string>
+    <string name="settings_silence_open">Mở cài đặt hệ thống</string>
+    <string name="settings_ask_on_entry">Hỏi trước khi đọc</string>
+    <string name="settings_ask_on_entry_hint">Giải thích về quyền này khi bạn mở sách</string>
+    <string name="settings_send_log">Gửi nhật ký lỗi</string>
+    <string name="settings_send_log_hint">Nhật ký chỉ nằm trên điện thoại, trừ khi bạn gửi đi</string>
+    <string name="settings_about">Giới thiệu</string>
+    <string name="share_log_subject">Nhật ký lỗi %1$s</string>
+    <string name="log_empty">Nhật ký lỗi trống.</string>
+
+    <string name="about_version">Phiên bản %1$s</string>
+    <string name="about_offline">Hoạt động không cần internet. Không phân tích, không quảng cáo.</string>
+    <string name="about_fonts">Phông chữ</string>
+    <string name="about_libraries">Thư viện mã</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Cắt lề</string>
+    <string name="crop_auto">Tự động</string>
+    <string name="crop_manual">Thủ công</string>
+    <string name="crop_none">Không</string>
+    <string name="appearance_fixed_mode">Đọc sách</string>
+    <string name="fixed_paged">Theo trang</string>
+    <string name="fixed_continuous">Liên tục</string>
+    <string name="about_app_license">Giấy phép ứng dụng</string>
+    <string name="about_source">Phần mềm tự do: bạn có thể chia sẻ và chỉnh sửa theo GNU AGPL 3.0.</string>
+    <string name="crop_page">Trang %1$d/%2$d</string>
+    <string name="crop_odd">Trang lẻ</string>
+    <string name="crop_even">Trang chẵn</string>
+    <string name="crop_previous">Trang trước của bên này</string>
+    <string name="crop_next">Trang sau của bên này</string>
+    <string name="appearance_columns">Hai cột</string>
+    <string name="columns_split">Từng cột</string>
+    <string name="columns_whole">Cả trang</string>
+    <string name="fixed_scroll">Cuộn</string>
+    <string name="zone_scroll">Cuộn</string>
+    <string name="appearance_flow">Đọc sách</string>
+    <string name="flow_pages">Theo trang</string>
+    <string name="flow_scroll">Cuộn</string>
+    <string name="zones_hint_select">Chạm vào một vùng để chọn, rồi kéo vùng hoặc các góc của vùng.</string>
+    <string name="zones_hint_last_menu">Vùng menu cuối cùng được giữ lại: nếu không, bạn sẽ không thể thoát khỏi sách.</string>
+    <string name="zones_hint_last_scroll">Vùng cuộn cuối cùng được giữ lại: nếu không, sách cuộn sẽ không thể di chuyển.</string>
+    <string name="zones_a11y_next">Chọn vùng tiếp theo</string>
+    <string name="zones_a11y_left">Dịch sang trái</string>
+    <string name="zones_a11y_right">Dịch sang phải</string>
+    <string name="zones_a11y_up">Dịch lên</string>
+    <string name="zones_a11y_down">Dịch xuống</string>
+    <string name="zones_a11y_larger">Phóng to</string>
+    <string name="zones_a11y_smaller">Thu nhỏ</string>
+    <string name="crop_hint">Kéo các cạnh của khung tới phần cần giữ lại trên màn hình.</string>
+    <string name="crop_a11y_smaller">Cắt nhiều hơn ở mọi cạnh</string>
+    <string name="crop_a11y_larger">Cắt ít hơn ở mọi cạnh</string>
+    <string name="permission_denied">Quyền truy cập vẫn đang tắt, nên thông báo sẽ đến khi bạn đọc.</string>
+    <string name="permission_retry">Thử lại</string>
+    <string name="font_add">Thêm phông chữ</string>
+    <string name="font_remove">Xóa %1$s</string>
+    <string name="font_failed">Đây không phải tệp phông chữ mà điện thoại này dùng được. Hỗ trợ tệp TTF và OTF.</string>
+    <string name="font_delete_title">Xóa phông chữ?</string>
+    <string name="font_delete_text">“%1$s” sẽ bị xóa khỏi ứng dụng. Những sách đang đọc bằng phông này sẽ về phông chữ có sẵn.</string>
+
+    <!-- Giới thiệu lần đầu -->
+    <string name="intro_skip">Bỏ qua</string>
+    <string name="intro_next">Tiếp</string>
+    <string name="intro_step">Bước %1$d/%2$d</string>
+    <string name="intro_title">Khi bạn đọc, điện thoại chỉ là một cuốn sách</string>
+    <string name="intro_text">Mở sách, điện thoại lặng đi. Đóng sách, nó lại là điện thoại.</string>
+    <string name="intro_silence_label">Yên lặng.</string>
+    <string name="intro_silence_text">Thông báo im lặng cho đến khi bạn đọc xong. Cuộc gọi và báo thức vẫn được phép.</string>
+    <string name="intro_page_label">Chỉ có trang sách.</string>
+    <string name="intro_page_text">Không đồng hồ, không biểu tượng. Lật trang bằng hai góc dưới màn hình hoặc nút âm lượng.</string>
+    <string name="intro_exit_label">Nhấn giữ để thoát.</string>
+    <string name="intro_exit_text">Để đóng sách, hãy nhấn giữ “%1$s” trong menu.</string>
+    <string name="intro_no_nagging">Không nhắc nhở, không mục tiêu, không quảng cáo.</string>
+    <string name="buttons_title">Lật trang bằng nút âm lượng</string>
+    <string name="buttons_forward_text">Hãy kiểm tra xem các nút có hoạt động trên điện thoại này không. Nhấn nút âm lượng bạn muốn dùng để tiến.</string>
+    <string name="buttons_back_text">Giờ nhấn nút còn lại: nút này sẽ để lùi.</string>
+    <string name="buttons_both_text">Cuối cùng, nhấn cả hai cùng lúc. Khi trang chỉ phản hồi với nút bấm, thao tác này sẽ mở menu.</string>
+    <string name="buttons_same">Đó là cùng một nút. Hãy nhấn nút còn lại.</string>
+    <string name="buttons_row_forward">Tiến</string>
+    <string name="buttons_row_back">Lùi</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">nhấn một nút…</string>
+    <string name="buttons_press_back">nhấn nút còn lại…</string>
+    <string name="buttons_press_both">nhấn cả hai…</string>
+    <string name="buttons_later">kế tiếp</string>
+    <string name="buttons_volume_up">tăng âm lượng</string>
+    <string name="buttons_volume_down">giảm âm lượng</string>
+    <string name="buttons_both">cả hai</string>
+    <string name="buttons_menu_by_touch">chạm giữa hoặc cử chỉ quay lại</string>
+    <string name="buttons_skip">Không được? Bỏ qua</string>
+    <string name="buttons_skip_both">Không nhấn được cả hai? Bỏ qua bước này</string>
+    <string name="buttons_ready_title">Bạn đã sẵn sàng đọc chỉ bằng nút bấm</string>
+    <string name="buttons_ready_text">Tắt cảm ứng, màn hình sẽ chỉ còn là một trang sách, như trên máy đọc sách. Chạm vào hay đặt ngón tay lên cũng được: chữ vẫn đứng yên.</string>
+    <string name="buttons_ready_where">Bật “%1$s” trong Cài đặt → Đọc sách.</string>
+    <string name="buttons_work_title">Nút âm lượng hoạt động</string>
+    <string name="buttons_work_text">Các nút sẽ lật trang trong mọi cuốn sách. Nhấn cả hai cùng lúc không được, nên menu mở bằng cách chạm vào giữa hoặc dùng cử chỉ quay lại.</string>
+    <string name="buttons_skipped_title">Vậy hãy lật trang bằng cách chạm</string>
+    <string name="buttons_skipped_text">Hai góc dưới màn hình lật trang, còn phần giữa mở menu. Chạm vào chỗ khác không có tác dụng, nên bạn cứ cầm điện thoại thoải mái.</string>
+    <string name="buttons_skipped_why">Có thể một ứng dụng khác hoặc tính năng hỗ trợ tiếp cận đang dùng các nút này. Bạn có thể thiết lập lại trong Cài đặt → Đọc sách.</string>
+    <string name="buttons_try_again">Thử lại</string>
+    <string name="buttons_done">Xong</string>
+    <string name="buttons_picture">Điện thoại có các nút âm lượng, đang hiện trang %1$d</string>
+    <string name="intro_silence_title">Giữ điện thoại yên tĩnh khi bạn đọc</string>
+    <string name="intro_silence_body">Khi bạn đọc, ứng dụng tự bật chế độ Không làm phiền. Cuộc gọi và báo thức vẫn được phép. Đóng sách, mọi thứ trở lại bình thường.</string>
+    <string name="intro_silence_once">Android cần bạn cho phép việc này, chỉ một lần.</string>
+    <string name="intro_silence_next_screen">Ở màn hình tiếp theo</string>
+    <string name="intro_silence_find">Tìm %1$s trong danh sách, bật công tắc rồi quay lại đây.</string>
+    <string name="intro_silence_switch">Bật công tắc cho %1$s rồi quay lại đây.</string>
+    <string name="intro_silence_denied">Quyền truy cập chưa bật, nên thông báo vẫn đến khi bạn đọc.</string>
+    <string name="intro_silence_where">Bật công tắc bên cạnh %1$s. Trên một số điện thoại, danh sách này có tên “Quyền truy cập Không làm phiền” hoặc “Quyền truy cập vào chế độ”.</string>
+    <string name="intro_silence_later">Bạn có thể bật sau trong Cài đặt.</string>
+    <string name="intro_done_title">Đã sẵn sàng</string>
+    <string name="intro_done_text">Khi sách đang mở, điện thoại sẽ yên tĩnh. Để rời khỏi sách, hãy nhấn giữ “%1$s” trong menu.</string>
+    <string name="intro_add_book">Thêm sách</string>
+    <string name="intro_open_book">Mở sách</string>
+    <string name="settings_buttons_setup">Thiết lập nút bấm</string>
+    <string name="settings_buttons_setup_hint">Kiểm tra và chọn nút nào để tiến</string>
+    <string name="settings_volume_keys_hint_up">Nút tăng âm lượng để tiến, nút giảm âm lượng để lùi</string>
+</resources>

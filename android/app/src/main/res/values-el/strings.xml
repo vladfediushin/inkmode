@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Βιβλιοθήκη -->
+    <string name="library_continue">Συνέχεια</string>
+    <string name="library_add_book">Προσθήκη βιβλίου</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown και TXT</string>
+    <string name="library_add_description">Προσθήκη βιβλίων</string>
+    <string name="library_others">Άλλα βιβλία</string>
+    <string name="library_settings">Ρυθμίσεις</string>
+    <string name="library_importing">Προσθήκη του βιβλίου…</string>
+    <string name="library_importing_many">Προσθήκη βιβλίων: %1$d από %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">χωρίς αρχείο</string>
+
+    <string name="card_format">Μορφή</string>
+    <string name="card_size">Μέγεθος</string>
+    <string name="card_added">Προσθήκη</string>
+    <string name="card_delete">Κατάργηση από τη βιβλιοθήκη</string>
+    <string name="card_close">Κλείσιμο</string>
+    <string name="delete_title">Να καταργηθεί το βιβλίο;</string>
+    <string name="delete_text">Το «%1$s» και το αντίγραφο του αρχείου του μέσα στην εφαρμογή θα καταργηθούν. Το αρχικό αρχείο μένει στη θέση του.</string>
+    <string name="delete_confirm">Κατάργηση</string>
+    <string name="cancel">Ακύρωση</string>
+    <string name="ok">ΟΚ</string>
+    <string name="action_read">Ανάγνωση</string>
+
+    <string name="open_failed">Δεν ήταν δυνατό το άνοιγμα του αρχείου: η μορφή δεν υποστηρίζεται ή το αρχείο είναι κατεστραμμένο.</string>
+    <string name="import_failed_io">Δεν ήταν δυνατή η ανάγνωση του αρχείου. Αν προέρχεται από άλλη εφαρμογή, αποθηκεύστε το στο τηλέφωνο και προσθέστε το με το «+».</string>
+    <string name="already_in_library">Το «%1$s» υπάρχει ήδη στη βιβλιοθήκη.</string>
+    <string name="nothing_to_open">Δεν υπάρχει αρχείο για άνοιγμα. Μοιραστείτε το ίδιο το αρχείο του βιβλίου.</string>
+    <string name="book_missing">Το αρχείο του «%1$s» δεν βρίσκεται σε αυτή τη συσκευή. Προσθέστε ξανά το ίδιο αρχείο και το βιβλίο θα επιστρέψει στο ίδιο σημείο.</string>
+    <string name="open_failed_reading">Δεν ήταν δυνατό το άνοιγμα του βιβλίου: το αρχείο είναι κατεστραμμένο ή δεν διαβάζεται πια.</string>
+    <string name="reopen_failed">Η εφαρμογή έκλεισε απροσδόκητα καθώς άνοιγε ξανά το βιβλίο σας. Η λειτουργία ανάγνωσης είναι απενεργοποιημένη· το βιβλίο βρίσκεται στη βιβλιοθήκη.</string>
+    <string name="page_failed">Αυτό το μέρος του βιβλίου δεν μπόρεσε να σελιδοποιηθεί. Μπορείτε να συνεχίσετε από τα περιεχόμενα.</string>
+
+    <!-- Επεξήγηση της άδειας -->
+    <string name="permission_title">Για να μένει το τηλέφωνο ήσυχο όσο διαβάζετε</string>
+    <string name="permission_text">Όσο διαβάζετε, η εφαρμογή ενεργοποιεί τη λειτουργία Μην ενοχλείτε. Οι κλήσεις και τα ξυπνητήρια ακούγονται κανονικά. Όταν τελειώσετε, όλα επανέρχονται όπως ήταν. Στην επόμενη οθόνη ενεργοποιήστε τον διακόπτη για αυτή την εφαρμογή.</string>
+    <string name="permission_allow">Να επιτραπεί</string>
+    <string name="permission_skip">Ανάγνωση χωρίς αυτό</string>
+
+    <!-- Τελετουργικά -->
+    <string name="ritual_silence_on">Οι ειδοποιήσεις είναι απενεργοποιημένες μέχρι να τελειώσετε την ανάγνωση</string>
+    <string name="ritual_silence_back">Οι ειδοποιήσεις ενεργοποιήθηκαν ξανά</string>
+    <string name="ritual_silence_still_on">Η λειτουργία «%1$s» μπορεί να είναι ακόμη ενεργή: η εφαρμογή δεν έχει πια πρόσβαση για να την απενεργοποιήσει. Μπορείτε να την απενεργοποιήσετε από τις Γρήγορες ρυθμίσεις.</string>
+    <string name="ritual_read_for">Διαβάσατε για %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d λεπτό</item>
+        <item quantity="other">%d λεπτά</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ώρα</item>
+        <item quantity="other">%d ώρες</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s και %2$s</string>
+
+    <!-- Σελίδα -->
+    <string name="zone_back">Πίσω</string>
+    <string name="zone_menu">Μενού</string>
+    <string name="zone_forward">Μπροστά</string>
+    <string name="end_of_book">Τέλος</string>
+    <string name="battery_low">Χαμηλή μπαταρία</string>
+    <string name="a11y_next_page">Επόμενη σελίδα</string>
+    <string name="a11y_previous_page">Προηγούμενη σελίδα</string>
+
+    <!-- Μενού -->
+    <string name="menu_progress">Διαβάστηκε το %1$d%%</string>
+    <string name="menu_page_of">Σελ. %1$d από %2$d</string>
+    <string name="menu_seek">Θέση στο βιβλίο</string>
+    <string name="menu_back_to_page">Επιστροφή στη σελ. %1$d</string>
+    <string name="menu_back_to_percent">Επιστροφή στο %1$d%%</string>
+    <string name="menu_contents">Περιεχόμενα</string>
+    <string name="menu_go_to">Μετάβαση</string>
+    <string name="menu_no_contents">Αυτό το βιβλίο δεν έχει περιεχόμενα</string>
+    <string name="menu_bookmarks">Σελιδοδείκτες</string>
+    <string name="menu_search">Αναζήτηση</string>
+    <string name="search_hint">Αναζήτηση στο βιβλίο</string>
+    <string name="search_nothing">Δεν βρέθηκε τίποτα</string>
+    <string name="menu_no_bookmarks">Δεν υπάρχουν σελιδοδείκτες ακόμη. Το κουμπί με την κορδέλα στο μενού σημειώνει τη σελίδα όπου βρίσκεστε.</string>
+    <string name="bookmark_add">Προσθήκη σελιδοδείκτη σε αυτή τη σελίδα</string>
+    <string name="bookmark_remove_here">Αφαίρεση του σελιδοδείκτη από αυτή τη σελίδα</string>
+    <string name="bookmark_remove">Αφαίρεση σελιδοδείκτη</string>
+    <string name="bookmark_page">Σελ. %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Έξοδος</string>
+    <string name="menu_hold_hint">Κρατήστε πατημένο για έξοδο</string>
+    <string name="menu_hold_short">κρατήστε</string>
+    <string name="menu_back">Πίσω στο μενού</string>
+
+    <string name="appearance_title">Εμφάνιση</string>
+    <string name="appearance_tone">Απόχρωση</string>
+    <string name="appearance_font">Γραμματοσειρά</string>
+    <string name="appearance_size">Μέγεθος</string>
+    <string name="appearance_margins">Περιθώρια</string>
+    <string name="appearance_spacing">Διάστιχο</string>
+    <string name="appearance_alignment">Στοίχιση</string>
+    <string name="alignment_left">Αριστερά</string>
+    <string name="alignment_justified">Πλήρης</string>
+    <string name="appearance_orientation">Οθόνη</string>
+    <string name="orientation_portrait">Κατακόρυφα</string>
+    <string name="orientation_landscape">Οριζόντια, πάνω αριστερά</string>
+    <string name="orientation_reverse_portrait">Κατακόρυφα, ανάποδα</string>
+    <string name="orientation_reverse_landscape">Οριζόντια, πάνω δεξιά</string>
+    <string name="appearance_brightness">Φωτεινότητα</string>
+    <string name="brightness_system">Όπως στο σύστημα</string>
+    <string name="size_smaller">Μικρότερο κείμενο</string>
+    <string name="size_larger">Μεγαλύτερο κείμενο</string>
+
+    <string name="tone_paper">Χαρτί</string>
+    <string name="tone_sepia">Σέπια</string>
+    <string name="tone_night">Νύχτα</string>
+    <string name="margins_narrow">Στενά</string>
+    <string name="margins_medium">Μεσαία</string>
+    <string name="margins_wide">Πλατιά</string>
+
+    <!-- Ρυθμίσεις -->
+    <string name="nav_back">Πίσω</string>
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="settings_reading">Ανάγνωση</string>
+    <string name="settings_zones">Ζώνες αφής</string>
+    <string name="settings_zones_hint">Πού να αγγίζετε για να γυρίζετε σελίδες και να ανοίγετε το μενού, και πού να σύρετε όταν το βιβλίο κυλά. Η κατακόρυφη και η οριζόντια οθόνη έχουν χωριστές ζώνες: αγγίξτε μία για να την αλλάξετε.</string>
+    <string name="settings_zones_edit">Αλλαγή</string>
+    <string name="settings_zones_upright">Κατακόρυφη οθόνη</string>
+    <string name="settings_zones_sideways">Οριζόντια οθόνη</string>
+    <string name="zones_add">Προσθήκη ζώνης</string>
+    <string name="zones_delete">Διαγραφή της ζώνης</string>
+    <string name="zones_reset">Επαναφορά των προεπιλεγμένων ζωνών</string>
+    <string name="zones_turn">Περιστροφή οθόνης</string>
+    <string name="zones_done">Τέλος</string>
+    <string name="settings_volume_keys">Αλλαγή σελίδας με τα κουμπιά έντασης</string>
+    <string name="settings_volume_keys_hint">Μείωση έντασης για μπροστά, αύξηση για πίσω</string>
+    <string name="settings_keys_only">Μόνο κουμπιά</string>
+    <string name="settings_keys_only_hint">Η οθόνη αγνοεί τις αφές. Το μενού ανοίγει με τα δύο κουμπιά μαζί ή με την κίνηση πίσω</string>
+    <string name="keys_only_hint_touch">Οι αφές είναι απενεργοποιημένες</string>
+    <string name="keys_only_hint_menu">Μενού: και τα δύο κουμπιά έντασης</string>
+    <string name="settings_swipe_turns">Αλλαγή σελίδας με σύρσιμο</string>
+    <string name="settings_swipe_turns_hint">Εκτός από τις ζώνες αφής</string>
+    <string name="settings_orientation">Προσανατολισμός οθόνης</string>
+    <string name="settings_orientation_hint">Η περιστροφή του τηλεφώνου δεν γυρίζει την οθόνη. Υπάρχει και στο μενού ανάγνωσης, κάτω από το «Aa».</string>
+    <string name="settings_folders">Φάκελοι βιβλίων</string>
+    <string name="settings_folders_hint">Τα νέα βιβλία που αποθηκεύονται σε αυτούς τους φακέλους προστίθενται μόνα τους στη βιβλιοθήκη.</string>
+    <string name="settings_folder_add">Σύνδεση φακέλου</string>
+    <string name="settings_folder_remove">Αποσύνδεση του %1$s</string>
+    <string name="settings_silence">Μην ενοχλείτε</string>
+    <string name="settings_silence_granted">Υπάρχει πρόσβαση: όσο διαβάζετε, οι ειδοποιήσεις μένουν σιωπηλές. Οι κλήσεις και τα ξυπνητήρια ακούγονται.</string>
+    <string name="settings_silence_denied">Δεν υπάρχει πρόσβαση: διαβάζετε με ειδοποιήσεις.</string>
+    <string name="settings_silence_open">Άνοιγμα των ρυθμίσεων συστήματος</string>
+    <string name="settings_ask_on_entry">Ερώτηση πριν την ανάγνωση</string>
+    <string name="settings_ask_on_entry_hint">Επεξήγηση της άδειας όταν ανοίγετε ένα βιβλίο</string>
+    <string name="settings_send_log">Αποστολή αρχείου καταγραφής σφαλμάτων</string>
+    <string name="settings_send_log_hint">Το αρχείο μένει στο τηλέφωνο, εκτός αν το στείλετε</string>
+    <string name="settings_about">Πληροφορίες</string>
+    <string name="share_log_subject">Αρχείο σφαλμάτων του %1$s</string>
+    <string name="log_empty">Το αρχείο σφαλμάτων είναι κενό.</string>
+
+    <string name="about_version">Έκδοση %1$s</string>
+    <string name="about_offline">Λειτουργεί χωρίς διαδίκτυο. Χωρίς αναλυτικά στοιχεία, χωρίς διαφημίσεις.</string>
+    <string name="about_fonts">Γραμματοσειρές</string>
+    <string name="about_libraries">Βιβλιοθήκες</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Περικοπή περιθωρίων</string>
+    <string name="crop_auto">Αυτόματα</string>
+    <string name="crop_manual">Χειροκίνητα</string>
+    <string name="crop_none">Καμία</string>
+    <string name="appearance_fixed_mode">Ανάγνωση</string>
+    <string name="fixed_paged">Ανά σελίδα</string>
+    <string name="fixed_continuous">Συνεχής</string>
+    <string name="about_app_license">Άδεια της εφαρμογής</string>
+    <string name="about_source">Ελεύθερο λογισμικό: μπορείτε να το μοιράζεστε και να το τροποποιείτε σύμφωνα με την GNU AGPL 3.0.</string>
+    <string name="crop_page">Σελίδα %1$d από %2$d</string>
+    <string name="crop_odd">Μονές σελίδες</string>
+    <string name="crop_even">Ζυγές σελίδες</string>
+    <string name="crop_previous">Προηγούμενη σελίδα αυτής της πλευράς</string>
+    <string name="crop_next">Επόμενη σελίδα αυτής της πλευράς</string>
+    <string name="appearance_columns">Δύο στήλες</string>
+    <string name="columns_split">Στήλη προς στήλη</string>
+    <string name="columns_whole">Ολόκληρη σελίδα</string>
+    <string name="fixed_scroll">Κύλιση</string>
+    <string name="zone_scroll">Κύλιση</string>
+    <string name="appearance_flow">Ανάγνωση</string>
+    <string name="flow_pages">Ανά σελίδα</string>
+    <string name="flow_scroll">Κύλιση</string>
+    <string name="zones_hint_select">Αγγίξτε μια ζώνη για να την επιλέξετε και μετά σύρετέ την ή τις γωνίες της.</string>
+    <string name="zones_hint_last_menu">Η τελευταία ζώνη μενού μένει: χωρίς αυτήν δεν θα βγαίνατε από το βιβλίο.</string>
+    <string name="zones_hint_last_scroll">Η τελευταία ζώνη κύλισης μένει: χωρίς αυτήν ένα βιβλίο με κύλιση δεν θα κινούνταν.</string>
+    <string name="zones_a11y_next">Επιλογή της επόμενης ζώνης</string>
+    <string name="zones_a11y_left">Μετακίνηση αριστερά</string>
+    <string name="zones_a11y_right">Μετακίνηση δεξιά</string>
+    <string name="zones_a11y_up">Μετακίνηση πάνω</string>
+    <string name="zones_a11y_down">Μετακίνηση κάτω</string>
+    <string name="zones_a11y_larger">Μεγέθυνση</string>
+    <string name="zones_a11y_smaller">Σμίκρυνση</string>
+    <string name="crop_hint">Σύρετε τις άκρες του πλαισίου σε ό,τι πρέπει να μείνει στην οθόνη.</string>
+    <string name="crop_a11y_smaller">Περισσότερη περικοπή και στις τέσσερις πλευρές</string>
+    <string name="crop_a11y_larger">Λιγότερη περικοπή και στις τέσσερις πλευρές</string>
+    <string name="permission_denied">Η πρόσβαση παραμένει απενεργοποιημένη, οπότε οι ειδοποιήσεις θα έρχονται όσο διαβάζετε.</string>
+    <string name="permission_retry">Δοκιμή ξανά</string>
+    <string name="font_add">Προσθήκη γραμματοσειράς</string>
+    <string name="font_remove">Κατάργηση του %1$s</string>
+    <string name="font_failed">Δεν είναι αρχείο γραμματοσειράς που μπορεί να χρησιμοποιήσει το τηλέφωνο. Λειτουργούν αρχεία TTF και OTF.</string>
+    <string name="font_delete_title">Να καταργηθεί η γραμματοσειρά;</string>
+    <string name="font_delete_text">Η «%1$s» θα καταργηθεί από την εφαρμογή. Τα βιβλία που διαβάζονταν με αυτήν επιστρέφουν στην ενσωματωμένη γραμματοσειρά.</string>
+
+    <!-- Εισαγωγή πρώτης εκκίνησης -->
+    <string name="intro_skip">Παράλειψη</string>
+    <string name="intro_next">Επόμενο</string>
+    <string name="intro_step">Βήμα %1$d από %2$d</string>
+    <string name="intro_title">Όσο διαβάζετε, το τηλέφωνο είναι απλώς ένα βιβλίο</string>
+    <string name="intro_text">Ανοίγετε ένα βιβλίο και το τηλέφωνο σωπαίνει. Το κλείνετε και είναι ξανά τηλέφωνο.</string>
+    <string name="intro_silence_label">Ησυχία.</string>
+    <string name="intro_silence_text">Οι ειδοποιήσεις μένουν σιωπηλές μέχρι να σταματήσετε να διαβάζετε. Οι κλήσεις και τα ξυπνητήρια ακούγονται.</string>
+    <string name="intro_page_label">Μόνο η σελίδα.</string>
+    <string name="intro_page_text">Χωρίς ρολόι, χωρίς εικονίδια. Οι σελίδες γυρίζουν με τις κάτω γωνίες της οθόνης ή με τα κουμπιά έντασης.</string>
+    <string name="intro_exit_label">Κρατήστε για έξοδο.</string>
+    <string name="intro_exit_text">Για να κλείσετε το βιβλίο, κρατήστε πατημένο το «%1$s» στο μενού.</string>
+    <string name="intro_no_nagging">Χωρίς υπενθυμίσεις, στόχους και διαφημίσεις.</string>
+    <string name="buttons_title">Αλλαγή σελίδας με τα κουμπιά έντασης</string>
+    <string name="buttons_forward_text">Ας ελέγξουμε ότι λειτουργούν σε αυτό το τηλέφωνο. Πατήστε το κουμπί έντασης που θέλετε να χρησιμοποιείτε για μπροστά.</string>
+    <string name="buttons_back_text">Τώρα πατήστε το άλλο: θα πηγαίνει πίσω.</string>
+    <string name="buttons_both_text">Τέλος, πατήστε και τα δύο μαζί. Όταν η σελίδα απαντά μόνο στα κουμπιά, έτσι ανοίγει το μενού.</string>
+    <string name="buttons_same">Αυτό είναι το ίδιο κουμπί. Πατήστε το άλλο.</string>
+    <string name="buttons_row_forward">Μπροστά</string>
+    <string name="buttons_row_back">Πίσω</string>
+    <string name="buttons_row_menu">Μενού</string>
+    <string name="buttons_press_forward">πατήστε ένα κουμπί…</string>
+    <string name="buttons_press_back">πατήστε το άλλο…</string>
+    <string name="buttons_press_both">πατήστε και τα δύο…</string>
+    <string name="buttons_later">επόμενο</string>
+    <string name="buttons_volume_up">αύξηση έντασης</string>
+    <string name="buttons_volume_down">μείωση έντασης</string>
+    <string name="buttons_both">και τα δύο μαζί</string>
+    <string name="buttons_menu_by_touch">κέντρο ή κίνηση πίσω</string>
+    <string name="buttons_skip">Δεν λειτουργεί; Παράλειψη</string>
+    <string name="buttons_skip_both">Δεν μπορείτε να πατήσετε και τα δύο; Παράλειψη</string>
+    <string name="buttons_ready_title">Είστε έτοιμοι να διαβάζετε μόνο με κουμπιά</string>
+    <string name="buttons_ready_text">Απενεργοποιήστε την αφή και η οθόνη γίνεται απλώς μια σελίδα, όπως σε ένα e-reader. Αγγίξτε την ή ακουμπήστε τον αντίχειρά σας: το κείμενο μένει στη θέση του.</string>
+    <string name="buttons_ready_where">Ενεργοποιήστε το «%1$s» στις Ρυθμίσεις → Ανάγνωση.</string>
+    <string name="buttons_work_title">Τα κουμπιά έντασης λειτουργούν</string>
+    <string name="buttons_work_text">Θα γυρίζουν σελίδες σε κάθε βιβλίο. Τα δύο μαζί δεν δούλεψαν, οπότε το μενού ανοίγει με άγγιγμα στο κέντρο ή με την κίνηση πίσω.</string>
+    <string name="buttons_skipped_title">Τότε γυρίστε σελίδες με άγγιγμα</string>
+    <string name="buttons_skipped_text">Οι δύο κάτω γωνίες της οθόνης γυρίζουν τη σελίδα και το κέντρο ανοίγει το μενού. Αγγίγματα αλλού δεν κάνουν τίποτα, οπότε κρατήστε το τηλέφωνο όπως θέλετε.</string>
+    <string name="buttons_skipped_why">Τα κουμπιά μπορεί να τα χρησιμοποιεί άλλη εφαρμογή ή κάποια λειτουργία προσβασιμότητας. Μπορείτε να τα ρυθμίσετε ξανά στις Ρυθμίσεις → Ανάγνωση.</string>
+    <string name="buttons_try_again">Δοκιμή ξανά</string>
+    <string name="buttons_done">Τέλος</string>
+    <string name="buttons_picture">Τηλέφωνο με κουμπιά έντασης, εμφανίζει τη σελίδα %1$d</string>
+    <string name="intro_silence_title">Κρατήστε το τηλέφωνο ήσυχο όσο διαβάζετε</string>
+    <string name="intro_silence_body">Όσο διαβάζετε, η εφαρμογή ενεργοποιεί για εσάς τη λειτουργία Μην ενοχλείτε. Οι κλήσεις και τα ξυπνητήρια ακούγονται. Κλείστε το βιβλίο και όλα γίνονται όπως πριν.</string>
+    <string name="intro_silence_once">Το Android χρειάζεται την άδειά σας γι’ αυτό, μία φορά μόνο.</string>
+    <string name="intro_silence_next_screen">Στην επόμενη οθόνη</string>
+    <string name="intro_silence_find">Βρείτε το %1$s στη λίστα, ενεργοποιήστε τον διακόπτη και επιστρέψτε εδώ.</string>
+    <string name="intro_silence_switch">Ενεργοποιήστε τον διακόπτη για το %1$s και επιστρέψτε εδώ.</string>
+    <string name="intro_silence_denied">Η πρόσβαση δεν είναι ακόμη ενεργή, οπότε οι ειδοποιήσεις θα έρχονται όσο διαβάζετε.</string>
+    <string name="intro_silence_where">Ενεργοποιήστε τον διακόπτη δίπλα στο %1$s. Σε ορισμένα τηλέφωνα η λίστα λέγεται «Πρόσβαση στη λειτουργία Μην ενοχλείτε» ή «Πρόσβαση στις λειτουργίες».</string>
+    <string name="intro_silence_later">Μπορείτε να το ενεργοποιήσετε αργότερα στις Ρυθμίσεις.</string>
+    <string name="intro_done_title">Όλα έτοιμα</string>
+    <string name="intro_done_text">Όσο ένα βιβλίο είναι ανοιχτό, το τηλέφωνο μένει ήσυχο. Για να βγείτε από το βιβλίο, κρατήστε πατημένο το «%1$s» στο μενού.</string>
+    <string name="intro_add_book">Προσθήκη βιβλίου</string>
+    <string name="intro_open_book">Άνοιγμα βιβλίου</string>
+    <string name="settings_buttons_setup">Ρύθμιση κουμπιών</string>
+    <string name="settings_buttons_setup_hint">Ελέγξτε τα και επιλέξτε ποιο πηγαίνει μπροστά</string>
+    <string name="settings_volume_keys_hint_up">Αύξηση έντασης για μπροστά, μείωση για πίσω</string>
+</resources>

@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Кітапхана -->
+    <string name="library_continue">Жалғастыру</string>
+    <string name="library_add_book">Кітап қосу</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown және TXT</string>
+    <string name="library_add_description">Кітаптар қосу</string>
+    <string name="library_others">Басқа кітаптар</string>
+    <string name="library_settings">Параметрлер</string>
+    <string name="library_importing">Кітап қосылуда…</string>
+    <string name="library_importing_many">Кітаптар қосылуда: %1$d / %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">файл жоқ</string>
+
+    <string name="card_format">Формат</string>
+    <string name="card_size">Өлшемі</string>
+    <string name="card_added">Қосылған күні</string>
+    <string name="card_delete">Кітапханадан өшіру</string>
+    <string name="card_close">Жабу</string>
+    <string name="delete_title">Кітап өшірілсін бе?</string>
+    <string name="delete_text">«%1$s» және оның қолданба ішіндегі файл көшірмесі өшіріледі. Бастапқы файл өз орнында қалады.</string>
+    <string name="delete_confirm">Өшіру</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="ok">ОК</string>
+    <string name="action_read">Оқу</string>
+
+    <string name="open_failed">Файлды ашу мүмкін болмады: формат қолдау таппайды немесе файл зақымдалған.</string>
+    <string name="import_failed_io">Файлды оқу мүмкін болмады. Егер ол басқа қолданбадан келсе, телефонға сақтап, «+» арқылы қосыңыз.</string>
+    <string name="already_in_library">«%1$s» кітапханада бар.</string>
+    <string name="nothing_to_open">Мұнда ашатын файл жоқ. Кітаптың файлын өзін бөлісіңіз.</string>
+    <string name="book_missing">«%1$s» кітабының файлы бұл құрылғыда жоқ. Дәл сол файлды қайта қосыңыз, кітап сол орнына оралады.</string>
+    <string name="open_failed_reading">Кітапты ашу мүмкін болмады: файл зақымдалған немесе енді оқылмайды.</string>
+    <string name="reopen_failed">Кітапты қайта ашып жатқанда қолданба күтпеген жерден жабылды. Оқу режимі өшірулі, кітап кітапханада тұр.</string>
+    <string name="page_failed">Кітаптың бұл бөлігін беттеу мүмкін болмады. Мазмұн арқылы әрі қарай оқи аласыз.</string>
+
+    <!-- Рұқсат түсіндірмесі -->
+    <string name="permission_title">Оқып отырғанда телефон үнсіз болуы үшін</string>
+    <string name="permission_text">Оқу кезінде қолданба «Мазаламаңыз» режимін қосады. Қоңыраулар мен оятқыштар өтеді. Оқып біткенде бәрі бұрынғы қалпына келеді. Келесі экранда осы қолданба үшін қосқышты қосыңыз.</string>
+    <string name="permission_allow">Рұқсат ету</string>
+    <string name="permission_skip">Онсыз оқу</string>
+
+    <!-- Рәсімдер -->
+    <string name="ritual_silence_on">Оқып біткенше хабарландырулар өшірулі</string>
+    <string name="ritual_silence_back">Хабарландырулар қайта қосылды</string>
+    <string name="ritual_silence_still_on">«%1$s» режимі әлі қосулы болуы мүмкін: қолданбаның оны өшіруге рұқсаты жоқ. Оны жылдам параметрлерден өшіре аласыз.</string>
+    <string name="ritual_read_for">Сіз %1$s оқыдыңыз</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d минут</item>
+        <item quantity="other">%d минут</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d сағат</item>
+        <item quantity="other">%d сағат</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Бет -->
+    <string name="zone_back">Артқа</string>
+    <string name="zone_menu">Мәзір</string>
+    <string name="zone_forward">Алға</string>
+    <string name="end_of_book">Соңы</string>
+    <string name="battery_low">Батарея заряды аз</string>
+    <string name="a11y_next_page">Келесі бет</string>
+    <string name="a11y_previous_page">Алдыңғы бет</string>
+
+    <!-- Мәзір -->
+    <string name="menu_progress">%1$d%% оқылды</string>
+    <string name="menu_page_of">%1$d-бет, барлығы %2$d</string>
+    <string name="menu_seek">Кітаптағы орны</string>
+    <string name="menu_back_to_page">%1$d-бетке оралу</string>
+    <string name="menu_back_to_percent">%1$d%% орнына оралу</string>
+    <string name="menu_contents">Мазмұны</string>
+    <string name="menu_go_to">Өту</string>
+    <string name="menu_no_contents">Бұл кітапта мазмұн жоқ</string>
+    <string name="menu_bookmarks">Бетбелгілер</string>
+    <string name="menu_search">Іздеу</string>
+    <string name="search_hint">Кітаптан іздеу</string>
+    <string name="search_nothing">Ештеңе табылмады</string>
+    <string name="menu_no_bookmarks">Бетбелгілер әзірге жоқ. Мәзірдегі таспа түймесі сіз тұрған бетті белгілейді.</string>
+    <string name="bookmark_add">Осы бетке бетбелгі қою</string>
+    <string name="bookmark_remove_here">Осы беттен бетбелгіні алып тастау</string>
+    <string name="bookmark_remove">Бетбелгіні өшіру</string>
+    <string name="bookmark_page">%1$d-бет</string>
+    <string name="menu_appearance_short">Аа</string>
+    <string name="menu_exit">Шығу</string>
+    <string name="menu_hold_hint">Шығу үшін басып тұрыңыз</string>
+    <string name="menu_hold_short">басып тұр</string>
+    <string name="menu_back">Мәзірге оралу</string>
+
+    <string name="appearance_title">Көрінісі</string>
+    <string name="appearance_tone">Реңк</string>
+    <string name="appearance_font">Қаріп</string>
+    <string name="appearance_size">Өлшемі</string>
+    <string name="appearance_margins">Жиектер</string>
+    <string name="appearance_spacing">Аралық</string>
+    <string name="appearance_alignment">Туралау</string>
+    <string name="alignment_left">Сол жақ</string>
+    <string name="alignment_justified">Ені бойынша</string>
+    <string name="appearance_orientation">Экран</string>
+    <string name="orientation_portrait">Тік</string>
+    <string name="orientation_landscape">Көлденең, жоғарғы жағы сол жақта</string>
+    <string name="orientation_reverse_portrait">Тік, төңкерілген</string>
+    <string name="orientation_reverse_landscape">Көлденең, жоғарғы жағы оң жақта</string>
+    <string name="appearance_brightness">Жарықтық</string>
+    <string name="brightness_system">Жүйедегідей</string>
+    <string name="size_smaller">Кішірек мәтін</string>
+    <string name="size_larger">Үлкенірек мәтін</string>
+
+    <string name="tone_paper">Қағаз</string>
+    <string name="tone_sepia">Сепия</string>
+    <string name="tone_night">Түн</string>
+    <string name="margins_narrow">Тар</string>
+    <string name="margins_medium">Орташа</string>
+    <string name="margins_wide">Кең</string>
+
+    <!-- Параметрлер -->
+    <string name="nav_back">Артқа</string>
+    <string name="settings_title">Параметрлер</string>
+    <string name="settings_reading">Оқу</string>
+    <string name="settings_zones">Түрту аймақтары</string>
+    <string name="settings_zones_hint">Беттерді аудару және мәзірді ашу үшін қайда түрту керек, кітап айналдырылғанда қайда сүйреу керек. Тік және көлденең экранның өз аймақтары бар: өзгерту үшін біріне түртіңіз.</string>
+    <string name="settings_zones_edit">Өзгерту</string>
+    <string name="settings_zones_upright">Тік экран</string>
+    <string name="settings_zones_sideways">Көлденең экран</string>
+    <string name="zones_add">Аймақ қосу</string>
+    <string name="zones_delete">Аймақты жою</string>
+    <string name="zones_reset">Әдепкі аймақтарды қайтару</string>
+    <string name="zones_turn">Экранды бұру</string>
+    <string name="zones_done">Дайын</string>
+    <string name="settings_volume_keys">Беттерді дыбыс түймелерімен аудару</string>
+    <string name="settings_volume_keys_hint">Дыбысты азайту — алға, арттыру — артқа</string>
+    <string name="settings_keys_only">Тек түймелер</string>
+    <string name="settings_keys_only_hint">Экран түртуге жауап бермейді. Мәзір — екі түйме бірге немесе «артқа» қимылы</string>
+    <string name="keys_only_hint_touch">Түрту өшірулі</string>
+    <string name="keys_only_hint_menu">Мәзір — екі дыбыс түймесі</string>
+    <string name="settings_swipe_turns">Беттерді сырғыту арқылы аудару</string>
+    <string name="settings_swipe_turns_hint">Түрту аймақтарына қосымша</string>
+    <string name="settings_orientation">Экран бағдары</string>
+    <string name="settings_orientation_hint">Телефонды бұрғанда экран бұрылмайды. Сол параметр оқу мәзірінде, Aa астында да бар.</string>
+    <string name="settings_folders">Кітап қалталары</string>
+    <string name="settings_folders_hint">Осы қалталарға сақталған жаңа кітаптар кітапханаға өздігінен қосылады.</string>
+    <string name="settings_folder_add">Қалта қосу</string>
+    <string name="settings_folder_remove">%1$s қалтасын ажырату</string>
+    <string name="settings_silence">Мазаламаңыз</string>
+    <string name="settings_silence_granted">Рұқсат бар: оқып отырғанда хабарландырулар үнсіз. Қоңыраулар мен оятқыштар өтеді.</string>
+    <string name="settings_silence_denied">Рұқсат жоқ: хабарландырулармен оқисыз.</string>
+    <string name="settings_silence_open">Жүйе параметрлерін ашу</string>
+    <string name="settings_ask_on_entry">Оқу алдында сұрау</string>
+    <string name="settings_ask_on_entry_hint">Кітап ашқанда рұқсаттың неге қажет екенін түсіндіру</string>
+    <string name="settings_send_log">Қате журналын жіберу</string>
+    <string name="settings_send_log_hint">Журнал телефонда сақталады, сіз жібермесеңіз ешқайда кетпейді</string>
+    <string name="settings_about">Қолданба туралы</string>
+    <string name="share_log_subject">%1$s қате журналы</string>
+    <string name="log_empty">Қате журналы бос.</string>
+
+    <string name="about_version">%1$s нұсқасы</string>
+    <string name="about_offline">Интернетсіз жұмыс істейді. Талдаусыз, жарнамасыз.</string>
+    <string name="about_fonts">Қаріптер</string>
+    <string name="about_libraries">Кітапханалар</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Жиектерді қию</string>
+    <string name="crop_auto">Авто</string>
+    <string name="crop_manual">Қолмен</string>
+    <string name="crop_none">Жоқ</string>
+    <string name="appearance_fixed_mode">Оқу</string>
+    <string name="fixed_paged">Беттеп</string>
+    <string name="fixed_continuous">Үздіксіз</string>
+    <string name="about_app_license">Қолданба лицензиясы</string>
+    <string name="about_source">Еркін бағдарлама: оны GNU AGPL 3.0 бойынша таратуға және өзгертуге болады.</string>
+    <string name="crop_page">%1$d-бет, барлығы %2$d</string>
+    <string name="crop_odd">Тақ беттер</string>
+    <string name="crop_even">Жұп беттер</string>
+    <string name="crop_previous">Осы жақтың алдыңғы беті</string>
+    <string name="crop_next">Осы жақтың келесі беті</string>
+    <string name="appearance_columns">Екі баған</string>
+    <string name="columns_split">Бағанмен</string>
+    <string name="columns_whole">Тұтас бет</string>
+    <string name="fixed_scroll">Айналдырып</string>
+    <string name="zone_scroll">Айналдыру</string>
+    <string name="appearance_flow">Оқу</string>
+    <string name="flow_pages">Беттеп</string>
+    <string name="flow_scroll">Айналдырып</string>
+    <string name="zones_hint_select">Аймақты таңдау үшін оған түртіңіз, содан кейін оны немесе бұрыштарын сүйреңіз.</string>
+    <string name="zones_hint_last_menu">Мәзірдің соңғы аймағы қалады: онсыз кітаптан шығу мүмкін болмас еді.</string>
+    <string name="zones_hint_last_scroll">Айналдырудың соңғы аймағы қалады: онсыз айналдырылатын кітап қозғалмас еді.</string>
+    <string name="zones_a11y_next">Келесі аймақты таңдау</string>
+    <string name="zones_a11y_left">Солға жылжыту</string>
+    <string name="zones_a11y_right">Оңға жылжыту</string>
+    <string name="zones_a11y_up">Жоғары жылжыту</string>
+    <string name="zones_a11y_down">Төмен жылжыту</string>
+    <string name="zones_a11y_larger">Үлкейту</string>
+    <string name="zones_a11y_smaller">Кішірейту</string>
+    <string name="crop_hint">Экранда қалуы керек нәрсеге дейін жақтаудың шеттерін сүйреңіз.</string>
+    <string name="crop_a11y_smaller">Барлық жағынан көбірек қию</string>
+    <string name="crop_a11y_larger">Барлық жағынан азырақ қию</string>
+    <string name="permission_denied">Рұқсат әлі өшірулі, сондықтан оқып отырғанда хабарландырулар келе береді.</string>
+    <string name="permission_retry">Қайталап көру</string>
+    <string name="font_add">Қаріп қосу</string>
+    <string name="font_remove">%1$s қарпін өшіру</string>
+    <string name="font_failed">Бұл телефон қолдана алатын қаріп файлы емес. TTF және OTF файлдары жарайды.</string>
+    <string name="font_delete_title">Қаріп өшірілсін бе?</string>
+    <string name="font_delete_text">«%1$s» қолданбадан өшіріледі. Онымен оқылған кітаптар кіріктірілген қарпіне оралады.</string>
+
+    <!-- Бірінші іске қосу -->
+    <string name="intro_skip">Өткізіп жіберу</string>
+    <string name="intro_next">Әрі қарай</string>
+    <string name="intro_step">%1$d-қадам, барлығы %2$d</string>
+    <string name="intro_title">Оқып отырғанда телефоныңыз — тек кітап</string>
+    <string name="intro_text">Кітапты аштыңыз — телефон үнсіз болды. Жаптыңыз — ол қайтадан телефон.</string>
+    <string name="intro_silence_label">Тыныштық.</string>
+    <string name="intro_silence_text">Оқып біткенше хабарландырулар үнсіз. Қоңыраулар мен оятқыштар өтеді.</string>
+    <string name="intro_page_label">Тек бет.</string>
+    <string name="intro_page_text">Сағат жоқ, белгішелер жоқ. Беттерді экранның төменгі бұрыштары немесе дыбыс түймелері аударады.</string>
+    <string name="intro_exit_label">Шығу — басып тұру.</string>
+    <string name="intro_exit_text">Кітапты жабу үшін мәзірдегі «%1$s» түймесін басып тұрыңыз.</string>
+    <string name="intro_no_nagging">Еске салғыштарсыз, мақсаттарсыз, жарнамасыз.</string>
+    <string name="buttons_title">Беттерді дыбыс түймелерімен аудару</string>
+    <string name="buttons_forward_text">Олардың осы телефонда жұмыс істейтінін тексерейік. Алға аудару үшін ыңғайлы дыбыс түймесін басыңыз.</string>
+    <string name="buttons_back_text">Енді екіншісін басыңыз: ол артқа аударады.</string>
+    <string name="buttons_both_text">Соңында екеуін бірге басыңыз. Бет тек түймелерге жауап бергенде, мәзір осылай ашылады.</string>
+    <string name="buttons_same">Бұл сол түйме. Екіншісін басыңыз.</string>
+    <string name="buttons_row_forward">Алға</string>
+    <string name="buttons_row_back">Артқа</string>
+    <string name="buttons_row_menu">Мәзір</string>
+    <string name="buttons_press_forward">түймені басыңыз…</string>
+    <string name="buttons_press_back">екіншісін басыңыз…</string>
+    <string name="buttons_press_both">екеуін бірге басыңыз…</string>
+    <string name="buttons_later">кейін</string>
+    <string name="buttons_volume_up">дыбысты арттыру</string>
+    <string name="buttons_volume_down">дыбысты азайту</string>
+    <string name="buttons_both">екеуі бірге</string>
+    <string name="buttons_menu_by_touch">ортасы немесе «артқа» қимылы</string>
+    <string name="buttons_skip">Болмай жатыр ма? Өткізіп жіберу</string>
+    <string name="buttons_skip_both">Екеуін бірге баса алмайсыз ба? Бұл қадамды өткізіп жіберу</string>
+    <string name="buttons_ready_title">Тек түймелермен оқуға болады</string>
+    <string name="buttons_ready_text">Түртуді өшіріңіз — экран электронды кітап сияқты жай бет болады. Оған түртіңіз немесе саусағыңызды қойыңыз: мәтін орнында қалады.</string>
+    <string name="buttons_ready_where">«%1$s» «Параметрлер» → «Оқу» бөлімінде қосылады.</string>
+    <string name="buttons_work_title">Дыбыс түймелері жұмыс істейді</string>
+    <string name="buttons_work_text">Олар кез келген кітапта беттерді аударады. Екеуі бірге жұмыс істемеді, сондықтан мәзір ортаға түртумен немесе «артқа» қимылымен ашылады.</string>
+    <string name="buttons_skipped_title">Онда беттерді түртіп аударыңыз</string>
+    <string name="buttons_skipped_text">Бетті экранның төменгі екі бұрышы аударады, мәзір ортада ашылады. Басқа жерге түрту ештеңе істемейді, сондықтан телефонды қалауыңызша ұстаңыз.</string>
+    <string name="buttons_skipped_why">Түймелерді басқа қолданба немесе арнайы мүмкіндік қолданып тұруы мүмкін. Оларды «Параметрлер» → «Оқу» бөлімінде қайта баптай аласыз.</string>
+    <string name="buttons_try_again">Қайталап көру</string>
+    <string name="buttons_done">Дайын</string>
+    <string name="buttons_picture">Дыбыс түймелері бар телефон, %1$d-бет көрсетілген</string>
+    <string name="intro_silence_title">Оқып отырғанда телефонды үнсіз ұстаңыз</string>
+    <string name="intro_silence_body">Оқу кезінде қолданба «Мазаламаңыз» режимін өзі қосады. Қоңыраулар мен оятқыштар өтеді. Кітапты жапқанда бәрі бұрынғы қалпына келеді.</string>
+    <string name="intro_silence_once">Android бұған рұқсатыңызды сұрайды, тек бір рет.</string>
+    <string name="intro_silence_next_screen">Келесі экранда</string>
+    <string name="intro_silence_find">Тізімнен %1$s табыңыз, қосқышты қосып, осында оралыңыз.</string>
+    <string name="intro_silence_switch">%1$s үшін қосқышты қосып, осында оралыңыз.</string>
+    <string name="intro_silence_denied">Рұқсат әлі қосылмаған, сондықтан оқып отырғанда хабарландырулар келе береді.</string>
+    <string name="intro_silence_where">%1$s жанындағы қосқышты қосыңыз. Кейбір телефондарда тізім «Мазаламаңыз режиміне қолжетімділік» немесе «Режимдерге қолжетімділік» деп аталады.</string>
+    <string name="intro_silence_later">Оны кейін «Параметрлерде» қосуға болады.</string>
+    <string name="intro_done_title">Бәрі дайын</string>
+    <string name="intro_done_text">Кітап ашық тұрғанда телефон үнсіз. Кітаптан шығу үшін мәзірдегі «%1$s» түймесін басып тұрыңыз.</string>
+    <string name="intro_add_book">Кітап қосу</string>
+    <string name="intro_open_book">Кітапты ашу</string>
+    <string name="settings_buttons_setup">Түймелерді баптау</string>
+    <string name="settings_buttons_setup_hint">Тексеріп, қайсысы алға аударатынын таңдаңыз</string>
+    <string name="settings_volume_keys_hint_up">Дыбысты арттыру — алға, азайту — артқа</string>
+</resources>

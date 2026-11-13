@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reading_mode_name">阅读</string>
+    <string name="reading_mode_trigger">打开书籍期间</string>
+</resources>

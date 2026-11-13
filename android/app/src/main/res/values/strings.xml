@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Working name, to be replaced before publishing. -->
+    <string name="app_name" translatable="false">Inkmode</string>
+    <string name="source_url" translatable="false">https://github.com/vladfediushin/inkmode</string>
+
+    <!-- Library -->
+    <string name="library_continue">Continue</string>
+    <string name="library_add_book">Add a book</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown and TXT</string>
+    <string name="library_add_description">Add books</string>
+    <string name="library_others">Other books</string>
+    <string name="library_settings">Settings</string>
+    <string name="library_importing">Adding the book…</string>
+    <string name="library_importing_many">Adding books: %1$d of %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">no file</string>
+
+    <string name="card_format">Format</string>
+    <string name="card_size">Size</string>
+    <string name="card_added">Added</string>
+    <string name="card_delete">Remove from library</string>
+    <string name="card_close">Close</string>
+    <string name="delete_title">Remove the book?</string>
+    <string name="delete_text">“%1$s” and the copy of its file inside the app will be removed. The original file stays where it is.</string>
+    <string name="delete_confirm">Remove</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Read</string>
+
+    <string name="open_failed">Could not open the file: the format is not supported or the file is damaged.</string>
+    <string name="import_failed_io">Could not read the file. If it came from another app, save it to the phone and add it with “+”.</string>
+    <string name="already_in_library">“%1$s” is already in the library.</string>
+    <string name="nothing_to_open">There is no file here to open. Share the book file itself.</string>
+    <string name="book_missing">The file of “%1$s” is not on this device. Add the same file again and the book comes back at the same place.</string>
+    <string name="open_failed_reading">Could not open the book: the file is damaged or can no longer be read.</string>
+    <string name="reopen_failed">The app closed unexpectedly while reopening your book. Reading mode is off; the book is in the library.</string>
+    <string name="page_failed">This part of the book could not be laid out. You can go on from the contents.</string>
+
+    <!-- Permission explainer -->
+    <string name="permission_title">So your phone stays quiet while you read</string>
+    <string name="permission_text">While you read, the app turns on Do Not Disturb. Calls and alarms still come through. When you finish, everything goes back to how it was. On the next screen, turn on the switch for this app.</string>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_skip">Read without it</string>
+
+    <!-- Rituals -->
+    <string name="ritual_silence_on">Notifications are off until you finish reading</string>
+    <string name="ritual_silence_back">Notifications are back on</string>
+    <!-- %1$s is the name of the Do Not Disturb mode, "Reading". Shown when access was revoked while it was on. -->
+    <string name="ritual_silence_still_on">The “%1$s” mode may still be on: the app no longer has access to turn it off. You can turn it off in quick settings.</string>
+    <string name="ritual_read_for">You read for %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <!-- "1 hour 20 minutes" -->
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Page -->
+    <string name="zone_back">Back</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Forward</string>
+    <string name="end_of_book">The end</string>
+    <string name="battery_low">Battery low</string>
+    <!-- Actions of the page for screen readers -->
+    <string name="a11y_next_page">Next page</string>
+    <string name="a11y_previous_page">Previous page</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">Read %1$d%%</string>
+    <string name="menu_page_of">Page %1$d of %2$d</string>
+    <string name="menu_seek">Place in the book</string>
+    <string name="menu_back_to_page">Back to page %1$d</string>
+    <string name="menu_back_to_percent">Back to %1$d%%</string>
+    <string name="menu_contents">Contents</string>
+    <string name="menu_go_to">Go to</string>
+    <string name="menu_no_contents">This book has no contents</string>
+    <string name="menu_bookmarks">Bookmarks</string>
+    <string name="menu_search">Search</string>
+    <string name="search_hint">Find in the book</string>
+    <string name="search_nothing">Nothing found</string>
+    <string name="menu_no_bookmarks">No bookmarks yet. The ribbon button in the menu marks the page you are on.</string>
+    <string name="bookmark_add">Bookmark this page</string>
+    <string name="bookmark_remove_here">Remove the bookmark from this page</string>
+    <string name="bookmark_remove">Remove bookmark</string>
+    <string name="bookmark_page">Page %1$d</string>
+    <!-- Short label of the appearance button, as on e-readers -->
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Exit</string>
+    <string name="menu_hold_hint">Hold to exit</string>
+    <string name="menu_hold_short">hold</string>
+    <string name="menu_back">Back to the menu</string>
+
+    <string name="appearance_title">Appearance</string>
+    <string name="appearance_tone">Tone</string>
+    <string name="appearance_font">Font</string>
+    <string name="appearance_size">Size</string>
+    <string name="appearance_margins">Margins</string>
+    <string name="appearance_spacing">Spacing</string>
+    <string name="appearance_alignment">Alignment</string>
+    <string name="alignment_left">Left</string>
+    <string name="alignment_justified">Justified</string>
+    <string name="appearance_orientation">Screen</string>
+    <string name="orientation_portrait">Portrait</string>
+    <string name="orientation_landscape">Landscape, top to the left</string>
+    <string name="orientation_reverse_portrait">Portrait, upside down</string>
+    <string name="orientation_reverse_landscape">Landscape, top to the right</string>
+    <string name="appearance_brightness">Brightness</string>
+    <string name="brightness_system">As in the system</string>
+    <string name="size_smaller">Smaller text</string>
+    <string name="size_larger">Larger text</string>
+
+    <string name="tone_paper">Paper</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Night</string>
+    <string name="margins_narrow">Narrow</string>
+    <string name="margins_medium">Medium</string>
+    <string name="margins_wide">Wide</string>
+
+    <!-- Settings -->
+    <string name="nav_back">Back</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_reading">Reading</string>
+    <string name="settings_zones">Tap zones</string>
+    <string name="settings_zones_hint">Where to tap to turn pages and open the menu, and where to drag when a book scrolls. Upright and sideways screens have their own: tap one to change it.</string>
+    <string name="settings_zones_edit">Edit</string>
+    <string name="settings_zones_upright">Upright screen</string>
+    <string name="settings_zones_sideways">Sideways screen</string>
+    <string name="zones_add">Add a zone</string>
+    <string name="zones_delete">Delete the zone</string>
+    <string name="zones_reset">Back to the default zones</string>
+    <string name="zones_turn">Turn the screen</string>
+    <string name="zones_done">Done</string>
+    <string name="settings_volume_keys">Turn pages with volume buttons</string>
+    <string name="settings_volume_keys_hint">Volume down goes forward, volume up goes back</string>
+    <string name="settings_keys_only">Buttons only</string>
+    <string name="settings_keys_only_hint">The screen ignores touches. Both buttons together open the menu, so does the back gesture</string>
+    <string name="keys_only_hint_touch">Touches are off</string>
+    <string name="keys_only_hint_menu">Menu: both volume buttons</string>
+    <string name="settings_swipe_turns">Turn pages with a swipe</string>
+    <string name="settings_swipe_turns_hint">Besides the tap zones</string>
+    <string name="settings_orientation">Screen orientation</string>
+    <string name="settings_orientation_hint">The phone\'s rotation does not turn the screen. Also in the reading menu, under Aa.</string>
+    <string name="settings_folders">Book folders</string>
+    <string name="settings_folders_hint">New books saved into these folders join the library by themselves.</string>
+    <string name="settings_folder_add">Connect a folder</string>
+    <string name="settings_folder_remove">Disconnect %1$s</string>
+    <string name="settings_silence">Do Not Disturb</string>
+    <string name="settings_silence_granted">Access granted: notifications stay silent while you read. Calls and alarms come through.</string>
+    <string name="settings_silence_denied">No access: you read with notifications.</string>
+    <string name="settings_silence_open">Open system settings</string>
+    <string name="settings_ask_on_entry">Ask before reading</string>
+    <string name="settings_ask_on_entry_hint">Explain the permission when you open a book</string>
+    <string name="settings_send_log">Send error log</string>
+    <string name="settings_send_log_hint">The log stays on the phone unless you send it</string>
+    <string name="settings_about">About</string>
+    <string name="share_log_subject">%1$s error log</string>
+    <string name="log_empty">The error log is empty.</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_offline">Works without the internet. No analytics, no ads.</string>
+    <string name="about_fonts">Fonts</string>
+    <string name="about_libraries">Libraries</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Crop margins</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Manual</string>
+    <string name="crop_none">None</string>
+    <string name="appearance_fixed_mode">Reading</string>
+    <string name="fixed_paged">By page</string>
+    <string name="fixed_continuous">Continuous</string>
+    <string name="about_app_license">App licence</string>
+    <string name="about_source">Free software: you may share and change it under the GNU AGPL 3.0.</string>
+    <string name="crop_page">Page %1$d of %2$d</string>
+    <string name="crop_odd">Odd pages</string>
+    <string name="crop_even">Even pages</string>
+    <string name="crop_previous">Previous page of this side</string>
+    <string name="crop_next">Next page of this side</string>
+    <string name="appearance_columns">Two columns</string>
+    <string name="columns_split">Column by column</string>
+    <string name="columns_whole">Whole page</string>
+    <string name="fixed_scroll">Scrolling</string>
+    <string name="zone_scroll">Scroll</string>
+    <string name="appearance_flow">Reading</string>
+    <string name="flow_pages">By page</string>
+    <string name="flow_scroll">Scrolling</string>
+    <string name="zones_hint_select">Tap a zone to choose it, then drag it or its corners.</string>
+    <string name="zones_hint_last_menu">The last menu zone stays: without it a book could not be left.</string>
+    <string name="zones_hint_last_scroll">The last scroll zone stays: without it a scrolling book could not move.</string>
+    <string name="zones_a11y_next">Choose the next zone</string>
+    <string name="zones_a11y_left">Move left</string>
+    <string name="zones_a11y_right">Move right</string>
+    <string name="zones_a11y_up">Move up</string>
+    <string name="zones_a11y_down">Move down</string>
+    <string name="zones_a11y_larger">Make larger</string>
+    <string name="zones_a11y_smaller">Make smaller</string>
+    <string name="crop_hint">Drag the edges of the frame to what should stay on the screen.</string>
+    <string name="crop_a11y_smaller">Crop more on every side</string>
+    <string name="crop_a11y_larger">Crop less on every side</string>
+    <string name="permission_denied">Access is still off, so notifications will come while you read.</string>
+    <string name="permission_retry">Try again</string>
+    <string name="font_add">Add a font</string>
+    <string name="font_remove">Remove %1$s</string>
+    <string name="font_failed">Not a font file this phone can use. TTF and OTF files work.</string>
+    <string name="font_delete_title">Remove the font?</string>
+    <string name="font_delete_text">“%1$s” will be removed from the app. Books read in it go back to the bundled font.</string>
+
+    <!-- First-run intro -->
+    <string name="intro_skip">Skip</string>
+    <string name="intro_next">Next</string>
+    <string name="intro_step">Step %1$d of %2$d</string>
+    <string name="intro_title">While you read, your phone is just a book</string>
+    <string name="intro_text">Open a book and your phone goes quiet. Close it, and it’s a phone again.</string>
+    <string name="intro_silence_label">Silence.</string>
+    <string name="intro_silence_text">Notifications stay quiet until you stop reading. Calls and alarms still get through.</string>
+    <string name="intro_page_label">Just the page.</string>
+    <string name="intro_page_text">No clock, no icons. Turn pages with the bottom corners of the screen or the volume buttons.</string>
+    <string name="intro_exit_label">Hold to exit.</string>
+    <string name="intro_exit_text">To close the book, press and hold “%1$s” in the menu.</string>
+    <string name="intro_no_nagging">No reminders, no goals, no ads.</string>
+    <string name="buttons_title">Turn pages with the volume buttons</string>
+    <string name="buttons_forward_text">Let’s check that they work on this phone. Press the volume button you’d like to use to go forward.</string>
+    <string name="buttons_back_text">Now press the other one: it will go back.</string>
+    <string name="buttons_both_text">Last, press both together. When the page answers the buttons only, that opens the menu.</string>
+    <string name="buttons_same">That’s the same button. Press the other one.</string>
+    <string name="buttons_row_forward">Forward</string>
+    <string name="buttons_row_back">Back</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">press a button…</string>
+    <string name="buttons_press_back">press the other one…</string>
+    <string name="buttons_press_both">press both at once…</string>
+    <string name="buttons_later">next</string>
+    <string name="buttons_volume_up">volume up</string>
+    <string name="buttons_volume_down">volume down</string>
+    <string name="buttons_both">both together</string>
+    <string name="buttons_menu_by_touch">tap center or back gesture</string>
+    <string name="buttons_skip">Not working? Skip</string>
+    <string name="buttons_skip_both">Can’t press both? Skip this step</string>
+    <string name="buttons_ready_title">You’re ready to read with buttons only</string>
+    <string name="buttons_ready_text">Switch off touch, and the screen becomes just a page, like on an e-reader. Tap it or rest your thumb on it: the text stays put.</string>
+    <string name="buttons_ready_where">Turn on “%1$s” in Settings → Reading.</string>
+    <string name="buttons_work_title">Volume buttons work</string>
+    <string name="buttons_work_text">They’ll turn pages in every book. Both together didn’t work, so the menu opens with a tap in the center or the back gesture.</string>
+    <string name="buttons_skipped_title">Then turn pages by tapping</string>
+    <string name="buttons_skipped_text">The two bottom corners of the screen turn the page, and the center opens the menu. Taps anywhere else do nothing, so hold your phone however you like.</string>
+    <string name="buttons_skipped_why">Another app or an accessibility feature may be using the buttons. You can set them up again in Settings → Reading.</string>
+    <string name="buttons_try_again">Try again</string>
+    <string name="buttons_done">Done</string>
+    <string name="buttons_picture">A phone with its volume buttons, showing page %1$d</string>
+    <string name="intro_silence_title">Keep your phone quiet while you read</string>
+    <string name="intro_silence_body">While you read, the app turns on Do Not Disturb for you. Calls and alarms still get through. Close the book and everything goes back to normal.</string>
+    <string name="intro_silence_once">Android needs your permission for this, just once.</string>
+    <string name="intro_silence_next_screen">On the next screen</string>
+    <string name="intro_silence_find">Find %1$s in the list, turn on the switch, then come back here.</string>
+    <string name="intro_silence_switch">Turn on the switch for %1$s, then come back here.</string>
+    <string name="intro_silence_denied">Access isn’t on yet, so notifications will still come in while you read.</string>
+    <string name="intro_silence_where">Turn on the switch next to %1$s. On some phones the list is called “Do Not Disturb access” or “Modes access”.</string>
+    <string name="intro_silence_later">You can turn it on later in Settings.</string>
+    <string name="intro_done_title">You’re all set</string>
+    <string name="intro_done_text">While a book is open, your phone stays quiet. To leave the book, press and hold “%1$s” in the menu.</string>
+    <string name="intro_add_book">Add a book</string>
+    <string name="intro_open_book">Open book</string>
+    <string name="settings_buttons_setup">Set up buttons</string>
+    <string name="settings_buttons_setup_hint">Check them and choose which one goes forward</string>
+    <string name="settings_volume_keys_hint_up">Volume up goes forward, volume down goes back</string>
+</resources>

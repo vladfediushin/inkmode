@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ライブラリ -->
+    <string name="library_continue">続きを読む</string>
+    <string name="library_add_book">本を追加</string>
+    <string name="library_formats_hint">EPUB、FB2、MOBI、AZW3、PDF、DjVu、DOC、DOCX、ODT、RTF、HTML、Markdown、TXT</string>
+    <string name="library_add_description">本を追加</string>
+    <string name="library_others">ほかの本</string>
+    <string name="library_settings">設定</string>
+    <string name="library_importing">本を追加しています…</string>
+    <string name="library_importing_many">本を追加しています: %1$d / %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">ファイルなし</string>
+
+    <string name="card_format">形式</string>
+    <string name="card_size">サイズ</string>
+    <string name="card_added">追加日</string>
+    <string name="card_delete">ライブラリから削除</string>
+    <string name="card_close">閉じる</string>
+    <string name="delete_title">この本を削除しますか？</string>
+    <string name="delete_text">「%1$s」と、アプリ内にあるそのファイルのコピーが削除されます。元のファイルはそのまま残ります。</string>
+    <string name="delete_confirm">削除</string>
+    <string name="cancel">キャンセル</string>
+    <string name="ok">OK</string>
+    <string name="action_read">読む</string>
+
+    <string name="open_failed">ファイルを開けませんでした。形式に対応していないか、ファイルが破損しています。</string>
+    <string name="import_failed_io">ファイルを読み込めませんでした。ほかのアプリから開いた場合は、ファイルをスマートフォンに保存してから「+」で追加してください。</string>
+    <string name="already_in_library">「%1$s」はすでにライブラリにあります。</string>
+    <string name="nothing_to_open">開けるファイルがありません。本のファイルそのものを共有してください。</string>
+    <string name="book_missing">「%1$s」のファイルがこのデバイスにありません。同じファイルをもう一度追加すると、前に読んでいた位置に戻ります。</string>
+    <string name="open_failed_reading">本を開けませんでした。ファイルが破損しているか、読み込めなくなっています。</string>
+    <string name="reopen_failed">本を開き直している途中でアプリが予期せず終了しました。読書モードはオフになっています。本はライブラリにあります。</string>
+    <string name="page_failed">この部分はレイアウトできませんでした。目次から続きを読めます。</string>
+
+    <!-- 権限の説明 -->
+    <string name="permission_title">読書中、スマートフォンを静かにするために</string>
+    <string name="permission_text">読書中はアプリがサイレント モードをオンにします。電話とアラームは通常どおり鳴ります。読み終えると、すべて元に戻ります。次の画面で、このアプリのスイッチをオンにしてください。</string>
+    <string name="permission_allow">許可</string>
+    <string name="permission_skip">許可せずに読む</string>
+
+    <!-- 儀式 -->
+    <string name="ritual_silence_on">読み終えるまで通知はオフです</string>
+    <string name="ritual_silence_back">通知がオンに戻りました</string>
+    <string name="ritual_silence_still_on">「%1$s」モードがまだオンになっている可能性があります。アプリにはオフにするためのアクセス権がなくなりました。クイック設定からオフにできます。</string>
+    <string name="ritual_read_for">%1$s読書しました</string>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d時間</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s%2$s</string>
+
+    <!-- ページ -->
+    <string name="zone_back">戻る</string>
+    <string name="zone_menu">メニュー</string>
+    <string name="zone_forward">進む</string>
+    <string name="end_of_book">おわり</string>
+    <string name="battery_low">電池残量低下</string>
+    <string name="a11y_next_page">次のページ</string>
+    <string name="a11y_previous_page">前のページ</string>
+
+    <!-- メニュー -->
+    <string name="menu_progress">%1$d%% 読了</string>
+    <string name="menu_page_of">%1$d / %2$d ページ</string>
+    <string name="menu_seek">本の中の位置</string>
+    <string name="menu_back_to_page">%1$d ページに戻る</string>
+    <string name="menu_back_to_percent">%1$d%% に戻る</string>
+    <string name="menu_contents">目次</string>
+    <string name="menu_go_to">移動</string>
+    <string name="menu_no_contents">この本には目次がありません</string>
+    <string name="menu_bookmarks">しおり</string>
+    <string name="menu_search">検索</string>
+    <string name="search_hint">本の中を検索</string>
+    <string name="search_nothing">見つかりませんでした</string>
+    <string name="menu_no_bookmarks">しおりはまだありません。メニューのしおりボタンで、今いるページに印を付けられます。</string>
+    <string name="bookmark_add">このページにしおりを挟む</string>
+    <string name="bookmark_remove_here">このページのしおりを外す</string>
+    <string name="bookmark_remove">しおりを削除</string>
+    <string name="bookmark_page">%1$d ページ</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">終了</string>
+    <string name="menu_hold_hint">長押しで終了</string>
+    <string name="menu_hold_short">長押し</string>
+    <string name="menu_back">メニューに戻る</string>
+
+    <string name="appearance_title">表示</string>
+    <string name="appearance_tone">配色</string>
+    <string name="appearance_font">フォント</string>
+    <string name="appearance_size">サイズ</string>
+    <string name="appearance_margins">余白</string>
+    <string name="appearance_spacing">行間</string>
+    <string name="appearance_alignment">配置</string>
+    <string name="alignment_left">左揃え</string>
+    <string name="alignment_justified">両端揃え</string>
+    <string name="appearance_orientation">画面</string>
+    <string name="orientation_portrait">縦向き</string>
+    <string name="orientation_landscape">横向き（上が左）</string>
+    <string name="orientation_reverse_portrait">縦向き（上下逆）</string>
+    <string name="orientation_reverse_landscape">横向き（上が右）</string>
+    <string name="appearance_brightness">明るさ</string>
+    <string name="brightness_system">システムと同じ</string>
+    <string name="size_smaller">文字を小さく</string>
+    <string name="size_larger">文字を大きく</string>
+
+    <string name="tone_paper">紙</string>
+    <string name="tone_sepia">セピア</string>
+    <string name="tone_night">夜</string>
+    <string name="margins_narrow">狭い</string>
+    <string name="margins_medium">標準</string>
+    <string name="margins_wide">広い</string>
+
+    <!-- 設定 -->
+    <string name="nav_back">戻る</string>
+    <string name="settings_title">設定</string>
+    <string name="settings_reading">読書</string>
+    <string name="settings_zones">タップ領域</string>
+    <string name="settings_zones_hint">ページをめくる、メニューを開くためにタップする場所と、スクロール表示の本でドラッグする場所です。縦向きと横向きの画面で別々に設定できます。変更するには、どちらかをタップしてください。</string>
+    <string name="settings_zones_edit">編集</string>
+    <string name="settings_zones_upright">縦向きの画面</string>
+    <string name="settings_zones_sideways">横向きの画面</string>
+    <string name="zones_add">領域を追加</string>
+    <string name="zones_delete">領域を削除</string>
+    <string name="zones_reset">デフォルトの領域に戻す</string>
+    <string name="zones_turn">画面を回転</string>
+    <string name="zones_done">完了</string>
+    <string name="settings_volume_keys">音量ボタンでページをめくる</string>
+    <string name="settings_volume_keys_hint">音量ダウンで次へ、音量アップで前へ</string>
+    <string name="settings_keys_only">ボタンのみ</string>
+    <string name="settings_keys_only_hint">画面はタッチに反応しません。メニューは両方のボタンを同時に押すか、「戻る」ジェスチャーで開きます</string>
+    <string name="keys_only_hint_touch">タッチはオフです</string>
+    <string name="keys_only_hint_menu">メニュー: 両方の音量ボタン</string>
+    <string name="settings_swipe_turns">スワイプでページをめくる</string>
+    <string name="settings_swipe_turns_hint">タップ領域に加えて使えます</string>
+    <string name="settings_orientation">画面の向き</string>
+    <string name="settings_orientation_hint">スマートフォンを回転させても画面は回転しません。読書中のメニューの「Aa」でも設定できます。</string>
+    <string name="settings_folders">本のフォルダ</string>
+    <string name="settings_folders_hint">これらのフォルダに保存した新しい本は、自動的にライブラリに追加されます。</string>
+    <string name="settings_folder_add">フォルダを接続</string>
+    <string name="settings_folder_remove">%1$s の接続を解除</string>
+    <string name="settings_silence">サイレント モード</string>
+    <string name="settings_silence_granted">アクセス許可済み: 読書中は通知が鳴りません。電話とアラームは鳴ります。</string>
+    <string name="settings_silence_denied">アクセス権なし: 読書中も通知が届きます。</string>
+    <string name="settings_silence_open">システム設定を開く</string>
+    <string name="settings_ask_on_entry">読む前に確認する</string>
+    <string name="settings_ask_on_entry_hint">本を開くときに権限について説明します</string>
+    <string name="settings_send_log">エラーログを送信</string>
+    <string name="settings_send_log_hint">ログは送信しない限りスマートフォン内に保存されます</string>
+    <string name="settings_about">アプリについて</string>
+    <string name="share_log_subject">%1$s のエラーログ</string>
+    <string name="log_empty">エラーログは空です。</string>
+
+    <string name="about_version">バージョン %1$s</string>
+    <string name="about_offline">インターネットなしで使えます。分析も広告もありません。</string>
+    <string name="about_fonts">フォント</string>
+    <string name="about_libraries">ライブラリ</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">余白のトリミング</string>
+    <string name="crop_auto">自動</string>
+    <string name="crop_manual">手動</string>
+    <string name="crop_none">なし</string>
+    <string name="appearance_fixed_mode">表示方法</string>
+    <string name="fixed_paged">ページ単位</string>
+    <string name="fixed_continuous">連続</string>
+    <string name="about_app_license">アプリのライセンス</string>
+    <string name="about_source">自由ソフトウェアです。GNU AGPL 3.0 のもとで共有、改変できます。</string>
+    <string name="crop_page">%1$d / %2$d ページ</string>
+    <string name="crop_odd">奇数ページ</string>
+    <string name="crop_even">偶数ページ</string>
+    <string name="crop_previous">同じ側の前のページ</string>
+    <string name="crop_next">同じ側の次のページ</string>
+    <string name="appearance_columns">2 段組み</string>
+    <string name="columns_split">段ごと</string>
+    <string name="columns_whole">ページ全体</string>
+    <string name="fixed_scroll">スクロール</string>
+    <string name="zone_scroll">スクロール</string>
+    <string name="appearance_flow">表示方法</string>
+    <string name="flow_pages">ページ単位</string>
+    <string name="flow_scroll">スクロール</string>
+    <string name="zones_hint_select">領域をタップして選択し、領域またはその角をドラッグします。</string>
+    <string name="zones_hint_last_menu">最後のメニュー領域は削除できません。これがないと本を閉じられなくなります。</string>
+    <string name="zones_hint_last_scroll">最後のスクロール領域は削除できません。これがないとスクロール表示の本を動かせなくなります。</string>
+    <string name="zones_a11y_next">次の領域を選択</string>
+    <string name="zones_a11y_left">左に移動</string>
+    <string name="zones_a11y_right">右に移動</string>
+    <string name="zones_a11y_up">上に移動</string>
+    <string name="zones_a11y_down">下に移動</string>
+    <string name="zones_a11y_larger">大きくする</string>
+    <string name="zones_a11y_smaller">小さくする</string>
+    <string name="crop_hint">枠の端をドラッグして、画面に残したい部分を囲んでください。</string>
+    <string name="crop_a11y_smaller">四辺をさらにトリミング</string>
+    <string name="crop_a11y_larger">四辺のトリミングを減らす</string>
+    <string name="permission_denied">アクセスがまだオフのため、読書中も通知が届きます。</string>
+    <string name="permission_retry">再試行</string>
+    <string name="font_add">フォントを追加</string>
+    <string name="font_remove">%1$s を削除</string>
+    <string name="font_failed">このスマートフォンで使えるフォントファイルではありません。TTF と OTF ファイルに対応しています。</string>
+    <string name="font_delete_title">このフォントを削除しますか？</string>
+    <string name="font_delete_text">「%1$s」がアプリから削除されます。このフォントで読んでいた本は、内蔵フォントに戻ります。</string>
+
+    <!-- 初回の案内 -->
+    <string name="intro_skip">スキップ</string>
+    <string name="intro_next">次へ</string>
+    <string name="intro_step">ステップ %1$d / %2$d</string>
+    <string name="intro_title">読書中、スマートフォンはただの本になります</string>
+    <string name="intro_text">本を開けば、スマートフォンは静かになります。閉じれば、またいつものスマートフォンに戻ります。</string>
+    <string name="intro_silence_label">静けさ。</string>
+    <string name="intro_silence_text">読み終えるまで通知は鳴りません。電話とアラームは通常どおり鳴ります。</string>
+    <string name="intro_page_label">ページだけ。</string>
+    <string name="intro_page_text">時計もアイコンもありません。ページは画面下の左右の隅か、音量ボタンでめくります。</string>
+    <string name="intro_exit_label">長押しで終了。</string>
+    <string name="intro_exit_text">本を閉じるには、メニューの「%1$s」を長押しします。</string>
+    <string name="intro_no_nagging">リマインダーも目標も広告もありません。</string>
+    <string name="buttons_title">音量ボタンでページをめくる</string>
+    <string name="buttons_forward_text">このスマートフォンで使えるか確認しましょう。次のページへ進むのに使いたい音量ボタンを押してください。</string>
+    <string name="buttons_back_text">次にもう一方のボタンを押してください。こちらは前のページに戻ります。</string>
+    <string name="buttons_both_text">最後に、両方を同時に押してください。ボタンだけで操作するとき、これでメニューが開きます。</string>
+    <string name="buttons_same">それは同じボタンです。もう一方を押してください。</string>
+    <string name="buttons_row_forward">進む</string>
+    <string name="buttons_row_back">戻る</string>
+    <string name="buttons_row_menu">メニュー</string>
+    <string name="buttons_press_forward">ボタンを押してください…</string>
+    <string name="buttons_press_back">もう一方を押してください…</string>
+    <string name="buttons_press_both">両方を同時に押してください…</string>
+    <string name="buttons_later">次</string>
+    <string name="buttons_volume_up">音量アップ</string>
+    <string name="buttons_volume_down">音量ダウン</string>
+    <string name="buttons_both">両方同時</string>
+    <string name="buttons_menu_by_touch">中央タップか「戻る」ジェスチャー</string>
+    <string name="buttons_skip">うまくいかない場合はスキップ</string>
+    <string name="buttons_skip_both">同時に押せない場合はスキップ</string>
+    <string name="buttons_ready_title">ボタンだけで読む準備ができました</string>
+    <string name="buttons_ready_text">タッチをオフにすると、画面は電子書籍リーダーのようにただのページになります。タップしても、親指を置いても、テキストは動きません。</string>
+    <string name="buttons_ready_where">「設定」→「読書」で「%1$s」をオンにします。</string>
+    <string name="buttons_work_title">音量ボタンが使えます</string>
+    <string name="buttons_work_text">どの本でも音量ボタンでページをめくれます。同時押しは反応しなかったので、メニューは中央をタップするか「戻る」ジェスチャーで開きます。</string>
+    <string name="buttons_skipped_title">では、タップでページをめくりましょう</string>
+    <string name="buttons_skipped_text">画面下の左右の隅をタップするとページがめくれ、中央をタップするとメニューが開きます。ほかの場所はタップしても何も起きないので、スマートフォンは好きなように持てます。</string>
+    <string name="buttons_skipped_why">ほかのアプリやユーザー補助機能がボタンを使用している可能性があります。「設定」→「読書」でもう一度設定できます。</string>
+    <string name="buttons_try_again">もう一度試す</string>
+    <string name="buttons_done">完了</string>
+    <string name="buttons_picture">音量ボタンのあるスマートフォン。%1$d ページを表示中</string>
+    <string name="intro_silence_title">読書中、スマートフォンを静かに</string>
+    <string name="intro_silence_body">読書中は、アプリがサイレント モードを自動でオンにします。電話とアラームは通常どおり鳴ります。本を閉じれば、すべて元どおりです。</string>
+    <string name="intro_silence_once">そのために Android の許可が必要です。許可は一度だけです。</string>
+    <string name="intro_silence_next_screen">次の画面で</string>
+    <string name="intro_silence_find">リストで %1$s を探してスイッチをオンにし、ここに戻ってください。</string>
+    <string name="intro_silence_switch">%1$s のスイッチをオンにして、ここに戻ってください。</string>
+    <string name="intro_silence_denied">アクセスがまだオンになっていないため、読書中も通知が届きます。</string>
+    <string name="intro_silence_where">%1$s の横にあるスイッチをオンにしてください。機種によっては、リストの名前が「サイレント モードへのアクセス」や「モードへのアクセス」になっています。</string>
+    <string name="intro_silence_later">あとで「設定」からオンにすることもできます。</string>
+    <string name="intro_done_title">準備ができました</string>
+    <string name="intro_done_text">本を開いている間、スマートフォンは静かです。本を閉じるには、メニューの「%1$s」を長押しします。</string>
+    <string name="intro_add_book">本を追加</string>
+    <string name="intro_open_book">本を開く</string>
+    <string name="settings_buttons_setup">ボタンを設定</string>
+    <string name="settings_buttons_setup_hint">動作を確認し、次へ進むボタンを選びます</string>
+    <string name="settings_volume_keys_hint_up">音量アップで次へ、音量ダウンで前へ</string>
+</resources>

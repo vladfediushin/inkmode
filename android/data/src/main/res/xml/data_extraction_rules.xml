@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Backup on Android 12 and later (android:dataExtractionRules). The cloud backup keeps settings
+    and the library database with positions, not book files (see backup_rules.xml). A transfer to
+    a new device has no size quota, so it takes the books as well. Neither takes the reading
+    session (reading_mode, reader_session): a restored session would enter the reading mode on
+    its own.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="books" />
+        <exclude domain="file" path="fonts" />
+        <exclude domain="file" path="book" />
+        <exclude domain="sharedpref" path="reading_mode.xml" />
+        <exclude domain="sharedpref" path="reader_session.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="book" />
+        <exclude domain="sharedpref" path="reading_mode.xml" />
+        <exclude domain="sharedpref" path="reader_session.xml" />
+    </device-transfer>
+</data-extraction-rules>

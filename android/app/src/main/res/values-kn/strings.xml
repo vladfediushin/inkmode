@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Library -->
+    <string name="library_continue">ಮುಂದುವರಿಸಿ</string>
+    <string name="library_add_book">ಪುಸ್ತಕ ಸೇರಿಸಿ</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown ಮತ್ತು TXT</string>
+    <string name="library_add_description">ಪುಸ್ತಕಗಳನ್ನು ಸೇರಿಸಿ</string>
+    <string name="library_others">ಇತರ ಪುಸ್ತಕಗಳು</string>
+    <string name="library_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="library_importing">ಪುಸ್ತಕವನ್ನು ಸೇರಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string name="library_importing_many">ಪುಸ್ತಕಗಳನ್ನು ಸೇರಿಸಲಾಗುತ್ತಿದೆ: %2$d ರಲ್ಲಿ %1$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">ಫೈಲ್ ಇಲ್ಲ</string>
+
+    <string name="card_format">ಫಾರ್ಮ್ಯಾಟ್</string>
+    <string name="card_size">ಗಾತ್ರ</string>
+    <string name="card_added">ಸೇರಿಸಲಾಗಿದೆ</string>
+    <string name="card_delete">ಲೈಬ್ರರಿಯಿಂದ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="card_close">ಮುಚ್ಚಿ</string>
+    <string name="delete_title">ಪುಸ್ತಕವನ್ನು ತೆಗೆದುಹಾಕಬೇಕೇ?</string>
+    <string name="delete_text">“%1$s” ಮತ್ತು ಆ್ಯಪ್‌ನೊಳಗಿನ ಅದರ ಫೈಲ್‌ನ ಪ್ರತಿಯನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ. ಮೂಲ ಫೈಲ್ ಇದ್ದಲ್ಲೇ ಇರುತ್ತದೆ.</string>
+    <string name="delete_confirm">ತೆಗೆದುಹಾಕಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="ok">ಸರಿ</string>
+    <string name="action_read">ಓದಿ</string>
+
+    <string name="open_failed">ಫೈಲ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ: ಈ ಫಾರ್ಮ್ಯಾಟ್ ಬೆಂಬಲಿತವಾಗಿಲ್ಲ ಅಥವಾ ಫೈಲ್ ಹಾನಿಗೊಳಗಾಗಿದೆ.</string>
+    <string name="import_failed_io">ಫೈಲ್ ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಇದು ಬೇರೆ ಆ್ಯಪ್‌ನಿಂದ ಬಂದಿದ್ದರೆ, ಅದನ್ನು ಫೋನ್‌ಗೆ ಸೇವ್ ಮಾಡಿ “+” ಮೂಲಕ ಸೇರಿಸಿ.</string>
+    <string name="already_in_library">“%1$s” ಈಗಾಗಲೇ ಲೈಬ್ರರಿಯಲ್ಲಿದೆ.</string>
+    <string name="nothing_to_open">ಇಲ್ಲಿ ತೆರೆಯಲು ಯಾವುದೇ ಫೈಲ್ ಇಲ್ಲ. ಪುಸ್ತಕದ ಫೈಲ್ ಅನ್ನೇ ಹಂಚಿಕೊಳ್ಳಿ.</string>
+    <string name="book_missing">“%1$s” ಪುಸ್ತಕದ ಫೈಲ್ ಈ ಸಾಧನದಲ್ಲಿಲ್ಲ. ಅದೇ ಫೈಲ್ ಅನ್ನು ಮತ್ತೆ ಸೇರಿಸಿದರೆ, ಪುಸ್ತಕ ನಿಲ್ಲಿಸಿದ ಜಾಗದಿಂದಲೇ ಮುಂದುವರಿಯುತ್ತದೆ.</string>
+    <string name="open_failed_reading">ಪುಸ್ತಕ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ: ಫೈಲ್ ಹಾನಿಗೊಳಗಾಗಿದೆ ಅಥವಾ ಇನ್ನು ಓದಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <string name="reopen_failed">ನಿಮ್ಮ ಪುಸ್ತಕವನ್ನು ಮತ್ತೆ ತೆರೆಯುವಾಗ ಆ್ಯಪ್ ಅನಿರೀಕ್ಷಿತವಾಗಿ ಮುಚ್ಚಿಹೋಯಿತು. ಓದುವ ಮೋಡ್ ಆಫ್ ಆಗಿದೆ; ಪುಸ್ತಕ ಲೈಬ್ರರಿಯಲ್ಲಿದೆ.</string>
+    <string name="page_failed">ಪುಸ್ತಕದ ಈ ಭಾಗವನ್ನು ತೋರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಪರಿವಿಡಿಯಿಂದ ಮುಂದುವರಿಯಬಹುದು.</string>
+
+    <!-- Permission explainer -->
+    <string name="permission_title">ನೀವು ಓದುವಾಗ ಫೋನ್ ನಿಶ್ಶಬ್ದವಾಗಿರಲು</string>
+    <string name="permission_text">ನೀವು ಓದುವಾಗ, ಆ್ಯಪ್ “ಅಡಚಣೆ ಮಾಡಬೇಡಿ” ಅನ್ನು ಆನ್ ಮಾಡುತ್ತದೆ. ಕರೆಗಳು ಮತ್ತು ಅಲಾರಂಗಳು ಎಂದಿನಂತೆ ಬರುತ್ತವೆ. ನೀವು ಮುಗಿಸಿದಾಗ, ಎಲ್ಲವೂ ಮೊದಲಿನಂತಾಗುತ್ತದೆ. ಮುಂದಿನ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ, ಈ ಆ್ಯಪ್‌ಗಾಗಿ ಸ್ವಿಚ್ ಆನ್ ಮಾಡಿ.</string>
+    <string name="permission_allow">ಅನುಮತಿಸಿ</string>
+    <string name="permission_skip">ಅದಿಲ್ಲದೆ ಓದಿ</string>
+
+    <!-- Rituals -->
+    <string name="ritual_silence_on">ನೀವು ಓದಿ ಮುಗಿಸುವವರೆಗೆ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಆಫ್ ಆಗಿರುತ್ತವೆ</string>
+    <string name="ritual_silence_back">ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಮತ್ತೆ ಆನ್ ಆಗಿವೆ</string>
+    <string name="ritual_silence_still_on">“%1$s” ಮೋಡ್ ಇನ್ನೂ ಆನ್ ಆಗಿರಬಹುದು: ಅದನ್ನು ಆಫ್ ಮಾಡಲು ಆ್ಯಪ್‌ಗೆ ಈಗ ಪ್ರವೇಶವಿಲ್ಲ. ನೀವು ಅದನ್ನು ತ್ವರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆಫ್ ಮಾಡಬಹುದು.</string>
+    <string name="ritual_read_for">ನೀವು %1$s ಓದಿದಿರಿ</string>
+    <!-- Singular after a numeral is the natural form in "ನೀವು 21 ನಿಮಿಷ ಓದಿದಿರಿ" -->
+    <plurals name="duration_minutes">
+        <item quantity="one">%d ನಿಮಿಷ</item>
+        <item quantity="other">%d ನಿಮಿಷ</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d ಗಂಟೆ</item>
+        <item quantity="other">%d ಗಂಟೆ</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Page -->
+    <string name="zone_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="zone_menu">ಮೆನು</string>
+    <string name="zone_forward">ಮುಂದಕ್ಕೆ</string>
+    <string name="end_of_book">ಮುಕ್ತಾಯ</string>
+    <string name="battery_low">ಬ್ಯಾಟರಿ ಕಡಿಮೆ ಇದೆ</string>
+    <string name="a11y_next_page">ಮುಂದಿನ ಪುಟ</string>
+    <string name="a11y_previous_page">ಹಿಂದಿನ ಪುಟ</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">%1$d%% ಓದಲಾಗಿದೆ</string>
+    <string name="menu_page_of">ಪುಟ %1$d / %2$d</string>
+    <string name="menu_seek">ಪುಸ್ತಕದಲ್ಲಿನ ಸ್ಥಾನ</string>
+    <string name="menu_back_to_page">ಪುಟ %1$d ಗೆ ಹಿಂತಿರುಗಿ</string>
+    <string name="menu_back_to_percent">%1$d%% ಗೆ ಹಿಂತಿರುಗಿ</string>
+    <string name="menu_contents">ಪರಿವಿಡಿ</string>
+    <string name="menu_go_to">ಹೋಗಿ</string>
+    <string name="menu_no_contents">ಈ ಪುಸ್ತಕದಲ್ಲಿ ಪರಿವಿಡಿ ಇಲ್ಲ</string>
+    <string name="menu_bookmarks">ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು</string>
+    <string name="menu_search">ಹುಡುಕಿ</string>
+    <string name="search_hint">ಪುಸ್ತಕದಲ್ಲಿ ಹುಡುಕಿ</string>
+    <string name="search_nothing">ಏನೂ ಸಿಗಲಿಲ್ಲ</string>
+    <string name="menu_no_bookmarks">ಇನ್ನೂ ಯಾವುದೇ ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳಿಲ್ಲ. ಮೆನುವಿನಲ್ಲಿರುವ ರಿಬ್ಬನ್ ಬಟನ್ ನೀವು ಇರುವ ಪುಟವನ್ನು ಗುರುತಿಸುತ್ತದೆ.</string>
+    <string name="bookmark_add">ಈ ಪುಟವನ್ನು ಬುಕ್‌ಮಾರ್ಕ್ ಮಾಡಿ</string>
+    <string name="bookmark_remove_here">ಈ ಪುಟದಿಂದ ಬುಕ್‌ಮಾರ್ಕ್ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="bookmark_remove">ಬುಕ್‌ಮಾರ್ಕ್ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="bookmark_page">ಪುಟ %1$d</string>
+    <string name="menu_appearance_short">ಅA</string>
+    <string name="menu_exit">ನಿರ್ಗಮಿಸಿ</string>
+    <string name="menu_hold_hint">ನಿರ್ಗಮಿಸಲು ಒತ್ತಿ ಹಿಡಿಯಿರಿ</string>
+    <string name="menu_hold_short">ಒತ್ತಿ ಹಿಡಿಯಿರಿ</string>
+    <string name="menu_back">ಮೆನುಗೆ ಹಿಂತಿರುಗಿ</string>
+
+    <string name="appearance_title">ನೋಟ</string>
+    <string name="appearance_tone">ಬಣ್ಣ</string>
+    <string name="appearance_font">ಫಾಂಟ್</string>
+    <string name="appearance_size">ಗಾತ್ರ</string>
+    <string name="appearance_margins">ಅಂಚುಗಳು</string>
+    <string name="appearance_spacing">ಅಂತರ</string>
+    <string name="appearance_alignment">ಜೋಡಣೆ</string>
+    <string name="alignment_left">ಎಡ</string>
+    <string name="alignment_justified">ಎರಡೂ ಬದಿ</string>
+    <string name="appearance_orientation">ಸ್ಕ್ರೀನ್</string>
+    <string name="orientation_portrait">ಪೋರ್ಟ್ರೇಟ್</string>
+    <string name="orientation_landscape">ಲ್ಯಾಂಡ್‌ಸ್ಕೇಪ್, ಮೇಲ್ಭಾಗ ಎಡಕ್ಕೆ</string>
+    <string name="orientation_reverse_portrait">ಪೋರ್ಟ್ರೇಟ್, ತಲೆಕೆಳಗಾಗಿ</string>
+    <string name="orientation_reverse_landscape">ಲ್ಯಾಂಡ್‌ಸ್ಕೇಪ್, ಮೇಲ್ಭಾಗ ಬಲಕ್ಕೆ</string>
+    <string name="appearance_brightness">ಪ್ರಖರತೆ</string>
+    <string name="brightness_system">ಸಿಸ್ಟಂನಲ್ಲಿರುವಂತೆ</string>
+    <string name="size_smaller">ಚಿಕ್ಕ ಪಠ್ಯ</string>
+    <string name="size_larger">ದೊಡ್ಡ ಪಠ್ಯ</string>
+
+    <string name="tone_paper">ಕಾಗದ</string>
+    <string name="tone_sepia">ಸೆಪಿಯಾ</string>
+    <string name="tone_night">ರಾತ್ರಿ</string>
+    <string name="margins_narrow">ಕಿರಿದು</string>
+    <string name="margins_medium">ಮಧ್ಯಮ</string>
+    <string name="margins_wide">ಅಗಲ</string>
+
+    <!-- Settings -->
+    <string name="nav_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_reading">ಓದು</string>
+    <string name="settings_zones">ಟ್ಯಾಪ್ ವಲಯಗಳು</string>
+    <string name="settings_zones_hint">ಪುಟ ತಿರುಗಿಸಲು ಮತ್ತು ಮೆನು ತೆರೆಯಲು ಎಲ್ಲಿ ಟ್ಯಾಪ್ ಮಾಡಬೇಕು, ಪುಸ್ತಕ ಸ್ಕ್ರಾಲ್ ಆಗುವಾಗ ಎಲ್ಲಿ ಎಳೆಯಬೇಕು. ಪೋರ್ಟ್ರೇಟ್ ಮತ್ತು ಲ್ಯಾಂಡ್‌ಸ್ಕೇಪ್ ಸ್ಕ್ರೀನ್‌ಗಳಿಗೆ ಪ್ರತ್ಯೇಕ ವಲಯಗಳಿವೆ: ಬದಲಾಯಿಸಲು ಒಂದನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="settings_zones_edit">ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string name="settings_zones_upright">ಪೋರ್ಟ್ರೇಟ್ ಸ್ಕ್ರೀನ್</string>
+    <string name="settings_zones_sideways">ಲ್ಯಾಂಡ್‌ಸ್ಕೇಪ್ ಸ್ಕ್ರೀನ್</string>
+    <string name="zones_add">ವಲಯ ಸೇರಿಸಿ</string>
+    <string name="zones_delete">ವಲಯ ಅಳಿಸಿ</string>
+    <string name="zones_reset">ಡೀಫಾಲ್ಟ್ ವಲಯಗಳಿಗೆ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="zones_turn">ಸ್ಕ್ರೀನ್ ತಿರುಗಿಸಿ</string>
+    <string name="zones_done">ಮುಗಿದಿದೆ</string>
+    <string name="settings_volume_keys">ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳಿಂದ ಪುಟ ತಿರುಗಿಸಿ</string>
+    <string name="settings_volume_keys_hint">ವಾಲ್ಯೂಮ್ ಕಡಿಮೆ ಮಾಡುವ ಬಟನ್ ಮುಂದಕ್ಕೆ, ಹೆಚ್ಚಿಸುವ ಬಟನ್ ಹಿಂದಕ್ಕೆ ಹೋಗುತ್ತದೆ</string>
+    <string name="settings_keys_only">ಬಟನ್‌ಗಳು ಮಾತ್ರ</string>
+    <string name="settings_keys_only_hint">ಸ್ಕ್ರೀನ್ ಸ್ಪರ್ಶಗಳನ್ನು ನಿರ್ಲಕ್ಷಿಸುತ್ತದೆ. ಎರಡೂ ಬಟನ್‌ಗಳನ್ನು ಒಟ್ಟಿಗೆ ಒತ್ತಿದರೆ ಅಥವಾ ಹಿಂದಕ್ಕೆ ಗೆಸ್ಚರ್‌ನಿಂದ ಮೆನು ತೆರೆಯುತ್ತದೆ</string>
+    <string name="keys_only_hint_touch">ಸ್ಪರ್ಶ ಆಫ್ ಆಗಿದೆ</string>
+    <string name="keys_only_hint_menu">ಮೆನು: ಎರಡೂ ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳು</string>
+    <string name="settings_swipe_turns">ಸ್ವೈಪ್ ಮೂಲಕ ಪುಟ ತಿರುಗಿಸಿ</string>
+    <string name="settings_swipe_turns_hint">ಟ್ಯಾಪ್ ವಲಯಗಳ ಜೊತೆಗೆ</string>
+    <string name="settings_orientation">ಸ್ಕ್ರೀನ್ ಓರಿಯಂಟೇಶನ್</string>
+    <string name="settings_orientation_hint">ಫೋನ್ ತಿರುಗಿಸಿದರೂ ಸ್ಕ್ರೀನ್ ತಿರುಗುವುದಿಲ್ಲ. ಓದುವ ಮೆನುವಿನಲ್ಲಿ ಅA ಅಡಿಯಲ್ಲೂ ಇದೆ.</string>
+    <string name="settings_folders">ಪುಸ್ತಕ ಫೋಲ್ಡರ್‌ಗಳು</string>
+    <string name="settings_folders_hint">ಈ ಫೋಲ್ಡರ್‌ಗಳಲ್ಲಿ ಸೇವ್ ಮಾಡಿದ ಹೊಸ ಪುಸ್ತಕಗಳು ತಾವಾಗಿಯೇ ಲೈಬ್ರರಿಗೆ ಸೇರುತ್ತವೆ.</string>
+    <string name="settings_folder_add">ಫೋಲ್ಡರ್ ಕನೆಕ್ಟ್ ಮಾಡಿ</string>
+    <string name="settings_folder_remove">%1$s ಡಿಸ್‌ಕನೆಕ್ಟ್ ಮಾಡಿ</string>
+    <string name="settings_silence">ಅಡಚಣೆ ಮಾಡಬೇಡಿ</string>
+    <string name="settings_silence_granted">ಪ್ರವೇಶ ನೀಡಲಾಗಿದೆ: ನೀವು ಓದುವಾಗ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ನಿಶ್ಶಬ್ದವಾಗಿರುತ್ತವೆ. ಕರೆಗಳು ಮತ್ತು ಅಲಾರಂಗಳು ಬರುತ್ತವೆ.</string>
+    <string name="settings_silence_denied">ಪ್ರವೇಶವಿಲ್ಲ: ನೀವು ನೋಟಿಫಿಕೇಶನ್‌ಗಳ ಜೊತೆಗೆ ಓದುತ್ತೀರಿ.</string>
+    <string name="settings_silence_open">ಸಿಸ್ಟಂ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="settings_ask_on_entry">ಓದುವ ಮೊದಲು ಕೇಳಿ</string>
+    <string name="settings_ask_on_entry_hint">ಪುಸ್ತಕ ತೆರೆಯುವಾಗ ಅನುಮತಿಯ ಬಗ್ಗೆ ವಿವರಿಸುತ್ತದೆ</string>
+    <string name="settings_send_log">ದೋಷ ಲಾಗ್ ಕಳುಹಿಸಿ</string>
+    <string name="settings_send_log_hint">ನೀವು ಕಳುಹಿಸದ ಹೊರತು ಲಾಗ್ ಫೋನ್‌ನಲ್ಲೇ ಇರುತ್ತದೆ</string>
+    <string name="settings_about">ಆ್ಯಪ್ ಕುರಿತು</string>
+    <string name="share_log_subject">%1$s ದೋಷ ಲಾಗ್</string>
+    <string name="log_empty">ದೋಷ ಲಾಗ್ ಖಾಲಿಯಾಗಿದೆ.</string>
+
+    <string name="about_version">ಆವೃತ್ತಿ %1$s</string>
+    <string name="about_offline">ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಅನಾಲಿಟಿಕ್ಸ್ ಇಲ್ಲ, ಜಾಹೀರಾತುಗಳಿಲ್ಲ.</string>
+    <string name="about_fonts">ಫಾಂಟ್‌ಗಳು</string>
+    <string name="about_libraries">ಲೈಬ್ರರಿಗಳು</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">ಅಂಚುಗಳ ಕ್ರಾಪ್</string>
+    <string name="crop_auto">ಸ್ವಯಂ</string>
+    <string name="crop_manual">ಹಸ್ತಚಾಲಿತ</string>
+    <string name="crop_none">ಬೇಡ</string>
+    <string name="appearance_fixed_mode">ಓದು</string>
+    <string name="fixed_paged">ಪುಟವಾರು</string>
+    <string name="fixed_continuous">ನಿರಂತರ</string>
+    <string name="about_app_license">ಆ್ಯಪ್ ಪರವಾನಗಿ</string>
+    <string name="about_source">ಇದು ಮುಕ್ತ ಸಾಫ್ಟ್‌ವೇರ್: GNU AGPL 3.0 ಅಡಿಯಲ್ಲಿ ನೀವು ಇದನ್ನು ಹಂಚಿಕೊಳ್ಳಬಹುದು ಮತ್ತು ಬದಲಾಯಿಸಬಹುದು.</string>
+    <string name="crop_page">ಪುಟ %1$d / %2$d</string>
+    <string name="crop_odd">ಬೆಸ ಪುಟಗಳು</string>
+    <string name="crop_even">ಸಮ ಪುಟಗಳು</string>
+    <string name="crop_previous">ಇದೇ ಬದಿಯ ಹಿಂದಿನ ಪುಟ</string>
+    <string name="crop_next">ಇದೇ ಬದಿಯ ಮುಂದಿನ ಪುಟ</string>
+    <string name="appearance_columns">ಎರಡು ಕಾಲಮ್‌ಗಳು</string>
+    <string name="columns_split">ಕಾಲಮ್‌ವಾರು</string>
+    <string name="columns_whole">ಪೂರ್ಣ ಪುಟ</string>
+    <string name="fixed_scroll">ಸ್ಕ್ರಾಲಿಂಗ್</string>
+    <string name="zone_scroll">ಸ್ಕ್ರಾಲ್</string>
+    <string name="appearance_flow">ಓದು</string>
+    <string name="flow_pages">ಪುಟವಾರು</string>
+    <string name="flow_scroll">ಸ್ಕ್ರಾಲಿಂಗ್</string>
+    <string name="zones_hint_select">ವಲಯವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಅದನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ, ನಂತರ ಅದನ್ನು ಅಥವಾ ಅದರ ಮೂಲೆಗಳನ್ನು ಎಳೆಯಿರಿ.</string>
+    <string name="zones_hint_last_menu">ಕೊನೆಯ ಮೆನು ವಲಯ ಉಳಿಯುತ್ತದೆ: ಅದಿಲ್ಲದೆ ಪುಸ್ತಕದಿಂದ ಹೊರಬರಲು ಆಗುವುದಿಲ್ಲ.</string>
+    <string name="zones_hint_last_scroll">ಕೊನೆಯ ಸ್ಕ್ರಾಲ್ ವಲಯ ಉಳಿಯುತ್ತದೆ: ಅದಿಲ್ಲದೆ ಸ್ಕ್ರಾಲ್ ಆಗುವ ಪುಸ್ತಕ ಚಲಿಸುವುದಿಲ್ಲ.</string>
+    <string name="zones_a11y_next">ಮುಂದಿನ ವಲಯ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="zones_a11y_left">ಎಡಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="zones_a11y_right">ಬಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="zones_a11y_up">ಮೇಲಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="zones_a11y_down">ಕೆಳಕ್ಕೆ ಸರಿಸಿ</string>
+    <string name="zones_a11y_larger">ದೊಡ್ಡದಾಗಿಸಿ</string>
+    <string name="zones_a11y_smaller">ಚಿಕ್ಕದಾಗಿಸಿ</string>
+    <string name="crop_hint">ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಉಳಿಯಬೇಕಾದ ಭಾಗದವರೆಗೆ ಫ್ರೇಮ್‌ನ ಅಂಚುಗಳನ್ನು ಎಳೆಯಿರಿ.</string>
+    <string name="crop_a11y_smaller">ಎಲ್ಲಾ ಬದಿಗಳಲ್ಲಿ ಹೆಚ್ಚು ಕ್ರಾಪ್ ಮಾಡಿ</string>
+    <string name="crop_a11y_larger">ಎಲ್ಲಾ ಬದಿಗಳಲ್ಲಿ ಕಡಿಮೆ ಕ್ರಾಪ್ ಮಾಡಿ</string>
+    <string name="permission_denied">ಪ್ರವೇಶ ಇನ್ನೂ ಆಫ್ ಆಗಿದೆ, ಹಾಗಾಗಿ ನೀವು ಓದುವಾಗ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಬರುತ್ತವೆ.</string>
+    <string name="permission_retry">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="font_add">ಫಾಂಟ್ ಸೇರಿಸಿ</string>
+    <string name="font_remove">%1$s ತೆಗೆದುಹಾಕಿ</string>
+    <string name="font_failed">ಇದು ಈ ಫೋನ್ ಬಳಸಬಹುದಾದ ಫಾಂಟ್ ಫೈಲ್ ಅಲ್ಲ. TTF ಮತ್ತು OTF ಫೈಲ್‌ಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ.</string>
+    <string name="font_delete_title">ಫಾಂಟ್ ತೆಗೆದುಹಾಕಬೇಕೇ?</string>
+    <string name="font_delete_text">“%1$s” ಅನ್ನು ಆ್ಯಪ್‌ನಿಂದ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ. ಅದರಲ್ಲಿ ಓದುತ್ತಿದ್ದ ಪುಸ್ತಕಗಳು ಅಂತರ್ಗತ ಫಾಂಟ್‌ಗೆ ಹಿಂತಿರುಗುತ್ತವೆ.</string>
+
+    <!-- First-run intro -->
+    <string name="intro_skip">ಸ್ಕಿಪ್ ಮಾಡಿ</string>
+    <string name="intro_next">ಮುಂದೆ</string>
+    <string name="intro_step">ಹಂತ %1$d / %2$d</string>
+    <string name="intro_title">ನೀವು ಓದುವಾಗ, ನಿಮ್ಮ ಫೋನ್ ಕೇವಲ ಒಂದು ಪುಸ್ತಕ</string>
+    <string name="intro_text">ಪುಸ್ತಕ ತೆರೆದರೆ ಫೋನ್ ನಿಶ್ಶಬ್ದವಾಗುತ್ತದೆ. ಮುಚ್ಚಿದರೆ, ಮತ್ತೆ ಫೋನ್ ಆಗುತ್ತದೆ.</string>
+    <string name="intro_silence_label">ನಿಶ್ಶಬ್ದ.</string>
+    <string name="intro_silence_text">ನೀವು ಓದುವುದನ್ನು ನಿಲ್ಲಿಸುವವರೆಗೆ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ನಿಶ್ಶಬ್ದವಾಗಿರುತ್ತವೆ. ಕರೆಗಳು ಮತ್ತು ಅಲಾರಂಗಳು ಬರುತ್ತವೆ.</string>
+    <string name="intro_page_label">ಕೇವಲ ಪುಟ.</string>
+    <string name="intro_page_text">ಗಡಿಯಾರವಿಲ್ಲ, ಐಕಾನ್‌ಗಳಿಲ್ಲ. ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನ ಮೂಲೆಗಳಿಂದ ಅಥವಾ ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳಿಂದ ಪುಟ ತಿರುಗಿಸಿ.</string>
+    <string name="intro_exit_label">ನಿರ್ಗಮಿಸಲು ಒತ್ತಿ ಹಿಡಿಯಿರಿ.</string>
+    <string name="intro_exit_text">ಪುಸ್ತಕ ಮುಚ್ಚಲು, ಮೆನುವಿನಲ್ಲಿ “%1$s” ಅನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ.</string>
+    <string name="intro_no_nagging">ಜ್ಞಾಪನೆಗಳಿಲ್ಲ, ಗುರಿಗಳಿಲ್ಲ, ಜಾಹೀರಾತುಗಳಿಲ್ಲ.</string>
+    <string name="buttons_title">ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳಿಂದ ಪುಟ ತಿರುಗಿಸಿ</string>
+    <string name="buttons_forward_text">ಈ ಫೋನ್‌ನಲ್ಲಿ ಅವು ಕೆಲಸ ಮಾಡುತ್ತವೆಯೇ ಎಂದು ನೋಡೋಣ. ಮುಂದಕ್ಕೆ ಹೋಗಲು ನೀವು ಬಳಸಲು ಬಯಸುವ ವಾಲ್ಯೂಮ್ ಬಟನ್ ಒತ್ತಿ.</string>
+    <string name="buttons_back_text">ಈಗ ಇನ್ನೊಂದನ್ನು ಒತ್ತಿ: ಅದು ಹಿಂದಕ್ಕೆ ಹೋಗುತ್ತದೆ.</string>
+    <string name="buttons_both_text">ಕೊನೆಯದಾಗಿ, ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ಒತ್ತಿ. ಪುಟವು ಬಟನ್‌ಗಳಿಗೆ ಮಾತ್ರ ಸ್ಪಂದಿಸುವಾಗ, ಇದು ಮೆನು ತೆರೆಯುತ್ತದೆ.</string>
+    <string name="buttons_same">ಅದು ಅದೇ ಬಟನ್. ಇನ್ನೊಂದನ್ನು ಒತ್ತಿ.</string>
+    <string name="buttons_row_forward">ಮುಂದಕ್ಕೆ</string>
+    <string name="buttons_row_back">ಹಿಂದಕ್ಕೆ</string>
+    <string name="buttons_row_menu">ಮೆನು</string>
+    <string name="buttons_press_forward">ಬಟನ್ ಒತ್ತಿ…</string>
+    <string name="buttons_press_back">ಇನ್ನೊಂದನ್ನು ಒತ್ತಿ…</string>
+    <string name="buttons_press_both">ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ಒತ್ತಿ…</string>
+    <string name="buttons_later">ಮುಂದೆ</string>
+    <string name="buttons_volume_up">ವಾಲ್ಯೂಮ್ ಹೆಚ್ಚಿಸಿ</string>
+    <string name="buttons_volume_down">ವಾಲ್ಯೂಮ್ ಕಡಿಮೆ ಮಾಡಿ</string>
+    <string name="buttons_both">ಎರಡೂ ಒಟ್ಟಿಗೆ</string>
+    <string name="buttons_menu_by_touch">ಮಧ್ಯದಲ್ಲಿ ಟ್ಯಾಪ್ ಅಥವಾ ಹಿಂದಕ್ಕೆ ಗೆಸ್ಚರ್</string>
+    <string name="buttons_skip">ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲವೇ? ಸ್ಕಿಪ್ ಮಾಡಿ</string>
+    <string name="buttons_skip_both">ಎರಡನ್ನೂ ಒತ್ತಲಾಗುತ್ತಿಲ್ಲವೇ? ಈ ಹಂತ ಸ್ಕಿಪ್ ಮಾಡಿ</string>
+    <string name="buttons_ready_title">ನೀವು ಬಟನ್‌ಗಳಿಂದ ಮಾತ್ರ ಓದಲು ಸಿದ್ಧರಿದ್ದೀರಿ</string>
+    <string name="buttons_ready_text">ಸ್ಪರ್ಶವನ್ನು ಆಫ್ ಮಾಡಿದರೆ, ಇ-ರೀಡರ್‌ನಂತೆ ಸ್ಕ್ರೀನ್ ಕೇವಲ ಪುಟವಾಗುತ್ತದೆ. ಅದನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿದರೂ ಹೆಬ್ಬೆರಳು ಇಟ್ಟರೂ ಪಠ್ಯ ಅಲುಗಾಡುವುದಿಲ್ಲ.</string>
+    <string name="buttons_ready_where">ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಓದು ಎಂಬಲ್ಲಿ “%1$s” ಆನ್ ಮಾಡಿ.</string>
+    <string name="buttons_work_title">ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳು ಕೆಲಸ ಮಾಡುತ್ತಿವೆ</string>
+    <string name="buttons_work_text">ಅವು ಪ್ರತಿ ಪುಸ್ತಕದಲ್ಲೂ ಪುಟ ತಿರುಗಿಸುತ್ತವೆ. ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ಒತ್ತಿದ್ದು ಕೆಲಸ ಮಾಡಲಿಲ್ಲ, ಹಾಗಾಗಿ ಮಧ್ಯದಲ್ಲಿ ಟ್ಯಾಪ್ ಮಾಡಿದರೆ ಅಥವಾ ಹಿಂದಕ್ಕೆ ಗೆಸ್ಚರ್‌ನಿಂದ ಮೆನು ತೆರೆಯುತ್ತದೆ.</string>
+    <string name="buttons_skipped_title">ಹಾಗಾದರೆ ಟ್ಯಾಪ್ ಮಾಡಿ ಪುಟ ತಿರುಗಿಸಿ</string>
+    <string name="buttons_skipped_text">ಸ್ಕ್ರೀನ್‌ನ ಕೆಳಗಿನ ಎರಡು ಮೂಲೆಗಳು ಪುಟ ತಿರುಗಿಸುತ್ತವೆ, ಮಧ್ಯಭಾಗ ಮೆನು ತೆರೆಯುತ್ತದೆ. ಬೇರೆಲ್ಲಿ ಟ್ಯಾಪ್ ಮಾಡಿದರೂ ಏನೂ ಆಗುವುದಿಲ್ಲ, ಹಾಗಾಗಿ ಫೋನ್ ಅನ್ನು ನಿಮಗೆ ಇಷ್ಟವಾದಂತೆ ಹಿಡಿಯಿರಿ.</string>
+    <string name="buttons_skipped_why">ಬೇರೆ ಆ್ಯಪ್ ಅಥವಾ ಪ್ರವೇಶಿಸುವಿಕೆ ಫೀಚರ್ ಬಟನ್‌ಗಳನ್ನು ಬಳಸುತ್ತಿರಬಹುದು. ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಓದು ಎಂಬಲ್ಲಿ ಅವುಗಳನ್ನು ಮತ್ತೆ ಸೆಟಪ್ ಮಾಡಬಹುದು.</string>
+    <string name="buttons_try_again">ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="buttons_done">ಮುಗಿದಿದೆ</string>
+    <string name="buttons_picture">ವಾಲ್ಯೂಮ್ ಬಟನ್‌ಗಳಿರುವ ಫೋನ್, ಪುಟ %1$d ತೋರಿಸುತ್ತಿದೆ</string>
+    <string name="intro_silence_title">ನೀವು ಓದುವಾಗ ಫೋನ್ ನಿಶ್ಶಬ್ದವಾಗಿರಲಿ</string>
+    <string name="intro_silence_body">ನೀವು ಓದುವಾಗ, ಆ್ಯಪ್ ನಿಮಗಾಗಿ “ಅಡಚಣೆ ಮಾಡಬೇಡಿ” ಅನ್ನು ಆನ್ ಮಾಡುತ್ತದೆ. ಕರೆಗಳು ಮತ್ತು ಅಲಾರಂಗಳು ಬರುತ್ತವೆ. ಪುಸ್ತಕ ಮುಚ್ಚಿದರೆ ಎಲ್ಲವೂ ಮೊದಲಿನಂತಾಗುತ್ತದೆ.</string>
+    <string name="intro_silence_once">ಇದಕ್ಕೆ Android ನಿಮ್ಮ ಅನುಮತಿ ಕೇಳುತ್ತದೆ, ಒಂದೇ ಬಾರಿ.</string>
+    <string name="intro_silence_next_screen">ಮುಂದಿನ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ</string>
+    <string name="intro_silence_find">ಪಟ್ಟಿಯಲ್ಲಿ %1$s ಹುಡುಕಿ, ಸ್ವಿಚ್ ಆನ್ ಮಾಡಿ, ನಂತರ ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ.</string>
+    <string name="intro_silence_switch">%1$s ಗಾಗಿ ಸ್ವಿಚ್ ಆನ್ ಮಾಡಿ, ನಂತರ ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ.</string>
+    <string name="intro_silence_denied">ಪ್ರವೇಶ ಇನ್ನೂ ಆನ್ ಆಗಿಲ್ಲ, ಹಾಗಾಗಿ ನೀವು ಓದುವಾಗಲೂ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಬರುತ್ತವೆ.</string>
+    <string name="intro_silence_where">%1$s ಪಕ್ಕದಲ್ಲಿರುವ ಸ್ವಿಚ್ ಆನ್ ಮಾಡಿ. ಕೆಲವು ಫೋನ್‌ಗಳಲ್ಲಿ ಈ ಪಟ್ಟಿಯನ್ನು “ಅಡಚಣೆ ಮಾಡಬೇಡಿ ಪ್ರವೇಶ” ಅಥವಾ “ಮೋಡ್‌ಗಳ ಪ್ರವೇಶ” ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.</string>
+    <string name="intro_silence_later">ನೀವು ಇದನ್ನು ನಂತರ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆನ್ ಮಾಡಬಹುದು.</string>
+    <string name="intro_done_title">ಎಲ್ಲವೂ ಸಿದ್ಧ</string>
+    <string name="intro_done_text">ಪುಸ್ತಕ ತೆರೆದಿರುವಾಗ, ನಿಮ್ಮ ಫೋನ್ ನಿಶ್ಶಬ್ದವಾಗಿರುತ್ತದೆ. ಪುಸ್ತಕದಿಂದ ಹೊರಬರಲು, ಮೆನುವಿನಲ್ಲಿ “%1$s” ಅನ್ನು ಒತ್ತಿ ಹಿಡಿಯಿರಿ.</string>
+    <string name="intro_add_book">ಪುಸ್ತಕ ಸೇರಿಸಿ</string>
+    <string name="intro_open_book">ಪುಸ್ತಕ ತೆರೆಯಿರಿ</string>
+    <string name="settings_buttons_setup">ಬಟನ್‌ಗಳನ್ನು ಸೆಟಪ್ ಮಾಡಿ</string>
+    <string name="settings_buttons_setup_hint">ಅವುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ಯಾವುದು ಮುಂದಕ್ಕೆ ಹೋಗಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="settings_volume_keys_hint_up">ವಾಲ್ಯೂಮ್ ಹೆಚ್ಚಿಸುವ ಬಟನ್ ಮುಂದಕ್ಕೆ, ಕಡಿಮೆ ಮಾಡುವ ಬಟನ್ ಹಿಂದಕ್ಕೆ ಹೋಗುತ್ತದೆ</string>
+</resources>

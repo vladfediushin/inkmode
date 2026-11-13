@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Бібліотека -->
+    <string name="library_continue">Продовжити</string>
+    <string name="library_add_book">Додати книгу</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown і TXT</string>
+    <string name="library_add_description">Додати книги</string>
+    <string name="library_others">Інші книги</string>
+    <string name="library_settings">Налаштування</string>
+    <string name="library_importing">Додаю книгу…</string>
+    <string name="library_importing_many">Додаю книги: %1$d з %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">немає файлу</string>
+
+    <string name="card_format">Формат</string>
+    <string name="card_size">Розмір</string>
+    <string name="card_added">Додано</string>
+    <string name="card_delete">Видалити з бібліотеки</string>
+    <string name="card_close">Закрити</string>
+    <string name="delete_title">Видалити книгу?</string>
+    <string name="delete_text">«%1$s» і копію її файлу всередині застосунку буде видалено. Вихідний файл залишиться на місці.</string>
+    <string name="delete_confirm">Видалити</string>
+    <string name="cancel">Скасувати</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Читати</string>
+
+    <string name="open_failed">Не вдалося відкрити файл: формат не підтримується або файл пошкоджено.</string>
+    <string name="import_failed_io">Не вдалося прочитати файл. Якщо він надійшов з іншого застосунку, збережіть його на телефон і додайте через «+».</string>
+    <string name="already_in_library">«%1$s» уже є в бібліотеці.</string>
+    <string name="nothing_to_open">Тут немає файлу, який можна відкрити. Поділіться самим файлом книги.</string>
+    <string name="book_missing">Файлу книги «%1$s» немає на цьому пристрої. Додайте той самий файл ще раз — книга повернеться на те саме місце.</string>
+    <string name="open_failed_reading">Не вдалося відкрити книгу: файл пошкоджено або його більше не можна прочитати.</string>
+    <string name="reopen_failed">Застосунок несподівано закрився, знову відкриваючи книгу. Режим читання вимкнено, книга — у бібліотеці.</string>
+    <string name="page_failed">Цю частину книги не вдалося зверстати. Можна продовжити з іншого місця через зміст.</string>
+
+    <!-- Пояснення дозволу -->
+    <string name="permission_title">Щоб телефон мовчав, поки ви читаєте</string>
+    <string name="permission_text">На час читання застосунок увімкне режим «Не турбувати». Дзвінки й будильники лунають. Коли ви закінчите, усе повернеться як було. На наступному екрані ввімкніть перемикач для цього застосунку.</string>
+    <string name="permission_allow">Дозволити</string>
+    <string name="permission_skip">Читати без цього</string>
+
+    <!-- Ритуали -->
+    <string name="ritual_silence_on">Сповіщення вимкнено до кінця читання</string>
+    <string name="ritual_silence_back">Сповіщення знову ввімкнено</string>
+    <string name="ritual_silence_still_on">Режим «%1$s», можливо, досі ввімкнено: застосунок більше не має доступу, щоб його вимкнути. Його можна вимкнути в швидких налаштуваннях.</string>
+    <string name="ritual_read_for">Ви читали %1$s</string>
+    <!-- Знахідний відмінок: «Ви читали 21 хвилину» -->
+    <plurals name="duration_minutes">
+        <item quantity="one">%d хвилину</item>
+        <item quantity="few">%d хвилини</item>
+        <item quantity="many">%d хвилин</item>
+        <item quantity="other">%d хвилини</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d годину</item>
+        <item quantity="few">%d години</item>
+        <item quantity="many">%d годин</item>
+        <item quantity="other">%d години</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Сторінка -->
+    <string name="zone_back">Назад</string>
+    <string name="zone_menu">Меню</string>
+    <string name="zone_forward">Уперед</string>
+    <string name="end_of_book">Кінець</string>
+    <string name="battery_low">Батарея сідає</string>
+    <string name="a11y_next_page">Наступна сторінка</string>
+    <string name="a11y_previous_page">Попередня сторінка</string>
+
+    <!-- Меню -->
+    <string name="menu_progress">Прочитано %1$d%%</string>
+    <string name="menu_page_of">Стор. %1$d з %2$d</string>
+    <string name="menu_seek">Місце в книзі</string>
+    <string name="menu_back_to_page">Повернутися до стор. %1$d</string>
+    <string name="menu_back_to_percent">Повернутися до %1$d%%</string>
+    <string name="menu_contents">Зміст</string>
+    <string name="menu_go_to">Перейти</string>
+    <string name="menu_no_contents">У цій книзі немає змісту</string>
+    <string name="menu_bookmarks">Закладки</string>
+    <string name="menu_search">Пошук</string>
+    <string name="search_hint">Шукати в книзі</string>
+    <string name="search_nothing">Нічого не знайдено</string>
+    <string name="menu_no_bookmarks">Закладок поки немає. Кнопка зі стрічкою в меню позначає сторінку, на якій ви зараз.</string>
+    <string name="bookmark_add">Додати закладку на цю сторінку</string>
+    <string name="bookmark_remove_here">Прибрати закладку з цієї сторінки</string>
+    <string name="bookmark_remove">Видалити закладку</string>
+    <string name="bookmark_page">Стор. %1$d</string>
+    <string name="menu_appearance_short">Аа</string>
+    <string name="menu_exit">Вийти</string>
+    <string name="menu_hold_hint">Утримуйте, щоб вийти</string>
+    <string name="menu_hold_short">утримуйте</string>
+    <string name="menu_back">Назад до меню</string>
+
+    <string name="appearance_title">Оформлення</string>
+    <string name="appearance_tone">Тон</string>
+    <string name="appearance_font">Шрифт</string>
+    <string name="appearance_size">Розмір</string>
+    <string name="appearance_margins">Поля</string>
+    <string name="appearance_spacing">Інтервал</string>
+    <string name="appearance_alignment">Вирівнювання</string>
+    <string name="alignment_left">Ліворуч</string>
+    <string name="alignment_justified">За шириною</string>
+    <string name="appearance_orientation">Екран</string>
+    <string name="orientation_portrait">Вертикально</string>
+    <string name="orientation_landscape">Горизонтально, верх ліворуч</string>
+    <string name="orientation_reverse_portrait">Вертикально, догори дриґом</string>
+    <string name="orientation_reverse_landscape">Горизонтально, верх праворуч</string>
+    <string name="appearance_brightness">Яскравість</string>
+    <string name="brightness_system">Як у системі</string>
+    <string name="size_smaller">Дрібніше</string>
+    <string name="size_larger">Крупніше</string>
+
+    <string name="tone_paper">Папір</string>
+    <string name="tone_sepia">Сепія</string>
+    <string name="tone_night">Ніч</string>
+    <string name="margins_narrow">Вузькі</string>
+    <string name="margins_medium">Середні</string>
+    <string name="margins_wide">Широкі</string>
+
+    <!-- Налаштування -->
+    <string name="nav_back">Назад</string>
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_reading">Читання</string>
+    <string name="settings_zones">Зони дотику</string>
+    <string name="settings_zones_hint">Де торкатися сторінки, щоб гортати й відкривати меню, і де вести пальцем, коли книга прокручується. Для вертикального й горизонтального екрана — окремо: торкніться потрібного, щоб налаштувати.</string>
+    <string name="settings_zones_edit">Налаштувати</string>
+    <string name="settings_zones_upright">Вертикальний екран</string>
+    <string name="settings_zones_sideways">Горизонтальний екран</string>
+    <string name="zones_add">Додати зону</string>
+    <string name="zones_delete">Видалити зону</string>
+    <string name="zones_reset">Повернути зони за промовчанням</string>
+    <string name="zones_turn">Повернути екран</string>
+    <string name="zones_done">Готово</string>
+    <string name="settings_volume_keys">Гортати кнопками гучності</string>
+    <string name="settings_volume_keys_hint">Гучність униз — уперед, угору — назад</string>
+    <string name="settings_keys_only">Лише кнопки</string>
+    <string name="settings_keys_only_hint">Екран не реагує на дотики. Меню — обидві кнопки разом або жест «назад»</string>
+    <string name="keys_only_hint_touch">Дотики вимкнено</string>
+    <string name="keys_only_hint_menu">Меню — обидві кнопки гучності</string>
+    <string name="settings_swipe_turns">Гортати свайпом</string>
+    <string name="settings_swipe_turns_hint">На додачу до зон дотику</string>
+    <string name="settings_orientation">Орієнтація екрана</string>
+    <string name="settings_orientation_hint">Поворот телефона екран не повертає. Те саме — в меню читання, під «Аа».</string>
+    <string name="settings_folders">Папки з книгами</string>
+    <string name="settings_folders_hint">Нові книги, збережені в ці папки, з’являються в бібліотеці самі.</string>
+    <string name="settings_folder_add">Підключити папку</string>
+    <string name="settings_folder_remove">Відключити папку %1$s</string>
+    <string name="settings_silence">«Не турбувати»</string>
+    <string name="settings_silence_granted">Доступ є: поки ви читаєте, сповіщення мовчать. Дзвінки й будильники лунають.</string>
+    <string name="settings_silence_denied">Доступу немає: ви читаєте зі сповіщеннями.</string>
+    <string name="settings_silence_open">Відкрити налаштування системи</string>
+    <string name="settings_ask_on_entry">Питати перед читанням</string>
+    <string name="settings_ask_on_entry_hint">Пояснювати, навіщо потрібен дозвіл, коли ви відкриваєте книгу</string>
+    <string name="settings_send_log">Надіслати журнал помилок</string>
+    <string name="settings_send_log_hint">Журнал зберігається на телефоні й іде геть, лише якщо ви його надішлете</string>
+    <string name="settings_about">Про застосунок</string>
+    <string name="share_log_subject">Журнал помилок %1$s</string>
+    <string name="log_empty">Журнал помилок порожній.</string>
+
+    <string name="about_version">Версія %1$s</string>
+    <string name="about_offline">Працює без інтернету. Без аналітики й реклами.</string>
+    <string name="about_fonts">Шрифти</string>
+    <string name="about_libraries">Бібліотеки</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Обрізання полів</string>
+    <string name="crop_auto">Авто</string>
+    <string name="crop_manual">Вручну</string>
+    <string name="crop_none">Немає</string>
+    <string name="appearance_fixed_mode">Гортання</string>
+    <string name="fixed_paged">Сторінками</string>
+    <string name="fixed_continuous">Стрічкою</string>
+    <string name="about_app_license">Ліцензія застосунку</string>
+    <string name="about_source">Вільна програма: її можна поширювати й змінювати за GNU AGPL 3.0.</string>
+    <string name="crop_page">Сторінка %1$d з %2$d</string>
+    <string name="crop_odd">Непарні</string>
+    <string name="crop_even">Парні</string>
+    <string name="crop_previous">Попередня сторінка цього боку</string>
+    <string name="crop_next">Наступна сторінка цього боку</string>
+    <string name="appearance_columns">Дві колонки</string>
+    <string name="columns_split">По черзі</string>
+    <string name="columns_whole">Цілком</string>
+    <string name="fixed_scroll">Прокруткою</string>
+    <string name="zone_scroll">Прокрутка</string>
+    <string name="appearance_flow">Гортання</string>
+    <string name="flow_pages">Сторінками</string>
+    <string name="flow_scroll">Прокруткою</string>
+    <string name="zones_hint_select">Торкніться зони, щоб вибрати її, потім тягніть її або кути.</string>
+    <string name="zones_hint_last_menu">Остання зона меню лишається: без неї з книги не вийти.</string>
+    <string name="zones_hint_last_scroll">Остання зона прокрутки лишається: без неї книгу не прокрутити.</string>
+    <string name="zones_a11y_next">Вибрати наступну зону</string>
+    <string name="zones_a11y_left">Посунути ліворуч</string>
+    <string name="zones_a11y_right">Посунути праворуч</string>
+    <string name="zones_a11y_up">Посунути вгору</string>
+    <string name="zones_a11y_down">Посунути вниз</string>
+    <string name="zones_a11y_larger">Збільшити</string>
+    <string name="zones_a11y_smaller">Зменшити</string>
+    <string name="crop_hint">Потягніть краї рамки до того, що має лишитися на екрані.</string>
+    <string name="crop_a11y_smaller">Обрізати більше з усіх боків</string>
+    <string name="crop_a11y_larger">Обрізати менше з усіх боків</string>
+    <string name="permission_denied">Доступ не ввімкнено — сповіщення під час читання надходитимуть.</string>
+    <string name="permission_retry">Спробувати знову</string>
+    <string name="font_add">Додати шрифт</string>
+    <string name="font_remove">Видалити %1$s</string>
+    <string name="font_failed">Це не файл шрифту, який може використовувати телефон. Підходять файли TTF і OTF.</string>
+    <string name="font_delete_title">Видалити шрифт?</string>
+    <string name="font_delete_text">«%1$s» буде видалено із застосунку. Книги, які читалися цим шрифтом, повернуться до вбудованого.</string>
+
+    <!-- Вступ під час першого запуску -->
+    <string name="intro_skip">Пропустити</string>
+    <string name="intro_next">Далі</string>
+    <string name="intro_step">Крок %1$d з %2$d</string>
+    <string name="intro_title">Поки ви читаєте, телефон — лише книга</string>
+    <string name="intro_text">Відкрили книгу — телефон замовк. Закрили — він знову телефон.</string>
+    <string name="intro_silence_label">Тиша.</string>
+    <string name="intro_silence_text">Сповіщення мовчать до кінця читання. Дзвінки й будильники лунають.</string>
+    <string name="intro_page_label">Лише сторінка.</string>
+    <string name="intro_page_text">Ні годинника, ні значків. Гортають кутики внизу екрана або кнопки гучності.</string>
+    <string name="intro_exit_label">Вихід — утриманням.</string>
+    <string name="intro_exit_text">Щоб закрити книгу, утримуйте «%1$s» у меню.</string>
+    <string name="intro_no_nagging">Без нагадувань, цілей і реклами.</string>
+    <string name="buttons_title">Гортати кнопками гучності</string>
+    <string name="buttons_forward_text">Перевіримо, чи слухаються вони на цьому телефоні. Натисніть кнопку гучності, якою зручно гортати вперед.</string>
+    <string name="buttons_back_text">Тепер другу — вона гортатиме назад.</string>
+    <string name="buttons_both_text">І наостанок: натисніть обидві разом. Коли сторінка слухається лише кнопок, так відкривається меню.</string>
+    <string name="buttons_same">Це та сама кнопка. Натисніть другу.</string>
+    <string name="buttons_row_forward">Уперед</string>
+    <string name="buttons_row_back">Назад</string>
+    <string name="buttons_row_menu">Меню</string>
+    <string name="buttons_press_forward">натисніть кнопку…</string>
+    <string name="buttons_press_back">натисніть другу…</string>
+    <string name="buttons_press_both">натисніть обидві разом…</string>
+    <string name="buttons_later">потім</string>
+    <string name="buttons_volume_up">гучність угору</string>
+    <string name="buttons_volume_down">гучність униз</string>
+    <string name="buttons_both">обидві разом</string>
+    <string name="buttons_menu_by_touch">центр або жест «назад»</string>
+    <string name="buttons_skip">Не виходить? Пропустити</string>
+    <string name="buttons_skip_both">Обидві не натискаються? Пропустити</string>
+    <string name="buttons_ready_title">Можна читати лише кнопками</string>
+    <string name="buttons_ready_text">Вимкніть дотики — і екран стане просто сторінкою, як у електронній книзі. Торкніться його або покладіть на нього палець: текст лишиться на місці.</string>
+    <string name="buttons_ready_where">Вмикається в «Налаштування» → «Читання» → «%1$s».</string>
+    <string name="buttons_work_title">Кнопки гучності працюють</string>
+    <string name="buttons_work_text">Вони гортатимуть у кожній книзі. Обидві разом не спрацювали, тому меню — дотиком у центрі або жестом «назад».</string>
+    <string name="buttons_skipped_title">Тоді гортайте дотиками</string>
+    <string name="buttons_skipped_text">Сторінку гортають два кутики внизу екрана, меню відкривається в центрі. Дотик в іншому місці нічого не робить — тримайте телефон як зручно.</string>
+    <string name="buttons_skipped_why">Кнопки могли зайняти інший застосунок або спеціальні можливості. Налаштувати їх заново можна в «Налаштування» → «Читання».</string>
+    <string name="buttons_try_again">Спробувати ще раз</string>
+    <string name="buttons_done">Готово</string>
+    <string name="buttons_picture">Телефон із кнопками гучності, сторінка %1$d</string>
+    <string name="intro_silence_title">Щоб телефон мовчав, поки ви читаєте</string>
+    <string name="intro_silence_body">На час читання застосунок сам вмикає «Не турбувати». Дзвінки й будильники лунають. Закрили книгу — усе як було.</string>
+    <string name="intro_silence_once">Для цього Android просить дозвіл — один раз.</string>
+    <string name="intro_silence_next_screen">На наступному екрані</string>
+    <string name="intro_silence_find">Знайдіть у списку %1$s, увімкніть перемикач і поверніться сюди.</string>
+    <string name="intro_silence_switch">Увімкніть перемикач біля %1$s і поверніться сюди.</string>
+    <string name="intro_silence_denied">Доступ не ввімкнено — сповіщення під час читання надходитимуть.</string>
+    <string name="intro_silence_where">Потрібен перемикач біля %1$s. Інколи список називається «Доступ до режиму „Не турбувати“» або «Доступ до режимів».</string>
+    <string name="intro_silence_later">Ввімкнути можна пізніше в «Налаштуваннях».</string>
+    <string name="intro_done_title">Усе готово</string>
+    <string name="intro_done_text">Поки відкрито книгу, телефон мовчить. Щоб вийти з книги, утримуйте «%1$s» у меню.</string>
+    <string name="intro_add_book">Додати книгу</string>
+    <string name="intro_open_book">Відкрити книгу</string>
+    <string name="settings_buttons_setup">Налаштувати кнопки</string>
+    <string name="settings_buttons_setup_hint">Перевірити й вибрати, яка гортає вперед</string>
+    <string name="settings_volume_keys_hint_up">Гучність угору — уперед, униз — назад</string>
+</resources>

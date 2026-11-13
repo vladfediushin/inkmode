@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bibliotecă -->
+    <string name="library_continue">Continuă</string>
+    <string name="library_add_book">Adaugă o carte</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown și TXT</string>
+    <string name="library_add_description">Adaugă cărți</string>
+    <string name="library_others">Alte cărți</string>
+    <string name="library_settings">Setări</string>
+    <string name="library_importing">Se adaugă cartea…</string>
+    <string name="library_importing_many">Se adaugă cărți: %1$d din %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">fără fișier</string>
+
+    <string name="card_format">Format</string>
+    <string name="card_size">Dimensiune</string>
+    <string name="card_added">Adăugată</string>
+    <string name="card_delete">Elimină din bibliotecă</string>
+    <string name="card_close">Închide</string>
+    <string name="delete_title">Eliminați cartea?</string>
+    <string name="delete_text">„%1$s” și copia fișierului ei din aplicație vor fi eliminate. Fișierul original rămâne unde este.</string>
+    <string name="delete_confirm">Elimină</string>
+    <string name="cancel">Anulează</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Citește</string>
+
+    <string name="open_failed">Fișierul nu a putut fi deschis: formatul nu este acceptat sau fișierul este deteriorat.</string>
+    <string name="import_failed_io">Fișierul nu a putut fi citit. Dacă provine dintr-o altă aplicație, salvați-l pe telefon și adăugați-l cu „+”.</string>
+    <string name="already_in_library">„%1$s” este deja în bibliotecă.</string>
+    <string name="nothing_to_open">Aici nu există niciun fișier de deschis. Distribuiți chiar fișierul cărții.</string>
+    <string name="book_missing">Fișierul cărții „%1$s” nu se află pe acest dispozitiv. Adăugați din nou același fișier și cartea revine la același loc.</string>
+    <string name="open_failed_reading">Cartea nu a putut fi deschisă: fișierul este deteriorat sau nu mai poate fi citit.</string>
+    <string name="reopen_failed">Aplicația s-a închis pe neașteptate în timp ce redeschidea cartea. Modul de citire este oprit, iar cartea este în bibliotecă.</string>
+    <string name="page_failed">Această parte a cărții nu a putut fi afișată. Puteți continua din cuprins.</string>
+
+    <!-- Explicația permisiunii -->
+    <string name="permission_title">Ca telefonul să tacă cât citiți</string>
+    <string name="permission_text">Cât timp citiți, aplicația pornește modul Nu deranja. Apelurile și alarmele trec. Când terminați, totul revine cum era. Pe ecranul următor, activați comutatorul pentru această aplicație.</string>
+    <string name="permission_allow">Permite</string>
+    <string name="permission_skip">Citesc fără</string>
+
+    <!-- Ritualuri -->
+    <string name="ritual_silence_on">Notificările sunt oprite până terminați de citit</string>
+    <string name="ritual_silence_back">Notificările sunt din nou pornite</string>
+    <string name="ritual_silence_still_on">Modul „%1$s” poate fi încă pornit: aplicația nu mai are acces să îl oprească. Îl puteți opri din setările rapide.</string>
+    <string name="ritual_read_for">Ați citit %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d de minute</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+        <item quantity="other">%d de ore</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Pagina -->
+    <string name="zone_back">Înapoi</string>
+    <string name="zone_menu">Meniu</string>
+    <string name="zone_forward">Înainte</string>
+    <string name="end_of_book">Sfârșit</string>
+    <string name="battery_low">Baterie descărcată</string>
+    <string name="a11y_next_page">Pagina următoare</string>
+    <string name="a11y_previous_page">Pagina anterioară</string>
+
+    <!-- Meniu -->
+    <string name="menu_progress">Citit %1$d%%</string>
+    <string name="menu_page_of">Pagina %1$d din %2$d</string>
+    <string name="menu_seek">Locul în carte</string>
+    <string name="menu_back_to_page">Înapoi la pagina %1$d</string>
+    <string name="menu_back_to_percent">Înapoi la %1$d%%</string>
+    <string name="menu_contents">Cuprins</string>
+    <string name="menu_go_to">Salt la</string>
+    <string name="menu_no_contents">Această carte nu are cuprins</string>
+    <string name="menu_bookmarks">Semne de carte</string>
+    <string name="menu_search">Caută</string>
+    <string name="search_hint">Caută în carte</string>
+    <string name="search_nothing">Nu s-a găsit nimic</string>
+    <string name="menu_no_bookmarks">Încă nu există semne de carte. Butonul cu panglică din meniu marchează pagina la care vă aflați.</string>
+    <string name="bookmark_add">Adaugă un semn de carte la această pagină</string>
+    <string name="bookmark_remove_here">Elimină semnul de carte de la această pagină</string>
+    <string name="bookmark_remove">Elimină semnul de carte</string>
+    <string name="bookmark_page">Pagina %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Ieșire</string>
+    <string name="menu_hold_hint">Țineți apăsat pentru a ieși</string>
+    <string name="menu_hold_short">apăsați lung</string>
+    <string name="menu_back">Înapoi la meniu</string>
+
+    <string name="appearance_title">Aspect</string>
+    <string name="appearance_tone">Ton</string>
+    <string name="appearance_font">Font</string>
+    <string name="appearance_size">Dimensiune</string>
+    <string name="appearance_margins">Margini</string>
+    <string name="appearance_spacing">Spațiere</string>
+    <string name="appearance_alignment">Aliniere</string>
+    <string name="alignment_left">La stânga</string>
+    <string name="alignment_justified">Justificat</string>
+    <string name="appearance_orientation">Ecran</string>
+    <string name="orientation_portrait">Vertical</string>
+    <string name="orientation_landscape">Orizontal, partea de sus la stânga</string>
+    <string name="orientation_reverse_portrait">Vertical, cu susul în jos</string>
+    <string name="orientation_reverse_landscape">Orizontal, partea de sus la dreapta</string>
+    <string name="appearance_brightness">Luminozitate</string>
+    <string name="brightness_system">Ca în sistem</string>
+    <string name="size_smaller">Text mai mic</string>
+    <string name="size_larger">Text mai mare</string>
+
+    <string name="tone_paper">Hârtie</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Noapte</string>
+    <string name="margins_narrow">Înguste</string>
+    <string name="margins_medium">Medii</string>
+    <string name="margins_wide">Late</string>
+
+    <!-- Setări -->
+    <string name="nav_back">Înapoi</string>
+    <string name="settings_title">Setări</string>
+    <string name="settings_reading">Citire</string>
+    <string name="settings_zones">Zone de atingere</string>
+    <string name="settings_zones_hint">Unde să atingeți pentru a întoarce paginile și a deschide meniul și unde să trageți când o carte derulează. Ecranul vertical și cel orizontal au zone separate: atingeți unul pentru a-l modifica.</string>
+    <string name="settings_zones_edit">Modifică</string>
+    <string name="settings_zones_upright">Ecran vertical</string>
+    <string name="settings_zones_sideways">Ecran orizontal</string>
+    <string name="zones_add">Adaugă o zonă</string>
+    <string name="zones_delete">Șterge zona</string>
+    <string name="zones_reset">Revino la zonele implicite</string>
+    <string name="zones_turn">Rotește ecranul</string>
+    <string name="zones_done">Gata</string>
+    <string name="settings_volume_keys">Întoarcere cu butoanele de volum</string>
+    <string name="settings_volume_keys_hint">Volum redus merge înainte, volum crescut merge înapoi</string>
+    <string name="settings_keys_only">Doar butoane</string>
+    <string name="settings_keys_only_hint">Ecranul ignoră atingerile. Meniul se deschide cu ambele butoane împreună sau cu gestul înapoi</string>
+    <string name="keys_only_hint_touch">Atingerile sunt oprite</string>
+    <string name="keys_only_hint_menu">Meniu: ambele butoane de volum</string>
+    <string name="settings_swipe_turns">Întoarcere prin glisare</string>
+    <string name="settings_swipe_turns_hint">În plus față de zonele de atingere</string>
+    <string name="settings_orientation">Orientarea ecranului</string>
+    <string name="settings_orientation_hint">Rotirea telefonului nu rotește ecranul. Opțiunea se găsește și în meniul de citire, sub Aa.</string>
+    <string name="settings_folders">Foldere cu cărți</string>
+    <string name="settings_folders_hint">Cărțile noi salvate în aceste foldere intră singure în bibliotecă.</string>
+    <string name="settings_folder_add">Conectează un folder</string>
+    <string name="settings_folder_remove">Deconectează %1$s</string>
+    <string name="settings_silence">Nu deranja</string>
+    <string name="settings_silence_granted">Acces acordat: cât citiți, notificările rămân silențioase. Apelurile și alarmele trec.</string>
+    <string name="settings_silence_denied">Fără acces: citiți cu notificările pornite.</string>
+    <string name="settings_silence_open">Deschide setările sistemului</string>
+    <string name="settings_ask_on_entry">Întreabă înainte de citire</string>
+    <string name="settings_ask_on_entry_hint">Explică permisiunea când deschideți o carte</string>
+    <string name="settings_send_log">Trimite jurnalul de erori</string>
+    <string name="settings_send_log_hint">Jurnalul rămâne pe telefon dacă nu îl trimiteți</string>
+    <string name="settings_about">Despre</string>
+    <string name="share_log_subject">Jurnalul de erori %1$s</string>
+    <string name="log_empty">Jurnalul de erori este gol.</string>
+
+    <string name="about_version">Versiunea %1$s</string>
+    <string name="about_offline">Funcționează fără internet. Fără analize, fără reclame.</string>
+    <string name="about_fonts">Fonturi</string>
+    <string name="about_libraries">Biblioteci</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Decupare margini</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Manual</string>
+    <string name="crop_none">Fără</string>
+    <string name="appearance_fixed_mode">Citire</string>
+    <string name="fixed_paged">Pe pagini</string>
+    <string name="fixed_continuous">Continuu</string>
+    <string name="about_app_license">Licența aplicației</string>
+    <string name="about_source">Software liber: îl puteți distribui și modifica conform GNU AGPL 3.0.</string>
+    <string name="crop_page">Pagina %1$d din %2$d</string>
+    <string name="crop_odd">Pagini impare</string>
+    <string name="crop_even">Pagini pare</string>
+    <string name="crop_previous">Pagina anterioară din această parte</string>
+    <string name="crop_next">Pagina următoare din această parte</string>
+    <string name="appearance_columns">Două coloane</string>
+    <string name="columns_split">Pe coloane</string>
+    <string name="columns_whole">Pagină întreagă</string>
+    <string name="fixed_scroll">Derulare</string>
+    <string name="zone_scroll">Derulare</string>
+    <string name="appearance_flow">Citire</string>
+    <string name="flow_pages">Pe pagini</string>
+    <string name="flow_scroll">Derulare</string>
+    <string name="zones_hint_select">Atingeți o zonă pentru a o alege, apoi trageți zona sau colțurile ei.</string>
+    <string name="zones_hint_last_menu">Ultima zonă de meniu rămâne: fără ea nu s-ar mai putea ieși din carte.</string>
+    <string name="zones_hint_last_scroll">Ultima zonă de derulare rămâne: fără ea o carte cu derulare nu s-ar mai putea mișca.</string>
+    <string name="zones_a11y_next">Alege zona următoare</string>
+    <string name="zones_a11y_left">Mută la stânga</string>
+    <string name="zones_a11y_right">Mută la dreapta</string>
+    <string name="zones_a11y_up">Mută în sus</string>
+    <string name="zones_a11y_down">Mută în jos</string>
+    <string name="zones_a11y_larger">Mărește</string>
+    <string name="zones_a11y_smaller">Micșorează</string>
+    <string name="crop_hint">Trageți marginile cadrului până la ce trebuie să rămână pe ecran.</string>
+    <string name="crop_a11y_smaller">Decupează mai mult pe toate laturile</string>
+    <string name="crop_a11y_larger">Decupează mai puțin pe toate laturile</string>
+    <string name="permission_denied">Accesul tot nu este activat, așa că notificările vor veni cât citiți.</string>
+    <string name="permission_retry">Încearcă din nou</string>
+    <string name="font_add">Adaugă un font</string>
+    <string name="font_remove">Elimină %1$s</string>
+    <string name="font_failed">Nu este un fișier de font pe care telefonul îl poate folosi. Fișierele TTF și OTF funcționează.</string>
+    <string name="font_delete_title">Eliminați fontul?</string>
+    <string name="font_delete_text">„%1$s” va fi eliminat din aplicație. Cărțile citite cu el revin la fontul inclus.</string>
+
+    <!-- Introducere la prima pornire -->
+    <string name="intro_skip">Omite</string>
+    <string name="intro_next">Mai departe</string>
+    <string name="intro_step">Pasul %1$d din %2$d</string>
+    <string name="intro_title">Cât citiți, telefonul este doar o carte</string>
+    <string name="intro_text">Deschideți o carte și telefonul tace. O închideți și e din nou telefon.</string>
+    <string name="intro_silence_label">Liniște.</string>
+    <string name="intro_silence_text">Notificările tac până nu mai citiți. Apelurile și alarmele trec.</string>
+    <string name="intro_page_label">Doar pagina.</string>
+    <string name="intro_page_text">Fără ceas, fără pictograme. Paginile se întorc din colțurile de jos ale ecranului sau cu butoanele de volum.</string>
+    <string name="intro_exit_label">Ieșire prin apăsare lungă.</string>
+    <string name="intro_exit_text">Pentru a închide cartea, țineți apăsat „%1$s” în meniu.</string>
+    <string name="intro_no_nagging">Fără mementouri, fără obiective, fără reclame.</string>
+    <string name="buttons_title">Întoarceți paginile cu butoanele de volum</string>
+    <string name="buttons_forward_text">Să verificăm dacă funcționează pe acest telefon. Apăsați butonul de volum cu care vreți să mergeți înainte.</string>
+    <string name="buttons_back_text">Acum apăsați-l pe celălalt: va merge înapoi.</string>
+    <string name="buttons_both_text">La final, apăsați-le pe amândouă odată. Când pagina răspunde doar butoanelor, așa se deschide meniul.</string>
+    <string name="buttons_same">Este același buton. Apăsați-l pe celălalt.</string>
+    <string name="buttons_row_forward">Înainte</string>
+    <string name="buttons_row_back">Înapoi</string>
+    <string name="buttons_row_menu">Meniu</string>
+    <string name="buttons_press_forward">apăsați un buton…</string>
+    <string name="buttons_press_back">apăsați-l pe celălalt…</string>
+    <string name="buttons_press_both">apăsați-le pe amândouă…</string>
+    <string name="buttons_later">urmează</string>
+    <string name="buttons_volume_up">volum sus</string>
+    <string name="buttons_volume_down">volum jos</string>
+    <string name="buttons_both">amândouă</string>
+    <string name="buttons_menu_by_touch">atingere în centru sau gestul înapoi</string>
+    <string name="buttons_skip">Nu merge? Omite</string>
+    <string name="buttons_skip_both">Nu le puteți apăsa pe amândouă? Omite pasul</string>
+    <string name="buttons_ready_title">Puteți citi doar cu butoane</string>
+    <string name="buttons_ready_text">Opriți atingerea și ecranul devine doar o pagină, ca la un e-reader. Atingeți-l sau sprijiniți degetul mare pe el: textul rămâne pe loc.</string>
+    <string name="buttons_ready_where">Activați în Setări → Citire → „%1$s”.</string>
+    <string name="buttons_work_title">Butoanele de volum funcționează</string>
+    <string name="buttons_work_text">Vor întoarce paginile în orice carte. Ambele împreună nu au mers, așa că meniul se deschide cu o atingere în centru sau cu gestul înapoi.</string>
+    <string name="buttons_skipped_title">Atunci întoarceți paginile prin atingere</string>
+    <string name="buttons_skipped_text">Cele două colțuri de jos ale ecranului întorc pagina, iar centrul deschide meniul. Atingerile în altă parte nu fac nimic, așa că țineți telefonul cum vă convine.</string>
+    <string name="buttons_skipped_why">Butoanele pot fi folosite de altă aplicație sau de o funcție de accesibilitate. Le puteți configura din nou în Setări → Citire.</string>
+    <string name="buttons_try_again">Încearcă din nou</string>
+    <string name="buttons_done">Gata</string>
+    <string name="buttons_picture">Un telefon cu butoane de volum, care afișează pagina %1$d</string>
+    <string name="intro_silence_title">Păstrați telefonul liniștit cât citiți</string>
+    <string name="intro_silence_body">Cât citiți, aplicația pornește pentru dvs. modul Nu deranja. Apelurile și alarmele trec. Închideți cartea și totul revine la normal.</string>
+    <string name="intro_silence_once">Android are nevoie de permisiunea dvs. pentru asta, o singură dată.</string>
+    <string name="intro_silence_next_screen">Pe ecranul următor</string>
+    <string name="intro_silence_find">Găsiți %1$s în listă, activați comutatorul, apoi reveniți aici.</string>
+    <string name="intro_silence_switch">Activați comutatorul pentru %1$s, apoi reveniți aici.</string>
+    <string name="intro_silence_denied">Accesul nu este încă activat, așa că notificările vor continua să vină cât citiți.</string>
+    <string name="intro_silence_where">Activați comutatorul de lângă %1$s. Pe unele telefoane, lista se numește „Acces la Nu deranja” sau „Acces la moduri”.</string>
+    <string name="intro_silence_later">Îl puteți activa mai târziu, în Setări.</string>
+    <string name="intro_done_title">Totul este gata</string>
+    <string name="intro_done_text">Cât timp o carte este deschisă, telefonul tace. Pentru a ieși din carte, țineți apăsat „%1$s” în meniu.</string>
+    <string name="intro_add_book">Adaugă o carte</string>
+    <string name="intro_open_book">Deschide cartea</string>
+    <string name="settings_buttons_setup">Configurează butoanele</string>
+    <string name="settings_buttons_setup_hint">Verifică-le și alege care merge înainte</string>
+    <string name="settings_volume_keys_hint_up">Volum crescut merge înainte, volum redus merge înapoi</string>
+</resources>

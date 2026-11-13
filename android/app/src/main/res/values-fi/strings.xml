@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kirjasto -->
+    <string name="library_continue">Jatka lukemista</string>
+    <string name="library_add_book">Lisää kirja</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown ja TXT</string>
+    <string name="library_add_description">Lisää kirjoja</string>
+    <string name="library_others">Muut kirjat</string>
+    <string name="library_settings">Asetukset</string>
+    <string name="library_importing">Lisätään kirjaa…</string>
+    <string name="library_importing_many">Lisätään kirjoja: %1$d / %2$d</string>
+    <string name="library_percent">%1$d %%</string>
+    <string name="library_missing">ei tiedostoa</string>
+
+    <string name="card_format">Muoto</string>
+    <string name="card_size">Koko</string>
+    <string name="card_added">Lisätty</string>
+    <string name="card_delete">Poista kirjastosta</string>
+    <string name="card_close">Sulje</string>
+    <string name="delete_title">Poistetaanko kirja?</string>
+    <string name="delete_text">”%1$s” ja sovelluksen sisällä oleva kopio sen tiedostosta poistetaan. Alkuperäinen tiedosto säilyy paikallaan.</string>
+    <string name="delete_confirm">Poista</string>
+    <string name="cancel">Peru</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Lue</string>
+
+    <string name="open_failed">Tiedostoa ei voitu avata: muotoa ei tueta tai tiedosto on vioittunut.</string>
+    <string name="import_failed_io">Tiedostoa ei voitu lukea. Jos se tuli toisesta sovelluksesta, tallenna se puhelimeen ja lisää se ”+”-painikkeella.</string>
+    <string name="already_in_library">”%1$s” on jo kirjastossa.</string>
+    <string name="nothing_to_open">Tässä ei ole avattavaa tiedostoa. Jaa itse kirjatiedosto.</string>
+    <string name="book_missing">Kirjan ”%1$s” tiedostoa ei ole tällä laitteella. Lisää sama tiedosto uudelleen, niin kirja palaa samaan kohtaan.</string>
+    <string name="open_failed_reading">Kirjaa ei voitu avata: tiedosto on vioittunut tai sitä ei voi enää lukea.</string>
+    <string name="reopen_failed">Sovellus sulkeutui odottamatta, kun kirjaasi avattiin uudelleen. Lukutila on pois päältä; kirja on kirjastossa.</string>
+    <string name="page_failed">Kirjan tätä osaa ei voitu taittaa. Voit jatkaa sisällysluettelosta.</string>
+
+    <!-- Käyttöoikeus -->
+    <string name="permission_title">Jotta puhelin pysyy hiljaa lukiessasi</string>
+    <string name="permission_text">Lukiessasi sovellus ottaa Älä häiritse -tilan käyttöön. Puhelut ja herätykset kuuluvat silti. Kun lopetat, kaikki palaa ennalleen. Ota seuraavalla näytöllä käyttöön tämän sovelluksen kytkin.</string>
+    <string name="permission_allow">Salli</string>
+    <string name="permission_skip">Lue ilman</string>
+
+    <!-- Rituaalit -->
+    <string name="ritual_silence_on">Ilmoitukset ovat pois, kunnes lopetat lukemisen</string>
+    <string name="ritual_silence_back">Ilmoitukset ovat taas päällä</string>
+    <string name="ritual_silence_still_on">Tila ”%1$s” voi olla vielä päällä: sovelluksella ei ole enää käyttöoikeutta sen sammuttamiseen. Voit sammuttaa sen pika-asetuksista.</string>
+    <string name="ritual_read_for">Luit %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuutin</item>
+        <item quantity="other">%d minuuttia</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d tunnin</item>
+        <item quantity="other">%d tuntia</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Sivu -->
+    <string name="zone_back">Takaisin</string>
+    <string name="zone_menu">Valikko</string>
+    <string name="zone_forward">Eteenpäin</string>
+    <string name="end_of_book">Loppu</string>
+    <string name="battery_low">Akku vähissä</string>
+    <string name="a11y_next_page">Seuraava sivu</string>
+    <string name="a11y_previous_page">Edellinen sivu</string>
+
+    <!-- Valikko -->
+    <string name="menu_progress">Luettu %1$d %%</string>
+    <string name="menu_page_of">Sivu %1$d / %2$d</string>
+    <string name="menu_seek">Kohta kirjassa</string>
+    <string name="menu_back_to_page">Takaisin sivulle %1$d</string>
+    <string name="menu_back_to_percent">Takaisin kohtaan %1$d %%</string>
+    <string name="menu_contents">Sisältö</string>
+    <string name="menu_go_to">Siirry</string>
+    <string name="menu_no_contents">Tässä kirjassa ei ole sisällysluetteloa</string>
+    <string name="menu_bookmarks">Kirjanmerkit</string>
+    <string name="menu_search">Haku</string>
+    <string name="search_hint">Hae kirjasta</string>
+    <string name="search_nothing">Ei tuloksia</string>
+    <string name="menu_no_bookmarks">Ei vielä kirjanmerkkejä. Valikon nauhapainike merkitsee sivun, jolla olet.</string>
+    <string name="bookmark_add">Lisää tälle sivulle kirjanmerkki</string>
+    <string name="bookmark_remove_here">Poista tämän sivun kirjanmerkki</string>
+    <string name="bookmark_remove">Poista kirjanmerkki</string>
+    <string name="bookmark_page">Sivu %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Poistu</string>
+    <string name="menu_hold_hint">Poistu pitämällä painettuna</string>
+    <string name="menu_hold_short">pidä</string>
+    <string name="menu_back">Takaisin valikkoon</string>
+
+    <string name="appearance_title">Ulkoasu</string>
+    <string name="appearance_tone">Sävy</string>
+    <string name="appearance_font">Fontti</string>
+    <string name="appearance_size">Koko</string>
+    <string name="appearance_margins">Marginaalit</string>
+    <string name="appearance_spacing">Riviväli</string>
+    <string name="appearance_alignment">Tasaus</string>
+    <string name="alignment_left">Vasen</string>
+    <string name="alignment_justified">Tasattu</string>
+    <string name="appearance_orientation">Näyttö</string>
+    <string name="orientation_portrait">Pysty</string>
+    <string name="orientation_landscape">Vaaka, yläreuna vasemmalle</string>
+    <string name="orientation_reverse_portrait">Pysty, ylösalaisin</string>
+    <string name="orientation_reverse_landscape">Vaaka, yläreuna oikealle</string>
+    <string name="appearance_brightness">Kirkkaus</string>
+    <string name="brightness_system">Kuten järjestelmässä</string>
+    <string name="size_smaller">Pienempi teksti</string>
+    <string name="size_larger">Suurempi teksti</string>
+
+    <string name="tone_paper">Paperi</string>
+    <string name="tone_sepia">Seepia</string>
+    <string name="tone_night">Yö</string>
+    <string name="margins_narrow">Kapeat</string>
+    <string name="margins_medium">Keskileveät</string>
+    <string name="margins_wide">Leveät</string>
+
+    <!-- Asetukset -->
+    <string name="nav_back">Takaisin</string>
+    <string name="settings_title">Asetukset</string>
+    <string name="settings_reading">Lukeminen</string>
+    <string name="settings_zones">Napautusalueet</string>
+    <string name="settings_zones_hint">Mihin napautat selataksesi ja avataksesi valikon, ja mistä vedät, kun kirja vierittyy. Pystyllä ja vaakanäytöllä on omat alueensa: muuta aluetta napauttamalla sitä.</string>
+    <string name="settings_zones_edit">Muokkaa</string>
+    <string name="settings_zones_upright">Pystynäyttö</string>
+    <string name="settings_zones_sideways">Vaakanäyttö</string>
+    <string name="zones_add">Lisää alue</string>
+    <string name="zones_delete">Poista alue</string>
+    <string name="zones_reset">Takaisin oletusalueisiin</string>
+    <string name="zones_turn">Käännä näyttö</string>
+    <string name="zones_done">Valmis</string>
+    <string name="settings_volume_keys">Selaa äänenvoimakkuuspainikkeilla</string>
+    <string name="settings_volume_keys_hint">Hiljennys siirtää eteenpäin, voimistus taaksepäin</string>
+    <string name="settings_keys_only">Vain painikkeet</string>
+    <string name="settings_keys_only_hint">Näyttö ei reagoi kosketukseen. Molemmat painikkeet yhdessä avaavat valikon, samoin takaisin-ele</string>
+    <string name="keys_only_hint_touch">Kosketus on pois</string>
+    <string name="keys_only_hint_menu">Valikko: molemmat äänenvoimakkuuspainikkeet</string>
+    <string name="settings_swipe_turns">Selaa pyyhkäisemällä</string>
+    <string name="settings_swipe_turns_hint">Napautusalueiden lisäksi</string>
+    <string name="settings_orientation">Näytön suunta</string>
+    <string name="settings_orientation_hint">Puhelimen kääntäminen ei käännä näyttöä. Löytyy myös lukuvalikosta, Aa:n alta.</string>
+    <string name="settings_folders">Kirjakansiot</string>
+    <string name="settings_folders_hint">Näihin kansioihin tallennetut uudet kirjat tulevat kirjastoon itsestään.</string>
+    <string name="settings_folder_add">Yhdistä kansio</string>
+    <string name="settings_folder_remove">Katkaise yhteys: %1$s</string>
+    <string name="settings_silence">Älä häiritse</string>
+    <string name="settings_silence_granted">Käyttöoikeus annettu: ilmoitukset pysyvät hiljaa lukiessasi. Puhelut ja herätykset kuuluvat.</string>
+    <string name="settings_silence_denied">Ei käyttöoikeutta: luet ilmoitusten kanssa.</string>
+    <string name="settings_silence_open">Avaa järjestelmäasetukset</string>
+    <string name="settings_ask_on_entry">Kysy ennen lukemista</string>
+    <string name="settings_ask_on_entry_hint">Selitä käyttöoikeus, kun avaat kirjan</string>
+    <string name="settings_send_log">Lähetä virheloki</string>
+    <string name="settings_send_log_hint">Loki pysyy puhelimessa, ellet lähetä sitä</string>
+    <string name="settings_about">Tietoja</string>
+    <string name="share_log_subject">%1$s: virheloki</string>
+    <string name="log_empty">Virheloki on tyhjä.</string>
+
+    <string name="about_version">Versio %1$s</string>
+    <string name="about_offline">Toimii ilman internetiä. Ei analytiikkaa, ei mainoksia.</string>
+    <string name="about_fonts">Fontit</string>
+    <string name="about_libraries">Kirjastot</string>
+
+    <!-- Maksumuuri -->
+    <string name="appearance_crop">Rajaa marginaalit</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Käsin</string>
+    <string name="crop_none">Ei</string>
+    <string name="appearance_fixed_mode">Lukeminen</string>
+    <string name="fixed_paged">Sivuittain</string>
+    <string name="fixed_continuous">Jatkuva</string>
+    <string name="about_app_license">Sovelluksen lisenssi</string>
+    <string name="about_source">Vapaa ohjelmisto: voit jakaa ja muokata sitä GNU AGPL 3.0 -lisenssillä.</string>
+    <string name="crop_page">Sivu %1$d / %2$d</string>
+    <string name="crop_odd">Parittomat sivut</string>
+    <string name="crop_even">Parilliset sivut</string>
+    <string name="crop_previous">Tämän puolen edellinen sivu</string>
+    <string name="crop_next">Tämän puolen seuraava sivu</string>
+    <string name="appearance_columns">Kaksi saraketta</string>
+    <string name="columns_split">Sarake kerrallaan</string>
+    <string name="columns_whole">Koko sivu</string>
+    <string name="fixed_scroll">Vieritys</string>
+    <string name="zone_scroll">Vieritä</string>
+    <string name="appearance_flow">Lukeminen</string>
+    <string name="flow_pages">Sivuittain</string>
+    <string name="flow_scroll">Vieritys</string>
+    <string name="zones_hint_select">Valitse alue napauttamalla sitä ja vedä sitten aluetta tai sen kulmia.</string>
+    <string name="zones_hint_last_menu">Viimeinen valikkoalue jää: ilman sitä kirjasta ei pääsisi pois.</string>
+    <string name="zones_hint_last_scroll">Viimeinen vieritysalue jää: ilman sitä vierittyvä kirja ei liikkuisi.</string>
+    <string name="zones_a11y_next">Valitse seuraava alue</string>
+    <string name="zones_a11y_left">Siirrä vasemmalle</string>
+    <string name="zones_a11y_right">Siirrä oikealle</string>
+    <string name="zones_a11y_up">Siirrä ylös</string>
+    <string name="zones_a11y_down">Siirrä alas</string>
+    <string name="zones_a11y_larger">Suurenna</string>
+    <string name="zones_a11y_smaller">Pienennä</string>
+    <string name="crop_hint">Vedä kehyksen reunat siihen, mikä näytöllä saa jäädä.</string>
+    <string name="crop_a11y_smaller">Rajaa enemmän joka puolelta</string>
+    <string name="crop_a11y_larger">Rajaa vähemmän joka puolelta</string>
+    <string name="permission_denied">Käyttöoikeus on yhä pois, joten ilmoituksia tulee lukiessasi.</string>
+    <string name="permission_retry">Yritä uudelleen</string>
+    <string name="font_add">Lisää fontti</string>
+    <string name="font_remove">Poista %1$s</string>
+    <string name="font_failed">Tämä ei ole fonttitiedosto, jota puhelin voi käyttää. TTF- ja OTF-tiedostot toimivat.</string>
+    <string name="font_delete_title">Poistetaanko fontti?</string>
+    <string name="font_delete_text">”%1$s” poistetaan sovelluksesta. Sillä luetut kirjat palaavat mukana tulleeseen fonttiin.</string>
+
+    <!-- Esittely -->
+    <string name="intro_skip">Ohita</string>
+    <string name="intro_next">Seuraava</string>
+    <string name="intro_step">Vaihe %1$d / %2$d</string>
+    <string name="intro_title">Lukiessasi puhelimesi on pelkkä kirja</string>
+    <string name="intro_text">Avaa kirja, ja puhelin hiljenee. Sulje se, ja se on taas puhelin.</string>
+    <string name="intro_silence_label">Hiljaisuus.</string>
+    <string name="intro_silence_text">Ilmoitukset pysyvät hiljaa, kunnes lopetat lukemisen. Puhelut ja herätykset kuuluvat silti.</string>
+    <string name="intro_page_label">Vain sivu.</string>
+    <string name="intro_page_text">Ei kelloa, ei kuvakkeita. Selaa näytön alakulmista tai äänenvoimakkuuspainikkeilla.</string>
+    <string name="intro_exit_label">Poistu pitämällä painettuna.</string>
+    <string name="intro_exit_text">Sulje kirja pitämällä valikon ”%1$s”-painiketta painettuna.</string>
+    <string name="intro_no_nagging">Ei muistutuksia, ei tavoitteita, ei mainoksia.</string>
+    <string name="buttons_title">Selaa äänenvoimakkuuspainikkeilla</string>
+    <string name="buttons_forward_text">Tarkistetaan, että ne toimivat tässä puhelimessa. Paina sitä äänenvoimakkuuspainiketta, jolla haluat siirtyä eteenpäin.</string>
+    <string name="buttons_back_text">Paina nyt toista: se siirtää taaksepäin.</string>
+    <string name="buttons_both_text">Paina lopuksi molempia yhtä aikaa. Kun sivu vastaa vain painikkeisiin, se avaa valikon.</string>
+    <string name="buttons_same">Tämä on sama painike. Paina toista.</string>
+    <string name="buttons_row_forward">Eteenpäin</string>
+    <string name="buttons_row_back">Takaisin</string>
+    <string name="buttons_row_menu">Valikko</string>
+    <string name="buttons_press_forward">paina painiketta…</string>
+    <string name="buttons_press_back">paina toista…</string>
+    <string name="buttons_press_both">paina molempia yhtä aikaa…</string>
+    <string name="buttons_later">seuraavaksi</string>
+    <string name="buttons_volume_up">voimistus</string>
+    <string name="buttons_volume_down">hiljennys</string>
+    <string name="buttons_both">molemmat yhdessä</string>
+    <string name="buttons_menu_by_touch">napauta keskeltä tai takaisin-ele</string>
+    <string name="buttons_skip">Eikö toimi? Ohita</string>
+    <string name="buttons_skip_both">Etkö voi painaa molempia? Ohita tämä vaihe</string>
+    <string name="buttons_ready_title">Voit lukea pelkillä painikkeilla</string>
+    <string name="buttons_ready_text">Poista kosketus käytöstä, niin näytöstä tulee pelkkä sivu, kuten lukulaitteessa. Napauta sitä tai lepuuta peukaloa sen päällä: teksti pysyy paikallaan.</string>
+    <string name="buttons_ready_where">Ota ”%1$s” käyttöön kohdassa Asetukset → Lukeminen.</string>
+    <string name="buttons_work_title">Äänenvoimakkuuspainikkeet toimivat</string>
+    <string name="buttons_work_text">Ne selaavat jokaisessa kirjassa. Molemmat yhdessä eivät toimineet, joten valikko aukeaa napauttamalla keskeltä tai takaisin-eleellä.</string>
+    <string name="buttons_skipped_title">Selaa sitten napauttamalla</string>
+    <string name="buttons_skipped_text">Näytön kaksi alakulmaa selaavat, ja keskikohta avaa valikon. Muualle napauttaminen ei tee mitään, joten pidä puhelinta miten haluat.</string>
+    <string name="buttons_skipped_why">Jokin toinen sovellus tai esteettömyystoiminto saattaa käyttää painikkeita. Voit määrittää ne uudelleen kohdassa Asetukset → Lukeminen.</string>
+    <string name="buttons_try_again">Yritä uudelleen</string>
+    <string name="buttons_done">Valmis</string>
+    <string name="buttons_picture">Puhelin äänenvoimakkuuspainikkeineen, näytöllä sivu %1$d</string>
+    <string name="intro_silence_title">Pidä puhelin hiljaa lukiessasi</string>
+    <string name="intro_silence_body">Lukiessasi sovellus ottaa Älä häiritse -tilan käyttöön puolestasi. Puhelut ja herätykset kuuluvat silti. Sulje kirja, niin kaikki palaa normaaliksi.</string>
+    <string name="intro_silence_once">Android tarvitsee tähän luvan, vain kerran.</string>
+    <string name="intro_silence_next_screen">Seuraavalla näytöllä</string>
+    <string name="intro_silence_find">Etsi %1$s luettelosta, ota kytkin käyttöön ja palaa sitten tänne.</string>
+    <string name="intro_silence_switch">Ota käyttöön kohteen %1$s kytkin ja palaa sitten tänne.</string>
+    <string name="intro_silence_denied">Käyttöoikeus ei ole vielä päällä, joten ilmoituksia tulee yhä lukiessasi.</string>
+    <string name="intro_silence_where">Ota käyttöön kohteen %1$s vieressä oleva kytkin. Joissakin puhelimissa luettelon nimi on ”Älä häiritse -käyttöoikeus” tai ”Tilojen käyttöoikeus”.</string>
+    <string name="intro_silence_later">Voit ottaa sen käyttöön myöhemmin Asetuksissa.</string>
+    <string name="intro_done_title">Kaikki on valmista</string>
+    <string name="intro_done_text">Kun kirja on auki, puhelimesi pysyy hiljaa. Poistu kirjasta pitämällä valikon ”%1$s”-painiketta painettuna.</string>
+    <string name="intro_add_book">Lisää kirja</string>
+    <string name="intro_open_book">Avaa kirja</string>
+    <string name="settings_buttons_setup">Määritä painikkeet</string>
+    <string name="settings_buttons_setup_hint">Tarkista ne ja valitse, kumpi siirtää eteenpäin</string>
+    <string name="settings_volume_keys_hint_up">Voimistus siirtää eteenpäin, hiljennys taaksepäin</string>
+</resources>

@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bibliotheek -->
+    <string name="library_continue">Verder lezen</string>
+    <string name="library_add_book">Boek toevoegen</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown en TXT</string>
+    <string name="library_add_description">Boeken toevoegen</string>
+    <string name="library_others">Andere boeken</string>
+    <string name="library_settings">Instellingen</string>
+    <string name="library_importing">Boek wordt toegevoegd…</string>
+    <string name="library_importing_many">Boeken toevoegen: %1$d van %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">geen bestand</string>
+
+    <string name="card_format">Indeling</string>
+    <string name="card_size">Grootte</string>
+    <string name="card_added">Toegevoegd</string>
+    <string name="card_delete">Uit bibliotheek verwijderen</string>
+    <string name="card_close">Sluiten</string>
+    <string name="delete_title">Boek verwijderen?</string>
+    <string name="delete_text">‘%1$s’ en de kopie van het bestand in de app worden verwijderd. Het originele bestand blijft waar het is.</string>
+    <string name="delete_confirm">Verwijderen</string>
+    <string name="cancel">Annuleren</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Lezen</string>
+
+    <string name="open_failed">Kan het bestand niet openen: de indeling wordt niet ondersteund of het bestand is beschadigd.</string>
+    <string name="import_failed_io">Kan het bestand niet lezen. Komt het uit een andere app? Sla het dan op op je telefoon en voeg het toe met ‘+’.</string>
+    <string name="already_in_library">‘%1$s’ staat al in de bibliotheek.</string>
+    <string name="nothing_to_open">Hier is geen bestand om te openen. Deel het boekbestand zelf.</string>
+    <string name="book_missing">Het bestand van ‘%1$s’ staat niet op dit apparaat. Voeg hetzelfde bestand opnieuw toe en het boek staat weer op dezelfde plek.</string>
+    <string name="open_failed_reading">Kan het boek niet openen: het bestand is beschadigd of kan niet meer worden gelezen.</string>
+    <string name="reopen_failed">De app is onverwacht gestopt bij het opnieuw openen van je boek. De leesmodus is uit; het boek staat in de bibliotheek.</string>
+    <string name="page_failed">Dit deel van het boek kon niet worden opgemaakt. Je kunt verdergaan via de inhoud.</string>
+
+    <!-- Toestemming -->
+    <string name="permission_title">Zodat je telefoon stil blijft terwijl je leest</string>
+    <string name="permission_text">Terwijl je leest, zet de app Niet storen aan. Oproepen en wekkers komen nog wel door. Als je klaar bent, is alles weer zoals het was. Zet op het volgende scherm de schakelaar voor deze app aan.</string>
+    <string name="permission_allow">Toestaan</string>
+    <string name="permission_skip">Zonder lezen</string>
+
+    <!-- Rituelen -->
+    <string name="ritual_silence_on">Meldingen staan uit tot je klaar bent met lezen</string>
+    <string name="ritual_silence_back">Meldingen staan weer aan</string>
+    <string name="ritual_silence_still_on">De modus ‘%1$s’ staat misschien nog aan: de app heeft geen toegang meer om hem uit te zetten. Je kunt hem uitzetten via de snelle instellingen.</string>
+    <string name="ritual_read_for">Je hebt %1$s gelezen</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuut</item>
+        <item quantity="other">%d minuten</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d uur</item>
+        <item quantity="other">%d uur</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s en %2$s</string>
+
+    <!-- Pagina -->
+    <string name="zone_back">Terug</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Vooruit</string>
+    <string name="end_of_book">Einde</string>
+    <string name="battery_low">Accu bijna leeg</string>
+    <string name="a11y_next_page">Volgende pagina</string>
+    <string name="a11y_previous_page">Vorige pagina</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">%1$d%% gelezen</string>
+    <string name="menu_page_of">Pagina %1$d van %2$d</string>
+    <string name="menu_seek">Plek in het boek</string>
+    <string name="menu_back_to_page">Terug naar pagina %1$d</string>
+    <string name="menu_back_to_percent">Terug naar %1$d%%</string>
+    <string name="menu_contents">Inhoud</string>
+    <string name="menu_go_to">Ga naar</string>
+    <string name="menu_no_contents">Dit boek heeft geen inhoudsopgave</string>
+    <string name="menu_bookmarks">Bladwijzers</string>
+    <string name="menu_search">Zoeken</string>
+    <string name="search_hint">Zoeken in het boek</string>
+    <string name="search_nothing">Niets gevonden</string>
+    <string name="menu_no_bookmarks">Nog geen bladwijzers. Met de lintknop in het menu markeer je de pagina waarop je bent.</string>
+    <string name="bookmark_add">Bladwijzer op deze pagina plaatsen</string>
+    <string name="bookmark_remove_here">Bladwijzer van deze pagina verwijderen</string>
+    <string name="bookmark_remove">Bladwijzer verwijderen</string>
+    <string name="bookmark_page">Pagina %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Stoppen</string>
+    <string name="menu_hold_hint">Houd ingedrukt om te stoppen</string>
+    <string name="menu_hold_short">houd vast</string>
+    <string name="menu_back">Terug naar het menu</string>
+
+    <string name="appearance_title">Weergave</string>
+    <string name="appearance_tone">Tint</string>
+    <string name="appearance_font">Lettertype</string>
+    <string name="appearance_size">Grootte</string>
+    <string name="appearance_margins">Marges</string>
+    <string name="appearance_spacing">Regelafstand</string>
+    <string name="appearance_alignment">Uitlijning</string>
+    <string name="alignment_left">Links</string>
+    <string name="alignment_justified">Uitgevuld</string>
+    <string name="appearance_orientation">Scherm</string>
+    <string name="orientation_portrait">Staand</string>
+    <string name="orientation_landscape">Liggend, boven links</string>
+    <string name="orientation_reverse_portrait">Staand, ondersteboven</string>
+    <string name="orientation_reverse_landscape">Liggend, boven rechts</string>
+    <string name="appearance_brightness">Helderheid</string>
+    <string name="brightness_system">Zoals in het systeem</string>
+    <string name="size_smaller">Kleinere tekst</string>
+    <string name="size_larger">Grotere tekst</string>
+
+    <string name="tone_paper">Papier</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Nacht</string>
+    <string name="margins_narrow">Smal</string>
+    <string name="margins_medium">Middel</string>
+    <string name="margins_wide">Breed</string>
+
+    <!-- Instellingen -->
+    <string name="nav_back">Terug</string>
+    <string name="settings_title">Instellingen</string>
+    <string name="settings_reading">Lezen</string>
+    <string name="settings_zones">Tikzones</string>
+    <string name="settings_zones_hint">Waar je tikt om te bladeren en het menu te openen, en waar je sleept als een boek scrolt. Staande en liggende schermen hebben elk eigen zones: tik op een scherm om het te wijzigen.</string>
+    <string name="settings_zones_edit">Wijzig</string>
+    <string name="settings_zones_upright">Staand scherm</string>
+    <string name="settings_zones_sideways">Liggend scherm</string>
+    <string name="zones_add">Zone toevoegen</string>
+    <string name="zones_delete">Zone verwijderen</string>
+    <string name="zones_reset">Terug naar standaardzones</string>
+    <string name="zones_turn">Scherm draaien</string>
+    <string name="zones_done">Klaar</string>
+    <string name="settings_volume_keys">Bladeren met volumeknoppen</string>
+    <string name="settings_volume_keys_hint">Volume omlaag gaat vooruit, volume omhoog gaat terug</string>
+    <string name="settings_keys_only">Alleen knoppen</string>
+    <string name="settings_keys_only_hint">Het scherm negeert aanrakingen. Beide knoppen samen openen het menu, net als het teruggebaar</string>
+    <string name="keys_only_hint_touch">Aanraken staat uit</string>
+    <string name="keys_only_hint_menu">Menu: beide volumeknoppen</string>
+    <string name="settings_swipe_turns">Bladeren met vegen</string>
+    <string name="settings_swipe_turns_hint">Naast de tikzones</string>
+    <string name="settings_orientation">Schermstand</string>
+    <string name="settings_orientation_hint">Het draaien van de telefoon draait het scherm niet mee. Ook in het leesmenu, onder Aa.</string>
+    <string name="settings_folders">Boekenmappen</string>
+    <string name="settings_folders_hint">Nieuwe boeken die je in deze mappen opslaat, komen vanzelf in de bibliotheek.</string>
+    <string name="settings_folder_add">Map koppelen</string>
+    <string name="settings_folder_remove">%1$s ontkoppelen</string>
+    <string name="settings_silence">Niet storen</string>
+    <string name="settings_silence_granted">Toegang verleend: meldingen blijven stil terwijl je leest. Oproepen en wekkers komen door.</string>
+    <string name="settings_silence_denied">Geen toegang: je leest met meldingen.</string>
+    <string name="settings_silence_open">Systeeminstellingen openen</string>
+    <string name="settings_ask_on_entry">Vragen voor het lezen</string>
+    <string name="settings_ask_on_entry_hint">De toestemming uitleggen bij het openen van een boek</string>
+    <string name="settings_send_log">Foutenlogboek versturen</string>
+    <string name="settings_send_log_hint">Het logboek blijft op de telefoon tenzij je het verstuurt</string>
+    <string name="settings_about">Over</string>
+    <string name="share_log_subject">Foutenlogboek van %1$s</string>
+    <string name="log_empty">Het foutenlogboek is leeg.</string>
+
+    <string name="about_version">Versie %1$s</string>
+    <string name="about_offline">Werkt zonder internet. Geen analyse, geen advertenties.</string>
+    <string name="about_fonts">Lettertypen</string>
+    <string name="about_libraries">Bibliotheken</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Marges bijsnijden</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Handmatig</string>
+    <string name="crop_none">Geen</string>
+    <string name="appearance_fixed_mode">Lezen</string>
+    <string name="fixed_paged">Per pagina</string>
+    <string name="fixed_continuous">Doorlopend</string>
+    <string name="about_app_license">App-licentie</string>
+    <string name="about_source">Vrije software: je mag haar delen en wijzigen onder de GNU AGPL 3.0.</string>
+    <string name="crop_page">Pagina %1$d van %2$d</string>
+    <string name="crop_odd">Oneven pagina’s</string>
+    <string name="crop_even">Even pagina’s</string>
+    <string name="crop_previous">Vorige pagina van deze kant</string>
+    <string name="crop_next">Volgende pagina van deze kant</string>
+    <string name="appearance_columns">Twee kolommen</string>
+    <string name="columns_split">Kolom voor kolom</string>
+    <string name="columns_whole">Hele pagina</string>
+    <string name="fixed_scroll">Scrollen</string>
+    <string name="zone_scroll">Scroll</string>
+    <string name="appearance_flow">Lezen</string>
+    <string name="flow_pages">Per pagina</string>
+    <string name="flow_scroll">Scrollen</string>
+    <string name="zones_hint_select">Tik op een zone om hem te kiezen en sleep dan de zone of zijn hoeken.</string>
+    <string name="zones_hint_last_menu">De laatste menuzone blijft: zonder die zou je een boek niet kunnen verlaten.</string>
+    <string name="zones_hint_last_scroll">De laatste scrollzone blijft: zonder die zou een scrollend boek niet kunnen bewegen.</string>
+    <string name="zones_a11y_next">Volgende zone kiezen</string>
+    <string name="zones_a11y_left">Naar links</string>
+    <string name="zones_a11y_right">Naar rechts</string>
+    <string name="zones_a11y_up">Omhoog</string>
+    <string name="zones_a11y_down">Omlaag</string>
+    <string name="zones_a11y_larger">Groter maken</string>
+    <string name="zones_a11y_smaller">Kleiner maken</string>
+    <string name="crop_hint">Sleep de randen van het kader naar wat op het scherm moet blijven.</string>
+    <string name="crop_a11y_smaller">Aan alle kanten meer bijsnijden</string>
+    <string name="crop_a11y_larger">Aan alle kanten minder bijsnijden</string>
+    <string name="permission_denied">De toegang staat nog uit, dus je krijgt meldingen terwijl je leest.</string>
+    <string name="permission_retry">Opnieuw proberen</string>
+    <string name="font_add">Lettertype toevoegen</string>
+    <string name="font_remove">%1$s verwijderen</string>
+    <string name="font_failed">Dit is geen lettertypebestand dat deze telefoon kan gebruiken. TTF- en OTF-bestanden werken.</string>
+    <string name="font_delete_title">Lettertype verwijderen?</string>
+    <string name="font_delete_text">‘%1$s’ wordt uit de app verwijderd. Boeken die erin gelezen werden, gaan terug naar het meegeleverde lettertype.</string>
+
+    <!-- Introductie -->
+    <string name="intro_skip">Overslaan</string>
+    <string name="intro_next">Volgende</string>
+    <string name="intro_step">Stap %1$d van %2$d</string>
+    <string name="intro_title">Terwijl je leest, is je telefoon gewoon een boek</string>
+    <string name="intro_text">Open een boek en je telefoon wordt stil. Sluit het, en het is weer een telefoon.</string>
+    <string name="intro_silence_label">Stilte.</string>
+    <string name="intro_silence_text">Meldingen blijven stil tot je stopt met lezen. Oproepen en wekkers komen nog wel door.</string>
+    <string name="intro_page_label">Alleen de pagina.</string>
+    <string name="intro_page_text">Geen klok, geen pictogrammen. Blader met de onderste hoeken van het scherm of met de volumeknoppen.</string>
+    <string name="intro_exit_label">Houd vast om te stoppen.</string>
+    <string name="intro_exit_text">Om het boek te sluiten, houd je ‘%1$s’ in het menu ingedrukt.</string>
+    <string name="intro_no_nagging">Geen herinneringen, geen doelen, geen advertenties.</string>
+    <string name="buttons_title">Bladeren met de volumeknoppen</string>
+    <string name="buttons_forward_text">Laten we controleren of ze op deze telefoon werken. Druk op de volumeknop waarmee je vooruit wilt bladeren.</string>
+    <string name="buttons_back_text">Druk nu op de andere: die bladert terug.</string>
+    <string name="buttons_both_text">Druk als laatste op beide tegelijk. Als de pagina alleen op de knoppen reageert, opent dat het menu.</string>
+    <string name="buttons_same">Dat is dezelfde knop. Druk op de andere.</string>
+    <string name="buttons_row_forward">Vooruit</string>
+    <string name="buttons_row_back">Terug</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">druk op een knop…</string>
+    <string name="buttons_press_back">druk op de andere…</string>
+    <string name="buttons_press_both">druk op beide tegelijk…</string>
+    <string name="buttons_later">straks</string>
+    <string name="buttons_volume_up">volume omhoog</string>
+    <string name="buttons_volume_down">volume omlaag</string>
+    <string name="buttons_both">beide samen</string>
+    <string name="buttons_menu_by_touch">tik op midden of teruggebaar</string>
+    <string name="buttons_skip">Werkt het niet? Overslaan</string>
+    <string name="buttons_skip_both">Kun je niet beide indrukken? Sla deze stap over</string>
+    <string name="buttons_ready_title">Je kunt nu alleen met knoppen lezen</string>
+    <string name="buttons_ready_text">Zet aanraken uit en het scherm is alleen nog een pagina, zoals op een e-reader. Tik erop of leg je duim erop: de tekst blijft staan.</string>
+    <string name="buttons_ready_where">Zet ‘%1$s’ aan via Instellingen → Lezen.</string>
+    <string name="buttons_work_title">Volumeknoppen werken</string>
+    <string name="buttons_work_text">Ze bladeren in elk boek. Beide samen werkte niet, dus het menu opent met een tik op het midden of met het teruggebaar.</string>
+    <string name="buttons_skipped_title">Blader dan met tikken</string>
+    <string name="buttons_skipped_text">De twee onderste hoeken van het scherm bladeren, het midden opent het menu. Tikken ergens anders doet niets, dus houd je telefoon vast zoals je wilt.</string>
+    <string name="buttons_skipped_why">Misschien gebruikt een andere app of een toegankelijkheidsfunctie de knoppen. Je kunt ze opnieuw instellen via Instellingen → Lezen.</string>
+    <string name="buttons_try_again">Opnieuw proberen</string>
+    <string name="buttons_done">Klaar</string>
+    <string name="buttons_picture">Een telefoon met volumeknoppen, met pagina %1$d</string>
+    <string name="intro_silence_title">Houd je telefoon stil terwijl je leest</string>
+    <string name="intro_silence_body">Terwijl je leest, zet de app Niet storen voor je aan. Oproepen en wekkers komen nog wel door. Sluit het boek en alles is weer normaal.</string>
+    <string name="intro_silence_once">Android heeft hiervoor je toestemming nodig, één keer.</string>
+    <string name="intro_silence_next_screen">Op het volgende scherm</string>
+    <string name="intro_silence_find">Zoek %1$s in de lijst, zet de schakelaar aan en kom dan hier terug.</string>
+    <string name="intro_silence_switch">Zet de schakelaar voor %1$s aan en kom dan hier terug.</string>
+    <string name="intro_silence_denied">De toegang staat nog niet aan, dus je krijgt nog meldingen terwijl je leest.</string>
+    <string name="intro_silence_where">Zet de schakelaar naast %1$s aan. Op sommige telefoons heet de lijst ‘Toegang tot Niet storen’ of ‘Toegang tot modi’.</string>
+    <string name="intro_silence_later">Je kunt het later aanzetten in Instellingen.</string>
+    <string name="intro_done_title">Alles is klaar</string>
+    <string name="intro_done_text">Zolang een boek openstaat, blijft je telefoon stil. Om het boek te verlaten, houd je ‘%1$s’ in het menu ingedrukt.</string>
+    <string name="intro_add_book">Boek toevoegen</string>
+    <string name="intro_open_book">Boek openen</string>
+    <string name="settings_buttons_setup">Knoppen instellen</string>
+    <string name="settings_buttons_setup_hint">Controleer ze en kies welke vooruit gaat</string>
+    <string name="settings_volume_keys_hint_up">Volume omhoog gaat vooruit, volume omlaag gaat terug</string>
+</resources>

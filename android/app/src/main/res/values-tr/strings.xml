@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kitaplık -->
+    <string name="library_continue">Devam et</string>
+    <string name="library_add_book">Kitap ekle</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown ve TXT</string>
+    <string name="library_add_description">Kitap ekle</string>
+    <string name="library_others">Diğer kitaplar</string>
+    <string name="library_settings">Ayarlar</string>
+    <string name="library_importing">Kitap ekleniyor…</string>
+    <string name="library_importing_many">Kitaplar ekleniyor: %1$d / %2$d</string>
+    <string name="library_percent">%%%1$d</string>
+    <string name="library_missing">dosya yok</string>
+
+    <string name="card_format">Biçim</string>
+    <string name="card_size">Boyut</string>
+    <string name="card_added">Eklenme</string>
+    <string name="card_delete">Kitaplıktan kaldır</string>
+    <string name="card_close">Kapat</string>
+    <string name="delete_title">Kitap kaldırılsın mı?</string>
+    <string name="delete_text">“%1$s” ve dosyasının uygulama içindeki kopyası kaldırılacak. Asıl dosya olduğu yerde kalır.</string>
+    <string name="delete_confirm">Kaldır</string>
+    <string name="cancel">İptal</string>
+    <string name="ok">Tamam</string>
+    <string name="action_read">Oku</string>
+
+    <string name="open_failed">Dosya açılamadı: biçim desteklenmiyor veya dosya bozuk.</string>
+    <string name="import_failed_io">Dosya okunamadı. Başka bir uygulamadan geldiyse telefona kaydedin ve “+” ile ekleyin.</string>
+    <string name="already_in_library">“%1$s” zaten kitaplıkta.</string>
+    <string name="nothing_to_open">Burada açılacak bir dosya yok. Kitabın dosyasının kendisini paylaşın.</string>
+    <string name="book_missing">“%1$s” kitabının dosyası bu cihazda yok. Aynı dosyayı yeniden ekleyin, kitap kaldığı yerden devam eder.</string>
+    <string name="open_failed_reading">Kitap açılamadı: dosya bozuk veya artık okunamıyor.</string>
+    <string name="reopen_failed">Uygulama, kitabınızı yeniden açarken beklenmedik biçimde kapandı. Okuma modu kapalı; kitap kitaplıkta.</string>
+    <string name="page_failed">Kitabın bu bölümü sayfalara dizilemedi. İçindekiler üzerinden devam edebilirsiniz.</string>
+
+    <!-- İzin açıklaması -->
+    <string name="permission_title">Okurken telefonunuz sessiz kalsın diye</string>
+    <string name="permission_text">Okuduğunuz sürece uygulama Rahatsız Etmeyin modunu açar. Aramalar ve alarmlar yine de çalar. Bitirdiğinizde her şey eski haline döner. Sonraki ekranda bu uygulama için anahtarı açın.</string>
+    <string name="permission_allow">İzin ver</string>
+    <string name="permission_skip">Bunsuz oku</string>
+
+    <!-- Ritüeller -->
+    <string name="ritual_silence_on">Okuma bitene kadar bildirimler kapalı</string>
+    <string name="ritual_silence_back">Bildirimler yeniden açık</string>
+    <string name="ritual_silence_still_on">“%1$s” modu hâlâ açık olabilir: uygulamanın onu kapatma erişimi artık yok. Hızlı ayarlardan kapatabilirsiniz.</string>
+    <string name="ritual_read_for">%1$s okudunuz</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d dakika</item>
+        <item quantity="other">%d dakika</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Sayfa -->
+    <string name="zone_back">Geri</string>
+    <string name="zone_menu">Menü</string>
+    <string name="zone_forward">İleri</string>
+    <string name="end_of_book">Son</string>
+    <string name="battery_low">Pil azaldı</string>
+    <string name="a11y_next_page">Sonraki sayfa</string>
+    <string name="a11y_previous_page">Önceki sayfa</string>
+
+    <!-- Menü -->
+    <string name="menu_progress">%%%1$d okundu</string>
+    <string name="menu_page_of">Sayfa %1$d / %2$d</string>
+    <string name="menu_seek">Kitaptaki yer</string>
+    <string name="menu_back_to_page">%1$d. sayfaya dön</string>
+    <string name="menu_back_to_percent">%%%1$d konumuna dön</string>
+    <string name="menu_contents">İçindekiler</string>
+    <string name="menu_go_to">Git</string>
+    <string name="menu_no_contents">Bu kitapta içindekiler yok</string>
+    <string name="menu_bookmarks">Yer imleri</string>
+    <string name="menu_search">Ara</string>
+    <string name="search_hint">Kitapta ara</string>
+    <string name="search_nothing">Sonuç bulunamadı</string>
+    <string name="menu_no_bookmarks">Henüz yer imi yok. Menüdeki kurdele düğmesi bulunduğunuz sayfayı işaretler.</string>
+    <string name="bookmark_add">Bu sayfaya yer imi ekle</string>
+    <string name="bookmark_remove_here">Bu sayfadaki yer imini kaldır</string>
+    <string name="bookmark_remove">Yer imini kaldır</string>
+    <string name="bookmark_page">Sayfa %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Çık</string>
+    <string name="menu_hold_hint">Çıkmak için basılı tutun</string>
+    <string name="menu_hold_short">basılı tut</string>
+    <string name="menu_back">Menüye dön</string>
+
+    <string name="appearance_title">Görünüm</string>
+    <string name="appearance_tone">Ton</string>
+    <string name="appearance_font">Yazı tipi</string>
+    <string name="appearance_size">Boyut</string>
+    <string name="appearance_margins">Kenar boşlukları</string>
+    <string name="appearance_spacing">Satır aralığı</string>
+    <string name="appearance_alignment">Hizalama</string>
+    <string name="alignment_left">Sola</string>
+    <string name="alignment_justified">İki yana</string>
+    <string name="appearance_orientation">Ekran</string>
+    <string name="orientation_portrait">Dikey</string>
+    <string name="orientation_landscape">Yatay, üst solda</string>
+    <string name="orientation_reverse_portrait">Dikey, ters</string>
+    <string name="orientation_reverse_landscape">Yatay, üst sağda</string>
+    <string name="appearance_brightness">Parlaklık</string>
+    <string name="brightness_system">Sistemdeki gibi</string>
+    <string name="size_smaller">Daha küçük metin</string>
+    <string name="size_larger">Daha büyük metin</string>
+
+    <string name="tone_paper">Kâğıt</string>
+    <string name="tone_sepia">Sepya</string>
+    <string name="tone_night">Gece</string>
+    <string name="margins_narrow">Dar</string>
+    <string name="margins_medium">Orta</string>
+    <string name="margins_wide">Geniş</string>
+
+    <!-- Ayarlar -->
+    <string name="nav_back">Geri</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_reading">Okuma</string>
+    <string name="settings_zones">Dokunma bölgeleri</string>
+    <string name="settings_zones_hint">Sayfa çevirmek ve menüyü açmak için nereye dokunulacağı, kitap kayarken de nerede sürükleneceği. Dikey ve yatay ekranın bölgeleri ayrıdır: değiştirmek için birine dokunun.</string>
+    <string name="settings_zones_edit">Düzenle</string>
+    <string name="settings_zones_upright">Dikey ekran</string>
+    <string name="settings_zones_sideways">Yatay ekran</string>
+    <string name="zones_add">Bölge ekle</string>
+    <string name="zones_delete">Bölgeyi sil</string>
+    <string name="zones_reset">Varsayılan bölgelere dön</string>
+    <string name="zones_turn">Ekranı döndür</string>
+    <string name="zones_done">Bitti</string>
+    <string name="settings_volume_keys">Sayfayı ses düğmeleriyle çevir</string>
+    <string name="settings_volume_keys_hint">Sesi azalt ileri gider, sesi artır geri</string>
+    <string name="settings_keys_only">Yalnızca düğmeler</string>
+    <string name="settings_keys_only_hint">Ekran dokunuşları yok sayar. Menüyü iki düğmeye birlikte basmak ya da geri hareketi açar</string>
+    <string name="keys_only_hint_touch">Dokunma kapalı</string>
+    <string name="keys_only_hint_menu">Menü: iki ses düğmesi birlikte</string>
+    <string name="settings_swipe_turns">Sayfayı kaydırarak çevir</string>
+    <string name="settings_swipe_turns_hint">Dokunma bölgelerine ek olarak</string>
+    <string name="settings_orientation">Ekran yönü</string>
+    <string name="settings_orientation_hint">Telefonu döndürmek ekranı döndürmez. Okuma menüsünde, Aa altında da var.</string>
+    <string name="settings_folders">Kitap klasörleri</string>
+    <string name="settings_folders_hint">Bu klasörlere kaydedilen yeni kitaplar kitaplığa kendiliğinden eklenir.</string>
+    <string name="settings_folder_add">Klasör bağla</string>
+    <string name="settings_folder_remove">Klasör bağlantısını kes: %1$s</string>
+    <string name="settings_silence">Rahatsız Etmeyin</string>
+    <string name="settings_silence_granted">Erişim verildi: okurken bildirimler sessiz kalır. Aramalar ve alarmlar çalar.</string>
+    <string name="settings_silence_denied">Erişim yok: bildirimlerle okuyorsunuz.</string>
+    <string name="settings_silence_open">Sistem ayarlarını aç</string>
+    <string name="settings_ask_on_entry">Okumadan önce sor</string>
+    <string name="settings_ask_on_entry_hint">Kitap açarken izni açıkla</string>
+    <string name="settings_send_log">Hata günlüğünü gönder</string>
+    <string name="settings_send_log_hint">Siz göndermedikçe günlük telefonda kalır</string>
+    <string name="settings_about">Hakkında</string>
+    <string name="share_log_subject">%1$s hata günlüğü</string>
+    <string name="log_empty">Hata günlüğü boş.</string>
+
+    <string name="about_version">Sürüm %1$s</string>
+    <string name="about_offline">İnternet olmadan çalışır. Analiz ve reklam yok.</string>
+    <string name="about_fonts">Yazı tipleri</string>
+    <string name="about_libraries">Kitaplıklar</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Kenarları kırp</string>
+    <string name="crop_auto">Otomatik</string>
+    <string name="crop_manual">Elle</string>
+    <string name="crop_none">Yok</string>
+    <string name="appearance_fixed_mode">Okuma</string>
+    <string name="fixed_paged">Sayfa sayfa</string>
+    <string name="fixed_continuous">Kesintisiz</string>
+    <string name="about_app_license">Uygulama lisansı</string>
+    <string name="about_source">Özgür yazılım: GNU AGPL 3.0 uyarınca paylaşabilir ve değiştirebilirsiniz.</string>
+    <string name="crop_page">Sayfa %1$d / %2$d</string>
+    <string name="crop_odd">Tek sayfalar</string>
+    <string name="crop_even">Çift sayfalar</string>
+    <string name="crop_previous">Bu tarafın önceki sayfası</string>
+    <string name="crop_next">Bu tarafın sonraki sayfası</string>
+    <string name="appearance_columns">İki sütun</string>
+    <string name="columns_split">Sütun sütun</string>
+    <string name="columns_whole">Tüm sayfa</string>
+    <string name="fixed_scroll">Kaydırma</string>
+    <string name="zone_scroll">Kaydır</string>
+    <string name="appearance_flow">Okuma</string>
+    <string name="flow_pages">Sayfa sayfa</string>
+    <string name="flow_scroll">Kaydırma</string>
+    <string name="zones_hint_select">Seçmek için bir bölgeye dokunun, sonra bölgeyi ya da köşelerini sürükleyin.</string>
+    <string name="zones_hint_last_menu">Son menü bölgesi kalır: o olmadan kitaptan çıkılamazdı.</string>
+    <string name="zones_hint_last_scroll">Son kaydırma bölgesi kalır: o olmadan kaydırmalı kitap ilerleyemezdi.</string>
+    <string name="zones_a11y_next">Sonraki bölgeyi seç</string>
+    <string name="zones_a11y_left">Sola taşı</string>
+    <string name="zones_a11y_right">Sağa taşı</string>
+    <string name="zones_a11y_up">Yukarı taşı</string>
+    <string name="zones_a11y_down">Aşağı taşı</string>
+    <string name="zones_a11y_larger">Büyüt</string>
+    <string name="zones_a11y_smaller">Küçült</string>
+    <string name="crop_hint">Çerçevenin kenarlarını ekranda kalmasını istediğiniz alana doğru sürükleyin.</string>
+    <string name="crop_a11y_smaller">Her kenardan daha çok kırp</string>
+    <string name="crop_a11y_larger">Her kenardan daha az kırp</string>
+    <string name="permission_denied">Erişim hâlâ kapalı, bu yüzden okurken bildirimler gelecek.</string>
+    <string name="permission_retry">Tekrar dene</string>
+    <string name="font_add">Yazı tipi ekle</string>
+    <string name="font_remove">Kaldır: %1$s</string>
+    <string name="font_failed">Bu telefonun kullanabileceği bir yazı tipi dosyası değil. TTF ve OTF dosyaları çalışır.</string>
+    <string name="font_delete_title">Yazı tipi kaldırılsın mı?</string>
+    <string name="font_delete_text">“%1$s” uygulamadan kaldırılacak. Bu yazı tipiyle okunan kitaplar yerleşik yazı tipine döner.</string>
+
+    <!-- İlk açılış tanıtımı -->
+    <string name="intro_skip">Atla</string>
+    <string name="intro_next">İleri</string>
+    <string name="intro_step">Adım %1$d / %2$d</string>
+    <string name="intro_title">Okurken telefonunuz yalnızca bir kitap</string>
+    <string name="intro_text">Kitabı açın, telefon susar. Kapatın, yine telefondur.</string>
+    <string name="intro_silence_label">Sessizlik.</string>
+    <string name="intro_silence_text">Okumayı bırakana kadar bildirimler sessiz kalır. Aramalar ve alarmlar yine de çalar.</string>
+    <string name="intro_page_label">Yalnızca sayfa.</string>
+    <string name="intro_page_text">Saat yok, simge yok. Sayfaları ekranın alt köşeleriyle ya da ses düğmeleriyle çevirin.</string>
+    <string name="intro_exit_label">Çıkış: basılı tutun.</string>
+    <string name="intro_exit_text">Kitabı kapatmak için menüde “%1$s” düğmesini basılı tutun.</string>
+    <string name="intro_no_nagging">Hatırlatma yok, hedef yok, reklam yok.</string>
+    <string name="buttons_title">Sayfayı ses düğmeleriyle çevirin</string>
+    <string name="buttons_forward_text">Bu telefonda çalışıp çalışmadıklarını kontrol edelim. İleri gitmek için kullanmak istediğiniz ses düğmesine basın.</string>
+    <string name="buttons_back_text">Şimdi diğerine basın: o geri götürecek.</string>
+    <string name="buttons_both_text">Son olarak ikisine birlikte basın. Sayfa yalnızca düğmelere yanıt verdiğinde menü böyle açılır.</string>
+    <string name="buttons_same">Bu aynı düğme. Diğerine basın.</string>
+    <string name="buttons_row_forward">İleri</string>
+    <string name="buttons_row_back">Geri</string>
+    <string name="buttons_row_menu">Menü</string>
+    <string name="buttons_press_forward">bir düğmeye basın…</string>
+    <string name="buttons_press_back">diğerine basın…</string>
+    <string name="buttons_press_both">ikisine birlikte basın…</string>
+    <string name="buttons_later">sıradaki</string>
+    <string name="buttons_volume_up">sesi artır</string>
+    <string name="buttons_volume_down">sesi azalt</string>
+    <string name="buttons_both">ikisi birlikte</string>
+    <string name="buttons_menu_by_touch">orta bölge veya geri hareketi</string>
+    <string name="buttons_skip">Çalışmıyor mu? Atla</string>
+    <string name="buttons_skip_both">İkisine birlikte basamıyor musunuz? Bu adımı atla</string>
+    <string name="buttons_ready_title">Yalnızca düğmelerle okumaya hazırsınız</string>
+    <string name="buttons_ready_text">Dokunmayı kapatın, ekran bir e-okuyucudaki gibi yalnızca bir sayfa olur. Dokunun ya da başparmağınızı üzerine koyun: metin yerinde kalır.</string>
+    <string name="buttons_ready_where">Ayarlar → Okuma bölümünde “%1$s” seçeneğini açın.</string>
+    <string name="buttons_work_title">Ses düğmeleri çalışıyor</string>
+    <string name="buttons_work_text">Her kitapta sayfa çevirecekler. İkisi birlikte çalışmadı; bu yüzden menü ortaya dokunarak ya da geri hareketiyle açılır.</string>
+    <string name="buttons_skipped_title">O zaman dokunarak çevirin</string>
+    <string name="buttons_skipped_text">Ekranın alttaki iki köşesi sayfayı çevirir, orta bölge menüyü açar. Başka yerlere dokunmak bir şey yapmaz; telefonu istediğiniz gibi tutun.</string>
+    <string name="buttons_skipped_why">Düğmeleri başka bir uygulama ya da erişilebilirlik özelliği kullanıyor olabilir. Ayarlar → Okuma bölümünde yeniden ayarlayabilirsiniz.</string>
+    <string name="buttons_try_again">Tekrar dene</string>
+    <string name="buttons_done">Bitti</string>
+    <string name="buttons_picture">Ses düğmeleri olan ve %1$d. sayfayı gösteren bir telefon</string>
+    <string name="intro_silence_title">Okurken telefonunuzu sessiz tutun</string>
+    <string name="intro_silence_body">Okurken uygulama sizin için Rahatsız Etmeyin modunu açar. Aramalar ve alarmlar yine de çalar. Kitabı kapatın, her şey eski haline döner.</string>
+    <string name="intro_silence_once">Android bunun için izninizi ister, yalnızca bir kez.</string>
+    <string name="intro_silence_next_screen">Sonraki ekranda</string>
+    <string name="intro_silence_find">Listede %1$s uygulamasını bulun, anahtarı açın ve buraya dönün.</string>
+    <string name="intro_silence_switch">%1$s için anahtarı açın ve buraya dönün.</string>
+    <string name="intro_silence_denied">Erişim henüz açık değil, bu yüzden okurken bildirimler gelmeye devam edecek.</string>
+    <string name="intro_silence_where">%1$s yanındaki anahtarı açın. Bazı telefonlarda liste “Rahatsız Etmeyin erişimi” veya “Modlar erişimi” olarak adlandırılır.</string>
+    <string name="intro_silence_later">Daha sonra Ayarlar’dan açabilirsiniz.</string>
+    <string name="intro_done_title">Hepsi hazır</string>
+    <string name="intro_done_text">Kitap açıkken telefonunuz sessiz kalır. Kitaptan çıkmak için menüde “%1$s” düğmesini basılı tutun.</string>
+    <string name="intro_add_book">Kitap ekle</string>
+    <string name="intro_open_book">Kitabı aç</string>
+    <string name="settings_buttons_setup">Düğmeleri ayarla</string>
+    <string name="settings_buttons_setup_hint">Düğmeleri kontrol edin ve hangisinin ileri gideceğini seçin</string>
+    <string name="settings_volume_keys_hint_up">Sesi artır ileri gider, sesi azalt geri</string>
+</resources>

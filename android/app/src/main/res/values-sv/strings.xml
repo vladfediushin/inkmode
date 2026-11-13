@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bibliotek -->
+    <string name="library_continue">Fortsätt läsa</string>
+    <string name="library_add_book">Lägg till en bok</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown och TXT</string>
+    <string name="library_add_description">Lägg till böcker</string>
+    <string name="library_others">Andra böcker</string>
+    <string name="library_settings">Inställningar</string>
+    <string name="library_importing">Boken läggs till…</string>
+    <string name="library_importing_many">Lägger till böcker: %1$d av %2$d</string>
+    <string name="library_percent">%1$d %%</string>
+    <string name="library_missing">ingen fil</string>
+
+    <string name="card_format">Format</string>
+    <string name="card_size">Storlek</string>
+    <string name="card_added">Tillagd</string>
+    <string name="card_delete">Ta bort från biblioteket</string>
+    <string name="card_close">Stäng</string>
+    <string name="delete_title">Ta bort boken?</string>
+    <string name="delete_text">”%1$s” och kopian av filen i appen tas bort. Originalfilen ligger kvar där den är.</string>
+    <string name="delete_confirm">Ta bort</string>
+    <string name="cancel">Avbryt</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Läs</string>
+
+    <string name="open_failed">Det gick inte att öppna filen: formatet stöds inte eller filen är skadad.</string>
+    <string name="import_failed_io">Det gick inte att läsa filen. Om den kom från en annan app, spara den på telefonen och lägg till den med ”+”.</string>
+    <string name="already_in_library">”%1$s” finns redan i biblioteket.</string>
+    <string name="nothing_to_open">Det finns ingen fil att öppna här. Dela själva bokfilen.</string>
+    <string name="book_missing">Filen till ”%1$s” finns inte på den här enheten. Lägg till samma fil igen så är boken tillbaka på samma ställe.</string>
+    <string name="open_failed_reading">Det gick inte att öppna boken: filen är skadad eller kan inte längre läsas.</string>
+    <string name="reopen_failed">Appen stängdes oväntat när din bok skulle öppnas igen. Läsläget är av; boken finns i biblioteket.</string>
+    <string name="page_failed">Den här delen av boken kunde inte sättas. Du kan fortsätta från innehållet.</string>
+
+    <!-- Behörighet -->
+    <string name="permission_title">Så att telefonen är tyst medan du läser</string>
+    <string name="permission_text">Medan du läser slår appen på Stör ej. Samtal och alarm hörs fortfarande. När du är klar är allt som förut. Slå på reglaget för den här appen på nästa skärm.</string>
+    <string name="permission_allow">Tillåt</string>
+    <string name="permission_skip">Läs utan</string>
+
+    <!-- Ritualer -->
+    <string name="ritual_silence_on">Aviseringarna är av tills du har läst klart</string>
+    <string name="ritual_silence_back">Aviseringarna är på igen</string>
+    <string name="ritual_silence_still_on">Läget ”%1$s” kan fortfarande vara på: appen har inte längre åtkomst att stänga av det. Du kan stänga av det i snabbinställningarna.</string>
+    <string name="ritual_read_for">Du har läst i %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minuter</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d timme</item>
+        <item quantity="other">%d timmar</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s och %2$s</string>
+
+    <!-- Sida -->
+    <string name="zone_back">Bakåt</string>
+    <string name="zone_menu">Meny</string>
+    <string name="zone_forward">Framåt</string>
+    <string name="end_of_book">Slut</string>
+    <string name="battery_low">Lågt batteri</string>
+    <string name="a11y_next_page">Nästa sida</string>
+    <string name="a11y_previous_page">Föregående sida</string>
+
+    <!-- Meny -->
+    <string name="menu_progress">Läst: %1$d %%</string>
+    <string name="menu_page_of">Sida %1$d av %2$d</string>
+    <string name="menu_seek">Plats i boken</string>
+    <string name="menu_back_to_page">Tillbaka till sida %1$d</string>
+    <string name="menu_back_to_percent">Tillbaka till %1$d %%</string>
+    <string name="menu_contents">Innehåll</string>
+    <string name="menu_go_to">Gå till</string>
+    <string name="menu_no_contents">Den här boken har inget innehåll</string>
+    <string name="menu_bookmarks">Bokmärken</string>
+    <string name="menu_search">Sök</string>
+    <string name="search_hint">Sök i boken</string>
+    <string name="search_nothing">Inga träffar</string>
+    <string name="menu_no_bookmarks">Inga bokmärken än. Bandknappen i menyn markerar sidan du är på.</string>
+    <string name="bookmark_add">Bokmärk den här sidan</string>
+    <string name="bookmark_remove_here">Ta bort bokmärket från den här sidan</string>
+    <string name="bookmark_remove">Ta bort bokmärke</string>
+    <string name="bookmark_page">Sida %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Avsluta</string>
+    <string name="menu_hold_hint">Håll ned för att avsluta</string>
+    <string name="menu_hold_short">håll ned</string>
+    <string name="menu_back">Tillbaka till menyn</string>
+
+    <string name="appearance_title">Utseende</string>
+    <string name="appearance_tone">Ton</string>
+    <string name="appearance_font">Typsnitt</string>
+    <string name="appearance_size">Storlek</string>
+    <string name="appearance_margins">Marginaler</string>
+    <string name="appearance_spacing">Radavstånd</string>
+    <string name="appearance_alignment">Justering</string>
+    <string name="alignment_left">Vänster</string>
+    <string name="alignment_justified">Justerad</string>
+    <string name="appearance_orientation">Skärm</string>
+    <string name="orientation_portrait">Stående</string>
+    <string name="orientation_landscape">Liggande, överkant åt vänster</string>
+    <string name="orientation_reverse_portrait">Stående, upp och ned</string>
+    <string name="orientation_reverse_landscape">Liggande, överkant åt höger</string>
+    <string name="appearance_brightness">Ljusstyrka</string>
+    <string name="brightness_system">Som i systemet</string>
+    <string name="size_smaller">Mindre text</string>
+    <string name="size_larger">Större text</string>
+
+    <string name="tone_paper">Papper</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Natt</string>
+    <string name="margins_narrow">Smala</string>
+    <string name="margins_medium">Medel</string>
+    <string name="margins_wide">Breda</string>
+
+    <!-- Inställningar -->
+    <string name="nav_back">Tillbaka</string>
+    <string name="settings_title">Inställningar</string>
+    <string name="settings_reading">Läsning</string>
+    <string name="settings_zones">Tryckzoner</string>
+    <string name="settings_zones_hint">Var du trycker för att bläddra och öppna menyn, och var du drar när en bok rullar. Stående och liggande skärm har egna zoner: tryck på en för att ändra den.</string>
+    <string name="settings_zones_edit">Ändra</string>
+    <string name="settings_zones_upright">Stående skärm</string>
+    <string name="settings_zones_sideways">Liggande skärm</string>
+    <string name="zones_add">Lägg till en zon</string>
+    <string name="zones_delete">Ta bort zonen</string>
+    <string name="zones_reset">Tillbaka till standardzonerna</string>
+    <string name="zones_turn">Vrid skärmen</string>
+    <string name="zones_done">Klar</string>
+    <string name="settings_volume_keys">Bläddra med volymknapparna</string>
+    <string name="settings_volume_keys_hint">Volym ned går framåt, volym upp går bakåt</string>
+    <string name="settings_keys_only">Endast knappar</string>
+    <string name="settings_keys_only_hint">Skärmen ignorerar tryck. Båda knapparna samtidigt öppnar menyn, det gör även bakåtgesten</string>
+    <string name="keys_only_hint_touch">Tryck är av</string>
+    <string name="keys_only_hint_menu">Meny: båda volymknapparna</string>
+    <string name="settings_swipe_turns">Bläddra med svep</string>
+    <string name="settings_swipe_turns_hint">Utöver tryckzonerna</string>
+    <string name="settings_orientation">Skärmorientering</string>
+    <string name="settings_orientation_hint">Att vrida telefonen vrider inte skärmen. Finns också i läsmenyn, under Aa.</string>
+    <string name="settings_folders">Bokmappar</string>
+    <string name="settings_folders_hint">Nya böcker som du sparar i de här mapparna hamnar i biblioteket av sig själva.</string>
+    <string name="settings_folder_add">Anslut en mapp</string>
+    <string name="settings_folder_remove">Koppla från %1$s</string>
+    <string name="settings_silence">Stör ej</string>
+    <string name="settings_silence_granted">Åtkomst beviljad: aviseringarna är tysta medan du läser. Samtal och alarm hörs.</string>
+    <string name="settings_silence_denied">Ingen åtkomst: du läser med aviseringar.</string>
+    <string name="settings_silence_open">Öppna systeminställningar</string>
+    <string name="settings_ask_on_entry">Fråga före läsning</string>
+    <string name="settings_ask_on_entry_hint">Förklara behörigheten när du öppnar en bok</string>
+    <string name="settings_send_log">Skicka felloggen</string>
+    <string name="settings_send_log_hint">Loggen stannar på telefonen om du inte skickar den</string>
+    <string name="settings_about">Om</string>
+    <string name="share_log_subject">Fellogg för %1$s</string>
+    <string name="log_empty">Felloggen är tom.</string>
+
+    <string name="about_version">Version %1$s</string>
+    <string name="about_offline">Fungerar utan internet. Ingen analys, ingen reklam.</string>
+    <string name="about_fonts">Typsnitt</string>
+    <string name="about_libraries">Bibliotek</string>
+
+    <!-- Betalvägg -->
+    <string name="appearance_crop">Beskär marginaler</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Manuellt</string>
+    <string name="crop_none">Ingen</string>
+    <string name="appearance_fixed_mode">Läsning</string>
+    <string name="fixed_paged">Sida för sida</string>
+    <string name="fixed_continuous">Kontinuerligt</string>
+    <string name="about_app_license">Applicens</string>
+    <string name="about_source">Fri programvara: du får dela och ändra den enligt GNU AGPL 3.0.</string>
+    <string name="crop_page">Sida %1$d av %2$d</string>
+    <string name="crop_odd">Udda sidor</string>
+    <string name="crop_even">Jämna sidor</string>
+    <string name="crop_previous">Föregående sida på den här sidan</string>
+    <string name="crop_next">Nästa sida på den här sidan</string>
+    <string name="appearance_columns">Två kolumner</string>
+    <string name="columns_split">Kolumn för kolumn</string>
+    <string name="columns_whole">Hel sida</string>
+    <string name="fixed_scroll">Rullning</string>
+    <string name="zone_scroll">Rulla</string>
+    <string name="appearance_flow">Läsning</string>
+    <string name="flow_pages">Sida för sida</string>
+    <string name="flow_scroll">Rullning</string>
+    <string name="zones_hint_select">Tryck på en zon för att välja den och dra sedan zonen eller dess hörn.</string>
+    <string name="zones_hint_last_menu">Den sista menyzonen blir kvar: utan den skulle man inte kunna lämna en bok.</string>
+    <string name="zones_hint_last_scroll">Den sista rullzonen blir kvar: utan den skulle en rullande bok inte kunna röra sig.</string>
+    <string name="zones_a11y_next">Välj nästa zon</string>
+    <string name="zones_a11y_left">Flytta åt vänster</string>
+    <string name="zones_a11y_right">Flytta åt höger</string>
+    <string name="zones_a11y_up">Flytta uppåt</string>
+    <string name="zones_a11y_down">Flytta nedåt</string>
+    <string name="zones_a11y_larger">Gör större</string>
+    <string name="zones_a11y_smaller">Gör mindre</string>
+    <string name="crop_hint">Dra ramens kanter till det som ska finnas kvar på skärmen.</string>
+    <string name="crop_a11y_smaller">Beskär mer på alla sidor</string>
+    <string name="crop_a11y_larger">Beskär mindre på alla sidor</string>
+    <string name="permission_denied">Åtkomsten är fortfarande av, så aviseringar kommer medan du läser.</string>
+    <string name="permission_retry">Försök igen</string>
+    <string name="font_add">Lägg till ett typsnitt</string>
+    <string name="font_remove">Ta bort %1$s</string>
+    <string name="font_failed">Inte en typsnittsfil som den här telefonen kan använda. TTF- och OTF-filer fungerar.</string>
+    <string name="font_delete_title">Ta bort typsnittet?</string>
+    <string name="font_delete_text">”%1$s” tas bort från appen. Böcker som lästs i det går tillbaka till det medföljande typsnittet.</string>
+
+    <!-- Introduktion -->
+    <string name="intro_skip">Hoppa över</string>
+    <string name="intro_next">Nästa</string>
+    <string name="intro_step">Steg %1$d av %2$d</string>
+    <string name="intro_title">Medan du läser är telefonen bara en bok</string>
+    <string name="intro_text">Öppna en bok så blir telefonen tyst. Stäng den, så är det en telefon igen.</string>
+    <string name="intro_silence_label">Tystnad.</string>
+    <string name="intro_silence_text">Aviseringarna är tysta tills du slutar läsa. Samtal och alarm hörs fortfarande.</string>
+    <string name="intro_page_label">Bara sidan.</string>
+    <string name="intro_page_text">Ingen klocka, inga ikoner. Bläddra med skärmens nedre hörn eller med volymknapparna.</string>
+    <string name="intro_exit_label">Håll ned för att avsluta.</string>
+    <string name="intro_exit_text">Om du vill stänga boken håller du ned ”%1$s” i menyn.</string>
+    <string name="intro_no_nagging">Inga påminnelser, inga mål, ingen reklam.</string>
+    <string name="buttons_title">Bläddra med volymknapparna</string>
+    <string name="buttons_forward_text">Vi kontrollerar att de fungerar på den här telefonen. Tryck på den volymknapp du vill använda för att gå framåt.</string>
+    <string name="buttons_back_text">Tryck nu på den andra: den går bakåt.</string>
+    <string name="buttons_both_text">Tryck till sist på båda samtidigt. När sidan bara svarar på knapparna öppnar det menyn.</string>
+    <string name="buttons_same">Det är samma knapp. Tryck på den andra.</string>
+    <string name="buttons_row_forward">Framåt</string>
+    <string name="buttons_row_back">Bakåt</string>
+    <string name="buttons_row_menu">Meny</string>
+    <string name="buttons_press_forward">tryck på en knapp…</string>
+    <string name="buttons_press_back">tryck på den andra…</string>
+    <string name="buttons_press_both">tryck på båda samtidigt…</string>
+    <string name="buttons_later">nästa</string>
+    <string name="buttons_volume_up">volym upp</string>
+    <string name="buttons_volume_down">volym ned</string>
+    <string name="buttons_both">båda samtidigt</string>
+    <string name="buttons_menu_by_touch">tryck i mitten eller bakåtgest</string>
+    <string name="buttons_skip">Fungerar det inte? Hoppa över</string>
+    <string name="buttons_skip_both">Kan du inte trycka på båda? Hoppa över steget</string>
+    <string name="buttons_ready_title">Du är redo att läsa med bara knapparna</string>
+    <string name="buttons_ready_text">Stäng av tryck så blir skärmen bara en sida, som på en e-läsare. Tryck på den eller vila tummen på den: texten ligger still.</string>
+    <string name="buttons_ready_where">Slå på ”%1$s” i Inställningar → Läsning.</string>
+    <string name="buttons_work_title">Volymknapparna fungerar</string>
+    <string name="buttons_work_text">De bläddrar i varje bok. Båda samtidigt fungerade inte, så menyn öppnas med ett tryck i mitten eller med bakåtgesten.</string>
+    <string name="buttons_skipped_title">Bläddra då med tryck</string>
+    <string name="buttons_skipped_text">Skärmens två nedre hörn bläddrar och mitten öppnar menyn. Tryck på andra ställen gör ingenting, så håll telefonen hur du vill.</string>
+    <string name="buttons_skipped_why">En annan app eller en tillgänglighetsfunktion kanske använder knapparna. Du kan ställa in dem igen i Inställningar → Läsning.</string>
+    <string name="buttons_try_again">Försök igen</string>
+    <string name="buttons_done">Klar</string>
+    <string name="buttons_picture">En telefon med volymknappar som visar sida %1$d</string>
+    <string name="intro_silence_title">Håll telefonen tyst medan du läser</string>
+    <string name="intro_silence_body">Medan du läser slår appen på Stör ej åt dig. Samtal och alarm hörs fortfarande. Stäng boken så är allt som vanligt.</string>
+    <string name="intro_silence_once">Android behöver ditt tillstånd för detta, bara en gång.</string>
+    <string name="intro_silence_next_screen">På nästa skärm</string>
+    <string name="intro_silence_find">Hitta %1$s i listan, slå på reglaget och kom sedan tillbaka hit.</string>
+    <string name="intro_silence_switch">Slå på reglaget för %1$s och kom sedan tillbaka hit.</string>
+    <string name="intro_silence_denied">Åtkomsten är inte på än, så aviseringar kommer fortfarande medan du läser.</string>
+    <string name="intro_silence_where">Slå på reglaget bredvid %1$s. På vissa telefoner heter listan ”Åtkomst till Stör ej” eller ”Åtkomst till lägen”.</string>
+    <string name="intro_silence_later">Du kan slå på det senare i Inställningar.</string>
+    <string name="intro_done_title">Allt är klart</string>
+    <string name="intro_done_text">Medan en bok är öppen är telefonen tyst. Om du vill lämna boken håller du ned ”%1$s” i menyn.</string>
+    <string name="intro_add_book">Lägg till en bok</string>
+    <string name="intro_open_book">Öppna boken</string>
+    <string name="settings_buttons_setup">Ställ in knappar</string>
+    <string name="settings_buttons_setup_hint">Testa dem och välj vilken som går framåt</string>
+    <string name="settings_volume_keys_hint_up">Volym upp går framåt, volym ned går bakåt</string>
+</resources>

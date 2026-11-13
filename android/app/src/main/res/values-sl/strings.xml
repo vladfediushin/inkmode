@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Knjižnica -->
+    <string name="library_continue">Nadaljuj</string>
+    <string name="library_add_book">Dodaj knjigo</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown in TXT</string>
+    <string name="library_add_description">Dodaj knjige</string>
+    <string name="library_others">Druge knjige</string>
+    <string name="library_settings">Nastavitve</string>
+    <string name="library_importing">Dodajam knjigo …</string>
+    <string name="library_importing_many">Dodajam knjige: %1$d od %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">ni datoteke</string>
+
+    <string name="card_format">Oblika</string>
+    <string name="card_size">Velikost</string>
+    <string name="card_added">Dodano</string>
+    <string name="card_delete">Odstrani iz knjižnice</string>
+    <string name="card_close">Zapri</string>
+    <string name="delete_title">Odstranim knjigo?</string>
+    <string name="delete_text">„%1$s“ in kopija njene datoteke v aplikaciji bosta odstranjeni. Izvirna datoteka ostane, kjer je.</string>
+    <string name="delete_confirm">Odstrani</string>
+    <string name="cancel">Prekliči</string>
+    <string name="ok">V redu</string>
+    <string name="action_read">Beri</string>
+
+    <string name="open_failed">Datoteke ni mogoče odpreti: oblika ni podprta ali pa je datoteka poškodovana.</string>
+    <string name="import_failed_io">Datoteke ni mogoče prebrati. Če prihaja iz druge aplikacije, jo shranite v telefon in dodajte s „+“.</string>
+    <string name="already_in_library">„%1$s“ je že v knjižnici.</string>
+    <string name="nothing_to_open">Tu ni datoteke, ki bi jo lahko odprli. Delite samo datoteko knjige.</string>
+    <string name="book_missing">Datoteke knjige „%1$s“ ni v tej napravi. Znova dodajte isto datoteko in knjiga se bo vrnila na isto mesto.</string>
+    <string name="open_failed_reading">Knjige ni mogoče odpreti: datoteka je poškodovana ali je ni več mogoče prebrati.</string>
+    <string name="reopen_failed">Aplikacija se je nepričakovano zaprla, ko je znova odpirala vašo knjigo. Način branja je izklopljen, knjiga je v knjižnici.</string>
+    <string name="page_failed">Tega dela knjige ni bilo mogoče postaviti. Nadaljujete lahko iz kazala.</string>
+
+    <!-- Razlaga dovoljenja -->
+    <string name="permission_title">Da telefon molči, medtem ko berete</string>
+    <string name="permission_text">Medtem ko berete, aplikacija vklopi funkcijo Ne moti. Klici in budilke se še vedno slišijo. Ko končate, se vse vrne, kot je bilo. Na naslednjem zaslonu vklopite stikalo za to aplikacijo.</string>
+    <string name="permission_allow">Dovoli</string>
+    <string name="permission_skip">Beri brez tega</string>
+
+    <!-- Obredi -->
+    <string name="ritual_silence_on">Obvestila so izklopljena, dokler ne končate branja</string>
+    <string name="ritual_silence_back">Obvestila so spet vklopljena</string>
+    <string name="ritual_silence_still_on">Način „%1$s“ je morda še vklopljen: aplikacija nima več dostopa, da bi ga izklopila. Izklopite ga lahko v hitrih nastavitvah.</string>
+    <string name="ritual_read_for">Brali ste %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="two">%d minuti</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d minut</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d uro</item>
+        <item quantity="two">%d uri</item>
+        <item quantity="few">%d ure</item>
+        <item quantity="other">%d ur</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s in %2$s</string>
+
+    <!-- Stran -->
+    <string name="zone_back">Nazaj</string>
+    <string name="zone_menu">Meni</string>
+    <string name="zone_forward">Naprej</string>
+    <string name="end_of_book">Konec</string>
+    <string name="battery_low">Baterija je skoraj prazna</string>
+    <string name="a11y_next_page">Naslednja stran</string>
+    <string name="a11y_previous_page">Prejšnja stran</string>
+
+    <!-- Meni -->
+    <string name="menu_progress">Prebrano %1$d%%</string>
+    <string name="menu_page_of">Str. %1$d od %2$d</string>
+    <string name="menu_seek">Mesto v knjigi</string>
+    <string name="menu_back_to_page">Nazaj na str. %1$d</string>
+    <string name="menu_back_to_percent">Nazaj na %1$d%%</string>
+    <string name="menu_contents">Kazalo</string>
+    <string name="menu_go_to">Pojdi na</string>
+    <string name="menu_no_contents">Ta knjiga nima kazala</string>
+    <string name="menu_bookmarks">Zaznamki</string>
+    <string name="menu_search">Iskanje</string>
+    <string name="search_hint">Poišči v knjigi</string>
+    <string name="search_nothing">Ničesar ni bilo najti</string>
+    <string name="menu_no_bookmarks">Zaznamkov še ni. Gumb s trakom v meniju označi stran, na kateri ste.</string>
+    <string name="bookmark_add">Dodaj zaznamek na to stran</string>
+    <string name="bookmark_remove_here">Odstrani zaznamek s te strani</string>
+    <string name="bookmark_remove">Odstrani zaznamek</string>
+    <string name="bookmark_page">Str. %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Izhod</string>
+    <string name="menu_hold_hint">Držite za izhod</string>
+    <string name="menu_hold_short">držite</string>
+    <string name="menu_back">Nazaj v meni</string>
+
+    <string name="appearance_title">Videz</string>
+    <string name="appearance_tone">Ton</string>
+    <string name="appearance_font">Pisava</string>
+    <string name="appearance_size">Velikost</string>
+    <string name="appearance_margins">Robovi</string>
+    <string name="appearance_spacing">Razmik</string>
+    <string name="appearance_alignment">Poravnava</string>
+    <string name="alignment_left">Levo</string>
+    <string name="alignment_justified">Obojestransko</string>
+    <string name="appearance_orientation">Zaslon</string>
+    <string name="orientation_portrait">Pokončno</string>
+    <string name="orientation_landscape">Ležeče, vrh levo</string>
+    <string name="orientation_reverse_portrait">Pokončno, narobe</string>
+    <string name="orientation_reverse_landscape">Ležeče, vrh desno</string>
+    <string name="appearance_brightness">Svetlost</string>
+    <string name="brightness_system">Kot v sistemu</string>
+    <string name="size_smaller">Manjše besedilo</string>
+    <string name="size_larger">Večje besedilo</string>
+
+    <string name="tone_paper">Papir</string>
+    <string name="tone_sepia">Sepija</string>
+    <string name="tone_night">Noč</string>
+    <string name="margins_narrow">Ozki</string>
+    <string name="margins_medium">Srednji</string>
+    <string name="margins_wide">Široki</string>
+
+    <!-- Nastavitve -->
+    <string name="nav_back">Nazaj</string>
+    <string name="settings_title">Nastavitve</string>
+    <string name="settings_reading">Branje</string>
+    <string name="settings_zones">Območja dotika</string>
+    <string name="settings_zones_hint">Kam se dotakniti, da obrnete stran ali odprete meni, in kje vleči, ko se knjiga pomika. Pokončni in ležeči zaslon imata vsak svoja območja: dotaknite se enega, da ga spremenite.</string>
+    <string name="settings_zones_edit">Uredi</string>
+    <string name="settings_zones_upright">Pokončni zaslon</string>
+    <string name="settings_zones_sideways">Ležeči zaslon</string>
+    <string name="zones_add">Dodaj območje</string>
+    <string name="zones_delete">Izbriši območje</string>
+    <string name="zones_reset">Obnovi privzeta območja</string>
+    <string name="zones_turn">Obrni zaslon</string>
+    <string name="zones_done">Končano</string>
+    <string name="settings_volume_keys">Obračanje strani z gumboma za glasnost</string>
+    <string name="settings_volume_keys_hint">Tišje je naprej, glasneje je nazaj</string>
+    <string name="settings_keys_only">Samo gumbi</string>
+    <string name="settings_keys_only_hint">Zaslon ne upošteva dotikov. Meni odprta oba gumba skupaj ali poteza za nazaj</string>
+    <string name="keys_only_hint_touch">Dotiki so izklopljeni</string>
+    <string name="keys_only_hint_menu">Meni: oba gumba za glasnost</string>
+    <string name="settings_swipe_turns">Obračanje strani s potegom</string>
+    <string name="settings_swipe_turns_hint">Poleg območij dotika</string>
+    <string name="settings_orientation">Usmerjenost zaslona</string>
+    <string name="settings_orientation_hint">Obračanje telefona ne obrne zaslona. Enako je tudi v meniju branja, pod „Aa“.</string>
+    <string name="settings_folders">Mape s knjigami</string>
+    <string name="settings_folders_hint">Nove knjige, shranjene v teh mapah, se same dodajo v knjižnico.</string>
+    <string name="settings_folder_add">Poveži mapo</string>
+    <string name="settings_folder_remove">Prekini povezavo z mapo %1$s</string>
+    <string name="settings_silence">Ne moti</string>
+    <string name="settings_silence_granted">Dostop je odobren: medtem ko berete, obvestila molčijo. Klici in budilke se slišijo.</string>
+    <string name="settings_silence_denied">Dostopa ni: berete z obvestili.</string>
+    <string name="settings_silence_open">Odpri sistemske nastavitve</string>
+    <string name="settings_ask_on_entry">Vprašaj pred branjem</string>
+    <string name="settings_ask_on_entry_hint">Razloži dovoljenje, ko odprete knjigo</string>
+    <string name="settings_send_log">Pošlji dnevnik napak</string>
+    <string name="settings_send_log_hint">Dnevnik ostane v telefonu, razen če ga pošljete</string>
+    <string name="settings_about">O aplikaciji</string>
+    <string name="share_log_subject">Dnevnik napak: %1$s</string>
+    <string name="log_empty">Dnevnik napak je prazen.</string>
+
+    <string name="about_version">Različica %1$s</string>
+    <string name="about_offline">Deluje brez interneta. Brez analitike in oglasov.</string>
+    <string name="about_fonts">Pisave</string>
+    <string name="about_libraries">Knjižnice</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Obrezovanje robov</string>
+    <string name="crop_auto">Samodejno</string>
+    <string name="crop_manual">Ročno</string>
+    <string name="crop_none">Brez</string>
+    <string name="appearance_fixed_mode">Branje</string>
+    <string name="fixed_paged">Po straneh</string>
+    <string name="fixed_continuous">Neprekinjeno</string>
+    <string name="about_app_license">Licenca aplikacije</string>
+    <string name="about_source">Prosta programska oprema: delite in spreminjate jo lahko pod pogoji licence GNU AGPL 3.0.</string>
+    <string name="crop_page">Stran %1$d od %2$d</string>
+    <string name="crop_odd">Lihe strani</string>
+    <string name="crop_even">Sode strani</string>
+    <string name="crop_previous">Prejšnja stran te strani</string>
+    <string name="crop_next">Naslednja stran te strani</string>
+    <string name="appearance_columns">Dva stolpca</string>
+    <string name="columns_split">Stolpec za stolpcem</string>
+    <string name="columns_whole">Cela stran</string>
+    <string name="fixed_scroll">Pomikanje</string>
+    <string name="zone_scroll">Pomik</string>
+    <string name="appearance_flow">Branje</string>
+    <string name="flow_pages">Po straneh</string>
+    <string name="flow_scroll">Pomikanje</string>
+    <string name="zones_hint_select">Dotaknite se območja, da ga izberete, nato povlecite njega ali njegove kote.</string>
+    <string name="zones_hint_last_menu">Zadnje območje menija ostane: brez njega knjige ne bi mogli zapustiti.</string>
+    <string name="zones_hint_last_scroll">Zadnje območje pomika ostane: brez njega se knjiga s pomikanjem ne bi mogla premakniti.</string>
+    <string name="zones_a11y_next">Izberi naslednje območje</string>
+    <string name="zones_a11y_left">Premakni levo</string>
+    <string name="zones_a11y_right">Premakni desno</string>
+    <string name="zones_a11y_up">Premakni navzgor</string>
+    <string name="zones_a11y_down">Premakni navzdol</string>
+    <string name="zones_a11y_larger">Povečaj</string>
+    <string name="zones_a11y_smaller">Pomanjšaj</string>
+    <string name="crop_hint">Povlecite robove okvirja na tisto, kar naj ostane na zaslonu.</string>
+    <string name="crop_a11y_smaller">Obreži več z vseh strani</string>
+    <string name="crop_a11y_larger">Obreži manj z vseh strani</string>
+    <string name="permission_denied">Dostop je še vedno izklopljen, zato bodo obvestila prihajala, medtem ko berete.</string>
+    <string name="permission_retry">Poskusi znova</string>
+    <string name="font_add">Dodaj pisavo</string>
+    <string name="font_remove">Odstrani %1$s</string>
+    <string name="font_failed">To ni datoteka s pisavo, ki bi jo telefon lahko uporabil. Delujejo datoteke TTF in OTF.</string>
+    <string name="font_delete_title">Odstranim pisavo?</string>
+    <string name="font_delete_text">Pisava „%1$s“ bo odstranjena iz aplikacije. Knjige, ki so se brale z njo, se vrnejo na vgrajeno pisavo.</string>
+
+    <!-- Uvod ob prvem zagonu -->
+    <string name="intro_skip">Preskoči</string>
+    <string name="intro_next">Naprej</string>
+    <string name="intro_step">Korak %1$d od %2$d</string>
+    <string name="intro_title">Medtem ko berete, je telefon samo knjiga</string>
+    <string name="intro_text">Odprete knjigo in telefon utihne. Zaprete jo in spet je telefon.</string>
+    <string name="intro_silence_label">Tišina.</string>
+    <string name="intro_silence_text">Obvestila molčijo, dokler ne nehate brati. Klici in budilke se še vedno slišijo.</string>
+    <string name="intro_page_label">Samo stran.</string>
+    <string name="intro_page_text">Brez ure, brez ikon. Strani obračate s spodnjima kotoma zaslona ali z gumboma za glasnost.</string>
+    <string name="intro_exit_label">Držite za izhod.</string>
+    <string name="intro_exit_text">Če želite zapreti knjigo, pritisnite in držite „%1$s“ v meniju.</string>
+    <string name="intro_no_nagging">Brez opomnikov, ciljev in oglasov.</string>
+    <string name="buttons_title">Obračanje strani z gumboma za glasnost</string>
+    <string name="buttons_forward_text">Preverimo, ali delujeta na tem telefonu. Pritisnite gumb za glasnost, s katerim želite obračati naprej.</string>
+    <string name="buttons_back_text">Zdaj pritisnite drugega: ta bo obračal nazaj.</string>
+    <string name="buttons_both_text">Nazadnje pritisnite oba hkrati. Ko stran odgovarja samo na gumba, se tako odpre meni.</string>
+    <string name="buttons_same">To je isti gumb. Pritisnite drugega.</string>
+    <string name="buttons_row_forward">Naprej</string>
+    <string name="buttons_row_back">Nazaj</string>
+    <string name="buttons_row_menu">Meni</string>
+    <string name="buttons_press_forward">pritisnite gumb …</string>
+    <string name="buttons_press_back">pritisnite drugega …</string>
+    <string name="buttons_press_both">pritisnite oba …</string>
+    <string name="buttons_later">naslednji</string>
+    <string name="buttons_volume_up">glasneje</string>
+    <string name="buttons_volume_down">tišje</string>
+    <string name="buttons_both">oba skupaj</string>
+    <string name="buttons_menu_by_touch">sredina ali poteza za nazaj</string>
+    <string name="buttons_skip">Ne deluje? Preskoči</string>
+    <string name="buttons_skip_both">Ne morete pritisniti obeh? Preskočite ta korak</string>
+    <string name="buttons_ready_title">Pripravljeni ste na branje samo z gumbi</string>
+    <string name="buttons_ready_text">Izklopite dotik in zaslon postane samo stran, kot pri bralniku e-knjig. Dotaknite se ga ali nanj položite palec: besedilo ostane na mestu.</string>
+    <string name="buttons_ready_where">Vklopite „%1$s“ v Nastavitve → Branje.</string>
+    <string name="buttons_work_title">Gumba za glasnost delujeta</string>
+    <string name="buttons_work_text">Obračala bosta strani v vsaki knjigi. Oba skupaj nista delovala, zato se meni odpre z dotikom na sredini ali s potezo za nazaj.</string>
+    <string name="buttons_skipped_title">Potem obračajte z dotikom</string>
+    <string name="buttons_skipped_text">Spodnja kota zaslona obračata stran, sredina pa odpre meni. Dotiki drugje ne naredijo nič, zato telefon držite, kakor vam ustreza.</string>
+    <string name="buttons_skipped_why">Gumba morda uporablja druga aplikacija ali funkcija za dostopnost. Znova ju lahko nastavite v Nastavitve → Branje.</string>
+    <string name="buttons_try_again">Poskusi znova</string>
+    <string name="buttons_done">Končano</string>
+    <string name="buttons_picture">Telefon z gumboma za glasnost, prikazuje stran %1$d</string>
+    <string name="intro_silence_title">Naj telefon molči, medtem ko berete</string>
+    <string name="intro_silence_body">Medtem ko berete, aplikacija namesto vas vklopi funkcijo Ne moti. Klici in budilke se še vedno slišijo. Zaprete knjigo in vse je spet kot prej.</string>
+    <string name="intro_silence_once">Android za to potrebuje vaše dovoljenje, samo enkrat.</string>
+    <string name="intro_silence_next_screen">Na naslednjem zaslonu</string>
+    <string name="intro_silence_find">Na seznamu poiščite %1$s, vklopite stikalo in se vrnite sem.</string>
+    <string name="intro_silence_switch">Vklopite stikalo za %1$s in se vrnite sem.</string>
+    <string name="intro_silence_denied">Dostop še ni vklopljen, zato bodo obvestila med branjem še vedno prihajala.</string>
+    <string name="intro_silence_where">Vklopite stikalo ob %1$s. Na nekaterih telefonih se seznam imenuje „Dostop do funkcije Ne moti“ ali „Dostop do načinov“.</string>
+    <string name="intro_silence_later">Vklopite ga lahko pozneje v Nastavitvah.</string>
+    <string name="intro_done_title">Vse je pripravljeno</string>
+    <string name="intro_done_text">Dokler je knjiga odprta, telefon molči. Če želite zapustiti knjigo, pritisnite in držite „%1$s“ v meniju.</string>
+    <string name="intro_add_book">Dodaj knjigo</string>
+    <string name="intro_open_book">Odpri knjigo</string>
+    <string name="settings_buttons_setup">Nastavi gumba</string>
+    <string name="settings_buttons_setup_hint">Preverite ju in izberite, kateri obrača naprej</string>
+    <string name="settings_volume_keys_hint_up">Glasneje je naprej, tišje je nazaj</string>
+</resources>

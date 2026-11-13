@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An open book. One colour on purpose: the system tints mode icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,6.5C10.4,5.3 8,4.5 5,4.5C3.9,4.5 2.8,4.6 2,4.9V19.4C2.8,19.1 3.9,19 5,19C8,19 10.4,19.8 12,21C13.6,19.8 16,19 19,19C20.1,19 21.2,19.1 22,19.4V4.9C21.2,4.6 20.1,4.5 19,4.5C16,4.5 13.6,5.3 12,6.5ZM11,18.4C9.4,17.5 7.3,17 5,17C4.7,17 4.3,17 4,17V6.5C4.3,6.5 4.7,6.5 5,6.5C7.4,6.5 9.5,7.1 11,8.1ZM20,17C19.7,17 19.3,17 19,17C16.7,17 14.6,17.5 13,18.4V8.1C14.5,7.1 16.6,6.5 19,6.5C19.3,6.5 19.7,6.5 20,6.5Z" />
+</vector>

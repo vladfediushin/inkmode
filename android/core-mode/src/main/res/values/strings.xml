@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Name of the Do Not Disturb rule; Android 15+ lists it among the modes. -->
+    <string name="reading_mode_name">Reading</string>
+    <!-- Shown under the mode in Settings: when it turns on. -->
+    <string name="reading_mode_trigger">While a book is open</string>
+</resources>

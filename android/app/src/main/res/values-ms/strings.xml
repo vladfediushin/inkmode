@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Perpustakaan -->
+    <string name="library_continue">Teruskan</string>
+    <string name="library_add_book">Tambah buku</string>
+    <string name="library_formats_hint">EPUB, FB2, MOBI, AZW3, PDF, DjVu, DOC, DOCX, ODT, RTF, HTML, Markdown dan TXT</string>
+    <string name="library_add_description">Tambah buku</string>
+    <string name="library_others">Buku lain</string>
+    <string name="library_settings">Tetapan</string>
+    <string name="library_importing">Menambah buku…</string>
+    <string name="library_importing_many">Menambah buku: %1$d daripada %2$d</string>
+    <string name="library_percent">%1$d%%</string>
+    <string name="library_missing">tiada fail</string>
+
+    <string name="card_format">Format</string>
+    <string name="card_size">Saiz</string>
+    <string name="card_added">Ditambah</string>
+    <string name="card_delete">Alih keluar daripada perpustakaan</string>
+    <string name="card_close">Tutup</string>
+    <string name="delete_title">Alih keluar buku?</string>
+    <string name="delete_text">“%1$s” dan salinan failnya di dalam apl akan dialih keluar. Fail asal kekal di tempatnya.</string>
+    <string name="delete_confirm">Alih keluar</string>
+    <string name="cancel">Batal</string>
+    <string name="ok">OK</string>
+    <string name="action_read">Baca</string>
+
+    <string name="open_failed">Tidak dapat membuka fail: format tidak disokong atau fail rosak.</string>
+    <string name="import_failed_io">Tidak dapat membaca fail. Jika fail datang daripada apl lain, simpan ke telefon dan tambah dengan “+”.</string>
+    <string name="already_in_library">“%1$s” sudah ada dalam perpustakaan.</string>
+    <string name="nothing_to_open">Tiada fail untuk dibuka di sini. Kongsi fail buku itu sendiri.</string>
+    <string name="book_missing">Fail “%1$s” tiada pada peranti ini. Tambah fail yang sama sekali lagi dan buku akan kembali ke tempat yang sama.</string>
+    <string name="open_failed_reading">Tidak dapat membuka buku: fail rosak atau tidak boleh dibaca lagi.</string>
+    <string name="reopen_failed">Apl tertutup secara tiba-tiba semasa membuka semula buku anda. Mod membaca dimatikan; buku ada dalam perpustakaan.</string>
+    <string name="page_failed">Bahagian buku ini tidak dapat disusun atur. Anda boleh meneruskan daripada kandungan.</string>
+
+    <!-- Penerangan kebenaran -->
+    <string name="permission_title">Supaya telefon anda kekal tenang semasa anda membaca</string>
+    <string name="permission_text">Semasa anda membaca, apl menghidupkan Jangan Ganggu. Panggilan dan penggera tetap masuk. Apabila anda selesai, semuanya kembali seperti asal. Pada skrin seterusnya, hidupkan suis untuk apl ini.</string>
+    <string name="permission_allow">Benarkan</string>
+    <string name="permission_skip">Baca tanpa ini</string>
+
+    <!-- Ritual -->
+    <string name="ritual_silence_on">Pemberitahuan dimatikan sehingga anda selesai membaca</string>
+    <string name="ritual_silence_back">Pemberitahuan dihidupkan semula</string>
+    <string name="ritual_silence_still_on">Mod “%1$s” mungkin masih hidup: apl tidak lagi mempunyai akses untuk mematikannya. Anda boleh mematikannya dalam tetapan pantas.</string>
+    <string name="ritual_read_for">Anda membaca selama %1$s</string>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d minit</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d jam</item>
+    </plurals>
+    <string name="duration_hours_minutes">%1$s %2$s</string>
+
+    <!-- Halaman -->
+    <string name="zone_back">Undur</string>
+    <string name="zone_menu">Menu</string>
+    <string name="zone_forward">Maju</string>
+    <string name="end_of_book">Tamat</string>
+    <string name="battery_low">Bateri lemah</string>
+    <string name="a11y_next_page">Halaman seterusnya</string>
+    <string name="a11y_previous_page">Halaman sebelumnya</string>
+
+    <!-- Menu -->
+    <string name="menu_progress">Dibaca %1$d%%</string>
+    <string name="menu_page_of">Muka %1$d daripada %2$d</string>
+    <string name="menu_seek">Kedudukan dalam buku</string>
+    <string name="menu_back_to_page">Kembali ke muka %1$d</string>
+    <string name="menu_back_to_percent">Kembali ke %1$d%%</string>
+    <string name="menu_contents">Kandungan</string>
+    <string name="menu_go_to">Pergi ke</string>
+    <string name="menu_no_contents">Buku ini tiada kandungan</string>
+    <string name="menu_bookmarks">Penanda buku</string>
+    <string name="menu_search">Cari</string>
+    <string name="search_hint">Cari dalam buku</string>
+    <string name="search_nothing">Tiada hasil</string>
+    <string name="menu_no_bookmarks">Belum ada penanda buku. Butang reben dalam menu menandakan halaman yang sedang anda baca.</string>
+    <string name="bookmark_add">Tanda halaman ini</string>
+    <string name="bookmark_remove_here">Alih keluar penanda buku daripada halaman ini</string>
+    <string name="bookmark_remove">Alih keluar penanda buku</string>
+    <string name="bookmark_page">Muka %1$d</string>
+    <string name="menu_appearance_short">Aa</string>
+    <string name="menu_exit">Keluar</string>
+    <string name="menu_hold_hint">Tahan untuk keluar</string>
+    <string name="menu_hold_short">tahan</string>
+    <string name="menu_back">Kembali ke menu</string>
+
+    <string name="appearance_title">Penampilan</string>
+    <string name="appearance_tone">Warna</string>
+    <string name="appearance_font">Fon</string>
+    <string name="appearance_size">Saiz</string>
+    <string name="appearance_margins">Margin</string>
+    <string name="appearance_spacing">Jarak baris</string>
+    <string name="appearance_alignment">Penjajaran</string>
+    <string name="alignment_left">Kiri</string>
+    <string name="alignment_justified">Rata</string>
+    <string name="appearance_orientation">Skrin</string>
+    <string name="orientation_portrait">Potret</string>
+    <string name="orientation_landscape">Landskap, atas ke kiri</string>
+    <string name="orientation_reverse_portrait">Potret, terbalik</string>
+    <string name="orientation_reverse_landscape">Landskap, atas ke kanan</string>
+    <string name="appearance_brightness">Kecerahan</string>
+    <string name="brightness_system">Ikut sistem</string>
+    <string name="size_smaller">Teks lebih kecil</string>
+    <string name="size_larger">Teks lebih besar</string>
+
+    <string name="tone_paper">Kertas</string>
+    <string name="tone_sepia">Sepia</string>
+    <string name="tone_night">Malam</string>
+    <string name="margins_narrow">Sempit</string>
+    <string name="margins_medium">Sederhana</string>
+    <string name="margins_wide">Luas</string>
+
+    <!-- Tetapan -->
+    <string name="nav_back">Kembali</string>
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_reading">Membaca</string>
+    <string name="settings_zones">Zon ketik</string>
+    <string name="settings_zones_hint">Tempat untuk mengetik bagi membalik halaman dan membuka menu, dan tempat untuk menyeret apabila buku dilungsur. Skrin tegak dan skrin condong ada zon masing-masing: ketik salah satu untuk mengubah.</string>
+    <string name="settings_zones_edit">Ubah</string>
+    <string name="settings_zones_upright">Skrin tegak</string>
+    <string name="settings_zones_sideways">Skrin condong</string>
+    <string name="zones_add">Tambah zon</string>
+    <string name="zones_delete">Padam zon</string>
+    <string name="zones_reset">Kembali ke zon lalai</string>
+    <string name="zones_turn">Putar skrin</string>
+    <string name="zones_done">Selesai</string>
+    <string name="settings_volume_keys">Balik halaman dengan butang kelantangan</string>
+    <string name="settings_volume_keys_hint">Kecilkan kelantangan untuk maju, kuatkan kelantangan untuk undur</string>
+    <string name="settings_keys_only">Butang sahaja</string>
+    <string name="settings_keys_only_hint">Skrin tidak bertindak balas pada sentuhan. Menu dibuka dengan kedua-dua butang serentak atau gerak isyarat kembali</string>
+    <string name="keys_only_hint_touch">Sentuhan dimatikan</string>
+    <string name="keys_only_hint_menu">Menu: kedua-dua butang kelantangan</string>
+    <string name="settings_swipe_turns">Balik halaman dengan leret</string>
+    <string name="settings_swipe_turns_hint">Selain zon ketik</string>
+    <string name="settings_orientation">Orientasi skrin</string>
+    <string name="settings_orientation_hint">Memutar telefon tidak memutar skrin. Terdapat juga dalam menu bacaan, di bawah Aa.</string>
+    <string name="settings_folders">Folder buku</string>
+    <string name="settings_folders_hint">Buku baharu yang disimpan dalam folder ini masuk ke perpustakaan dengan sendirinya.</string>
+    <string name="settings_folder_add">Sambung folder</string>
+    <string name="settings_folder_remove">Putuskan %1$s</string>
+    <string name="settings_silence">Jangan Ganggu</string>
+    <string name="settings_silence_granted">Akses diberikan: pemberitahuan kekal senyap semasa anda membaca. Panggilan dan penggera tetap masuk.</string>
+    <string name="settings_silence_denied">Tiada akses: anda membaca dengan pemberitahuan.</string>
+    <string name="settings_silence_open">Buka tetapan sistem</string>
+    <string name="settings_ask_on_entry">Tanya sebelum membaca</string>
+    <string name="settings_ask_on_entry_hint">Terangkan kebenaran ini apabila anda membuka buku</string>
+    <string name="settings_send_log">Hantar log ralat</string>
+    <string name="settings_send_log_hint">Log kekal pada telefon melainkan anda menghantarnya</string>
+    <string name="settings_about">Perihal</string>
+    <string name="share_log_subject">Log ralat %1$s</string>
+    <string name="log_empty">Log ralat kosong.</string>
+
+    <string name="about_version">Versi %1$s</string>
+    <string name="about_offline">Berfungsi tanpa internet. Tanpa analitik, tanpa iklan.</string>
+    <string name="about_fonts">Fon</string>
+    <string name="about_libraries">Pustaka</string>
+
+    <!-- Paywall -->
+    <string name="appearance_crop">Pangkas margin</string>
+    <string name="crop_auto">Auto</string>
+    <string name="crop_manual">Manual</string>
+    <string name="crop_none">Tiada</string>
+    <string name="appearance_fixed_mode">Membaca</string>
+    <string name="fixed_paged">Ikut halaman</string>
+    <string name="fixed_continuous">Berterusan</string>
+    <string name="about_app_license">Lesen apl</string>
+    <string name="about_source">Perisian bebas: anda boleh berkongsi dan mengubahnya di bawah GNU AGPL 3.0.</string>
+    <string name="crop_page">Muka %1$d daripada %2$d</string>
+    <string name="crop_odd">Muka ganjil</string>
+    <string name="crop_even">Muka genap</string>
+    <string name="crop_previous">Muka sebelumnya di sisi ini</string>
+    <string name="crop_next">Muka seterusnya di sisi ini</string>
+    <string name="appearance_columns">Dua lajur</string>
+    <string name="columns_split">Lajur demi lajur</string>
+    <string name="columns_whole">Seluruh halaman</string>
+    <string name="fixed_scroll">Lungsur</string>
+    <string name="zone_scroll">Lungsur</string>
+    <string name="appearance_flow">Membaca</string>
+    <string name="flow_pages">Ikut halaman</string>
+    <string name="flow_scroll">Lungsur</string>
+    <string name="zones_hint_select">Ketik zon untuk memilihnya, kemudian seret zon atau sudutnya.</string>
+    <string name="zones_hint_last_menu">Zon menu terakhir kekal: tanpanya, buku tidak dapat ditutup.</string>
+    <string name="zones_hint_last_scroll">Zon lungsur terakhir kekal: tanpanya, buku yang dilungsur tidak dapat bergerak.</string>
+    <string name="zones_a11y_next">Pilih zon seterusnya</string>
+    <string name="zones_a11y_left">Alih ke kiri</string>
+    <string name="zones_a11y_right">Alih ke kanan</string>
+    <string name="zones_a11y_up">Alih ke atas</string>
+    <string name="zones_a11y_down">Alih ke bawah</string>
+    <string name="zones_a11y_larger">Besarkan</string>
+    <string name="zones_a11y_smaller">Kecilkan</string>
+    <string name="crop_hint">Seret tepi bingkai ke bahagian yang patut kekal pada skrin.</string>
+    <string name="crop_a11y_smaller">Pangkas lebih banyak pada setiap sisi</string>
+    <string name="crop_a11y_larger">Pangkas lebih sedikit pada setiap sisi</string>
+    <string name="permission_denied">Akses masih dimatikan, jadi pemberitahuan akan masuk semasa anda membaca.</string>
+    <string name="permission_retry">Cuba lagi</string>
+    <string name="font_add">Tambah fon</string>
+    <string name="font_remove">Alih keluar %1$s</string>
+    <string name="font_failed">Bukan fail fon yang boleh digunakan oleh telefon ini. Fail TTF dan OTF boleh digunakan.</string>
+    <string name="font_delete_title">Alih keluar fon?</string>
+    <string name="font_delete_text">“%1$s” akan dialih keluar daripada apl. Buku yang dibaca dengannya akan kembali kepada fon terbina dalam.</string>
+
+    <!-- Pengenalan kali pertama -->
+    <string name="intro_skip">Langkau</string>
+    <string name="intro_next">Seterusnya</string>
+    <string name="intro_step">Langkah %1$d daripada %2$d</string>
+    <string name="intro_title">Semasa anda membaca, telefon anda hanyalah sebuah buku</string>
+    <string name="intro_text">Buka buku dan telefon anda menjadi tenang. Tutup, dan ia kembali menjadi telefon.</string>
+    <string name="intro_silence_label">Sunyi.</string>
+    <string name="intro_silence_text">Pemberitahuan kekal senyap sehingga anda berhenti membaca. Panggilan dan penggera tetap masuk.</string>
+    <string name="intro_page_label">Halaman sahaja.</string>
+    <string name="intro_page_text">Tiada jam, tiada ikon. Balik halaman dengan penjuru bawah skrin atau butang kelantangan.</string>
+    <string name="intro_exit_label">Tahan untuk keluar.</string>
+    <string name="intro_exit_text">Untuk menutup buku, tekan dan tahan “%1$s” dalam menu.</string>
+    <string name="intro_no_nagging">Tiada peringatan, tiada sasaran, tiada iklan.</string>
+    <string name="buttons_title">Balik halaman dengan butang kelantangan</string>
+    <string name="buttons_forward_text">Mari semak sama ada butang berfungsi pada telefon ini. Tekan butang kelantangan yang anda mahu gunakan untuk maju.</string>
+    <string name="buttons_back_text">Sekarang tekan satu lagi: ia akan undur.</string>
+    <string name="buttons_both_text">Akhir sekali, tekan kedua-duanya serentak. Apabila halaman hanya bertindak balas pada butang, ini membuka menu.</string>
+    <string name="buttons_same">Itu butang yang sama. Tekan yang satu lagi.</string>
+    <string name="buttons_row_forward">Maju</string>
+    <string name="buttons_row_back">Undur</string>
+    <string name="buttons_row_menu">Menu</string>
+    <string name="buttons_press_forward">tekan satu butang…</string>
+    <string name="buttons_press_back">tekan yang satu lagi…</string>
+    <string name="buttons_press_both">tekan kedua-duanya…</string>
+    <string name="buttons_later">seterusnya</string>
+    <string name="buttons_volume_up">kuatkan kelantangan</string>
+    <string name="buttons_volume_down">kecilkan kelantangan</string>
+    <string name="buttons_both">kedua-duanya</string>
+    <string name="buttons_menu_by_touch">ketik tengah atau gerak isyarat kembali</string>
+    <string name="buttons_skip">Tidak berfungsi? Langkau</string>
+    <string name="buttons_skip_both">Tidak dapat menekan kedua-duanya? Langkau langkah ini</string>
+    <string name="buttons_ready_title">Anda sedia membaca dengan butang sahaja</string>
+    <string name="buttons_ready_text">Matikan sentuhan, dan skrin menjadi sekadar halaman, seperti pada pembaca e-buku. Ketik atau letakkan ibu jari padanya: teks kekal di tempatnya.</string>
+    <string name="buttons_ready_where">Hidupkan “%1$s” dalam Tetapan → Membaca.</string>
+    <string name="buttons_work_title">Butang kelantangan berfungsi</string>
+    <string name="buttons_work_text">Butang ini akan membalik halaman dalam setiap buku. Kedua-duanya serentak tidak berjaya, jadi menu dibuka dengan ketikan di tengah atau gerak isyarat kembali.</string>
+    <string name="buttons_skipped_title">Kalau begitu, balik halaman dengan mengetik</string>
+    <string name="buttons_skipped_text">Dua penjuru bawah skrin membalik halaman, dan bahagian tengah membuka menu. Ketikan di tempat lain tidak berbuat apa-apa, jadi pegang telefon anda sesuka hati.</string>
+    <string name="buttons_skipped_why">Apl lain atau ciri kebolehaksesan mungkin sedang menggunakan butang itu. Anda boleh menyediakannya semula dalam Tetapan → Membaca.</string>
+    <string name="buttons_try_again">Cuba lagi</string>
+    <string name="buttons_done">Selesai</string>
+    <string name="buttons_picture">Telefon dengan butang kelantangan, memaparkan muka %1$d</string>
+    <string name="intro_silence_title">Pastikan telefon anda tenang semasa anda membaca</string>
+    <string name="intro_silence_body">Semasa anda membaca, apl menghidupkan Jangan Ganggu untuk anda. Panggilan dan penggera tetap masuk. Tutup buku dan semuanya kembali normal.</string>
+    <string name="intro_silence_once">Android memerlukan kebenaran anda untuk ini, sekali sahaja.</string>
+    <string name="intro_silence_next_screen">Pada skrin seterusnya</string>
+    <string name="intro_silence_find">Cari %1$s dalam senarai, hidupkan suis, kemudian kembali ke sini.</string>
+    <string name="intro_silence_switch">Hidupkan suis untuk %1$s, kemudian kembali ke sini.</string>
+    <string name="intro_silence_denied">Akses belum dihidupkan, jadi pemberitahuan akan tetap masuk semasa anda membaca.</string>
+    <string name="intro_silence_where">Hidupkan suis di sebelah %1$s. Pada sesetengah telefon, senarai ini dipanggil “Akses Jangan Ganggu” atau “Akses mod”.</string>
+    <string name="intro_silence_later">Anda boleh menghidupkannya kemudian dalam Tetapan.</string>
+    <string name="intro_done_title">Semuanya sedia</string>
+    <string name="intro_done_text">Semasa buku dibuka, telefon anda kekal tenang. Untuk keluar daripada buku, tekan dan tahan “%1$s” dalam menu.</string>
+    <string name="intro_add_book">Tambah buku</string>
+    <string name="intro_open_book">Buka buku</string>
+    <string name="settings_buttons_setup">Sediakan butang</string>
+    <string name="settings_buttons_setup_hint">Semak butang dan pilih yang untuk maju</string>
+    <string name="settings_volume_keys_hint_up">Kuatkan kelantangan untuk maju, kecilkan kelantangan untuk undur</string>
+</resources>
