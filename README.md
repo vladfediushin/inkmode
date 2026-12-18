@@ -1,71 +1,33 @@
 # Inkmode
 
-**A book mode for your phone.** Inkmode is an Android e-book reader that turns the phone into a
-single-purpose device while you read, the way an e-ink reader is one. Open a book and Do Not
-Disturb comes on; leave the page and your phone is a phone again.
+An Android e-book reader for reading without distractions. While a book is open, the phone
+stays quiet, and a stray touch doesn't turn the page or open the menu.
 
-It is not a reader with a focus feature bolted on. It is a calm reader with as few features as
-it can get away with, built for people who used to read and now open a book only to end up in a
-messenger two pages later.
+**[Google Play](https://play.google.com/store/apps/details?id=app.inkmode)** ·
+**[APK in Releases](../../releases)** · Android 10 or newer · version 0.9, public beta
 
 <p>
-  <img src="docs/screenshots/library.png" width="240" alt="Library with the current book and a Continue button">
-  <img src="docs/screenshots/page.png" width="240" alt="A page of a book: text only, no status bar">
-  <img src="docs/screenshots/menu.png" width="240" alt="The reading menu over the page, with the tap zones and the hold-to-exit button">
+  <img src="docs/screenshots/reading.jpg" width="400" alt="Reading mode: a page in the paper and night tones, and a scanned PDF in landscape">
+  <img src="docs/screenshots/controls.jpg" width="400" alt="Controls: tap zones over the page with the hold-to-exit button, the zone editor, and the appearance settings">
 </p>
 
-<sub>The book in the screenshots is <i>El ingenioso hidalgo don Quijote de la Mancha</i> from the
-<a href="https://www.cervantesvirtual.com/obra/el-ingenioso-hidalgo-don-quijote-de-la-mancha-2012/">Biblioteca Virtual Miguel de Cervantes</a>
-(CC BY-NC 4.0), with the publisher's logo removed from the cover.</sub>
+- **Do Not Disturb while you read.** It comes on when the page opens and goes off when you leave
+  it. Calls and alarms still come through.
+- **Tap zones you set up.** Back, Forward and Menu are small zones you can move and resize; a tap
+  anywhere else does nothing. Or turn pages with the volume buttons.
+- **Exit takes a hold.** Leaving the book means holding a button for a moment, long enough to
+  notice you are about to.
+- **Formats:** EPUB, FB2, MOBI and AZW3 without DRM, PDF, DjVu, DOCX, DOC, ODT, RTF, HTML,
+  Markdown and TXT. PDF and DjVu are cropped to the text and tinted to the reading tone.
+- **Paper, sepia and night tones,** built-in or your own fonts, an interface in 50 languages.
 
-> Version 0.9, a public beta. It is in daily use, but expect rough edges.
-
-## How it works
-
-- **One tap in.** Tap *Continue* or a book: a second of fade, "Notifications are off until you
-  stop reading", and the page.
-- **Silence only while the page is on screen.** Notifications are muted through Android's own
-  Do Not Disturb; calls always come through. Switch apps, lock the screen or close the book and
-  Do Not Disturb turns off at once. Come back within a minute and you are straight back on the page.
-- **A little friction on the way out.** Exit is a button you hold for a moment, not a tap. No
-  "are you sure?", no guilt.
-- **Nothing on the page but the page.** No status bar, clock or notifications; the battery shows
-  up only when it is nearly flat. Pages turn with a short soft change, like e-ink, not a slide.
-- **Small tap zones.** Two corners at the bottom turn pages, a small zone in the middle opens the
-  menu, and a tap anywhere else does nothing. Volume buttons turn pages too. Zones can be moved
-  and resized.
-
-What it deliberately does not have: reminders, streaks, goals, badges, social features,
-recommendations, a progress bar on the page, or a "shield" that blocks other apps.
-
-## Features
-
-- **Formats:** EPUB 2/3, FB2 and FB2.ZIP, MOBI/AZW/AZW3 (without DRM), TXT, HTML, DOCX, DOC, ODT,
-  RTF, Markdown, PDF and DjVu. Any of them can come in a ZIP; TXT and FB2 encodings are detected.
-- **PDF and DjVu** read like on e-readers: fit to width, the page shown screen by screen, margins
-  cropped automatically or by hand, and the page tinted to the reading theme.
-- **Typography:** Literata and Source Sans 3 built in, or your own TTF/OTF fonts; size, margins,
-  line spacing, optional justification with hyphenation.
-- **Three tones,** paper, sepia and night, none of them pure white, and brightness for the app's
-  window only.
-- **Navigation:** table of contents, bookmarks, full-text search, footnotes in a sheet.
-- **Library:** add files, open them from other apps with *Open with* or *Share*, or connect a
-  folder whose new books are picked up on their own.
-- **Orientation** chosen in the menu, not by the phone's sensor, so reading lying down does not
-  flip the text.
-- **Interface in 50 languages,** including right-to-left ones.
-
-## Privacy
-
-Inkmode does not go online. There are no accounts, analytics or ads, and books stay on the
-device. The app has no network permission at all.
-
-Errors are written to a small local log with file paths and book names taken out. It leaves the
-phone only if you share it yourself from Settings. The full [privacy policy](PRIVACY.md) is short.
+No accounts, ads or analytics. The app has no network permission, and books stay on the device.
+More in the [privacy policy](PRIVACY.md).
 
 ## Install
 
-Download the APK from [Releases](../../releases) and open it on the phone. Android 10 or newer.
+Get it on [Google Play](https://play.google.com/store/apps/details?id=app.inkmode), or download
+the APK from [Releases](../../releases) and open it on the phone. Android 10 or newer.
 
 Inkmode asks for one permission, Do Not Disturb access, with an explanation and the system screen
 to grant it. Without it you can still read; notifications just stay on.
