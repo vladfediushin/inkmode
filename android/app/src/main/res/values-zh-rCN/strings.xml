@@ -153,6 +153,7 @@
 
     <string name="about_version">版本 %1$s</string>
     <string name="about_offline">无需联网即可使用。没有统计分析，没有广告。</string>
+    <string name="about_contact">欢迎反馈意见，或直接写信给开发者：</string>
     <string name="about_fonts">字体</string>
     <string name="about_libraries">第三方库</string>
 

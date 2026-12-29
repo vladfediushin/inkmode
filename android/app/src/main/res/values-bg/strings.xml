@@ -155,6 +155,7 @@
 
     <string name="about_version">Версия %1$s</string>
     <string name="about_offline">Работи без интернет. Без анализи и реклами.</string>
+    <string name="about_contact">Споделете мнение или просто пишете на разработчика:</string>
     <string name="about_fonts">Шрифтове</string>
     <string name="about_libraries">Библиотеки</string>
 

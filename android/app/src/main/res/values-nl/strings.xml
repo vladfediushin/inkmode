@@ -155,6 +155,7 @@
 
     <string name="about_version">Versie %1$s</string>
     <string name="about_offline">Werkt zonder internet. Geen analyse, geen advertenties.</string>
+    <string name="about_contact">Deel je feedback of schrijf gewoon de ontwikkelaar:</string>
     <string name="about_fonts">Lettertypen</string>
     <string name="about_libraries">Bibliotheken</string>
 

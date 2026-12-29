@@ -155,6 +155,7 @@
 
     <string name="about_version">आवृत्ती %1$s</string>
     <string name="about_offline">इंटरनेटशिवाय काम करते. ॲनालिटिक्स नाही, जाहिराती नाहीत.</string>
+    <string name="about_contact">अभिप्राय द्या किंवा थेट डेव्हलपरला लिहा:</string>
     <string name="about_fonts">फॉन्ट</string>
     <string name="about_libraries">लायब्ररी</string>
 

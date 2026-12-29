@@ -153,6 +153,7 @@
 
     <string name="about_version">버전 %1$s</string>
     <string name="about_offline">인터넷 없이 작동합니다. 분석 도구도 광고도 없습니다.</string>
+    <string name="about_contact">의견을 보내거나 개발자에게 편하게 연락하세요:</string>
     <string name="about_fonts">글꼴</string>
     <string name="about_libraries">라이브러리</string>
 

@@ -155,6 +155,7 @@
 
     <string name="about_version">Sürüm %1$s</string>
     <string name="about_offline">İnternet olmadan çalışır. Analiz ve reklam yok.</string>
+    <string name="about_contact">Görüşünüzü paylaşın ya da geliştiriciye yazın:</string>
     <string name="about_fonts">Yazı tipleri</string>
     <string name="about_libraries">Kitaplıklar</string>
 

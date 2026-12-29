@@ -48,8 +48,8 @@ class Page(
 
 /**
  * Breaks a chapter into pages of [pageHeight] pixels. Lines are never cut; a heading is not left
- * at the bottom of a page; a paragraph does not leave a single first line at the bottom (orphan)
- * or a single last line at the top (widow).
+ * at the bottom of a page. Paragraphs break at any line, single first and last lines included: on a
+ * screen, above all in landscape, lines left empty to avoid those look like the end of a chapter.
  *
  * Body text keeps to a grid of [grid] pixels, the height of a body line: after a heading, an image
  * or anything else of another height, the next body paragraph starts on the next grid line. So the
@@ -98,13 +98,7 @@ class Paginator(height: Int, private val measurer: BlockMeasurer, private val gr
             while (line < layout.lineCount) {
                 val remaining = layout.lineCount - line
                 var fit = linesThatFit(layout, line, pageHeight - y)
-                // Widow: do not carry a single last line over; take one more line with it.
-                if (fit >= 2 && remaining - fit == 1) fit -= 1
-                if (fit < remaining && y > 0) {
-                    if (!m.splittable && line == 0) fit = 0
-                    // Orphan: do not leave a single first line at the bottom.
-                    if (line == 0 && fit == 1) fit = 0
-                }
+                if (!m.splittable && line == 0 && fit < remaining && y > 0) fit = 0
                 if (fit == 0) {
                     if (y == 0) {
                         fit = 1 // taller than a page: place it anyway rather than loop
@@ -127,9 +121,9 @@ class Paginator(height: Int, private val measurer: BlockMeasurer, private val gr
     }
 
     /**
-     * Height from the top of keep-with-next block [first] to the least of what follows that may start
-     * a page: through every following keep-with-next block (a part title, then a chapter title), and the
-     * first lines of the block after them that the orphan and widow rules let stand alone.
+     * Height from the top of keep-with-next block [first] to the least of what has to follow it on the
+     * same page: every following keep-with-next block (a part title, then a chapter title), and the
+     * first two lines of the block after them.
      */
     private fun keptHeight(first: Int, count: Int, measure: (Int) -> MeasuredBlock): Int {
         var height = 0
@@ -144,8 +138,6 @@ class Paginator(height: Int, private val measurer: BlockMeasurer, private val gr
         val lines = m.layout.lineCount
         return height + when {
             m.keepWithNext || !m.splittable -> heightOf(m.layout, lines)
-            // Two lines of three would leave a widow, and one line left of those would be an orphan.
-            lines == 3 -> heightOf(m.layout, 3)
             else -> heightOf(m.layout, minOf(2, lines))
         }
     }

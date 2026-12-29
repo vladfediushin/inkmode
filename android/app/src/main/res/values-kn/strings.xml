@@ -156,6 +156,7 @@
 
     <string name="about_version">ಆವೃತ್ತಿ %1$s</string>
     <string name="about_offline">ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ಅನಾಲಿಟಿಕ್ಸ್ ಇಲ್ಲ, ಜಾಹೀರಾತುಗಳಿಲ್ಲ.</string>
+    <string name="about_contact">ಅಭಿಪ್ರಾಯ ಹಂಚಿಕೊಳ್ಳಿ ಅಥವಾ ನೇರವಾಗಿ ಡೆವಲಪರ್‌ಗೆ ಬರೆಯಿರಿ:</string>
     <string name="about_fonts">ಫಾಂಟ್‌ಗಳು</string>
     <string name="about_libraries">ಲೈಬ್ರರಿಗಳು</string>
 

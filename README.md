@@ -4,7 +4,7 @@ An Android e-book reader for reading without distractions. While a book is open,
 stays quiet, and a stray touch doesn't turn the page or open the menu.
 
 **[Google Play](https://play.google.com/store/apps/details?id=app.inkmode)** ·
-**[APK in Releases](../../releases)** · Android 10 or newer · version 0.9, public beta
+**[APK in Releases](../../releases)** · Android 10 or newer · version 0.10, public beta
 
 <p>
   <img src="docs/screenshots/reading.jpg" width="400" alt="Reading mode: a page in the paper and night tones, and a scanned PDF in landscape">

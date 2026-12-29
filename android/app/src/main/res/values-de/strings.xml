@@ -123,6 +123,7 @@
     <string name="log_empty">Das Fehlerprotokoll ist leer.</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_offline">Funktioniert ohne Internet. Keine Analyse, keine Werbung.</string>
+    <string name="about_contact">Feedback geben oder einfach dem Entwickler schreiben:</string>
     <string name="about_fonts">Schriften</string>
     <string name="about_libraries">Bibliotheken</string>
 

@@ -159,6 +159,7 @@
 
     <string name="about_version">Verzia %1$s</string>
     <string name="about_offline">Funguje bez internetu. Bez analytiky a reklám.</string>
+    <string name="about_contact">Podeľte sa o názor alebo jednoducho napíšte vývojárovi:</string>
     <string name="about_fonts">Písma</string>
     <string name="about_libraries">Knižnice</string>
 

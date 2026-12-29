@@ -159,6 +159,7 @@
 
     <string name="about_version">Različica %1$s</string>
     <string name="about_offline">Deluje brez interneta. Brez analitike in oglasov.</string>
+    <string name="about_contact">Delite mnenje ali preprosto pišite razvijalcu:</string>
     <string name="about_fonts">Pisave</string>
     <string name="about_libraries">Knjižnice</string>
 

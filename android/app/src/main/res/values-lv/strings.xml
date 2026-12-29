@@ -141,6 +141,7 @@
     <string name="log_empty">Kļūdu žurnāls ir tukšs.</string>
     <string name="about_version">Versija %1$s</string>
     <string name="about_offline">Darbojas bez interneta. Bez analītikas, bez reklāmām.</string>
+    <string name="about_contact">Dalieties atsauksmēs vai vienkārši rakstiet izstrādātājam:</string>
     <string name="about_fonts">Fonti</string>
     <string name="about_libraries">Bibliotēkas</string>
     <string name="appearance_crop">Apgriezt malas</string>

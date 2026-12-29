@@ -157,6 +157,7 @@
 
     <string name="about_version">Verzija %1$s</string>
     <string name="about_offline">Radi bez interneta. Bez analitike i oglasa.</string>
+    <string name="about_contact">Podijelite mišljenje ili jednostavno pišite razvojnom programeru:</string>
     <string name="about_fonts">Fontovi</string>
     <string name="about_libraries">Biblioteke</string>
 

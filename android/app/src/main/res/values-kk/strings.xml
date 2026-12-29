@@ -155,6 +155,7 @@
 
     <string name="about_version">%1$s нұсқасы</string>
     <string name="about_offline">Интернетсіз жұмыс істейді. Талдаусыз, жарнамасыз.</string>
+    <string name="about_contact">Пікіріңізді бөлісіңіз немесе әзірлеушіге жай ғана жазыңыз:</string>
     <string name="about_fonts">Қаріптер</string>
     <string name="about_libraries">Кітапханалар</string>
 

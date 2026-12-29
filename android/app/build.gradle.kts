@@ -16,8 +16,8 @@ android {
         applicationId = "app.inkmode"
         minSdk = 29
         targetSdk = 36
-        versionCode = 22
-        versionName = "0.9"
+        versionCode = 23
+        versionName = "0.10"
         // MuPDF is native: phones (64- and 32-bit ARM) and the x86-64 emulator; 32-bit x86 devices are gone.
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64") }
     }

@@ -141,6 +141,7 @@
     <string name="log_empty">El registre d’errors és buit.</string>
     <string name="about_version">Versió %1$s</string>
     <string name="about_offline">Funciona sense internet. Sense analítiques ni anuncis.</string>
+    <string name="about_contact">Comparteix la teva opinió o simplement escriu al desenvolupador:</string>
     <string name="about_fonts">Tipus de lletra</string>
     <string name="about_libraries">Biblioteques</string>
     <string name="appearance_crop">Retalla els marges</string>

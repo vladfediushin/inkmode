@@ -157,6 +157,7 @@
 
     <string name="about_version">Верзија %1$s</string>
     <string name="about_offline">Ради без интернета. Без аналитике и реклама.</string>
+    <string name="about_contact">Поделите утисак или једноставно пишите програмеру:</string>
     <string name="about_fonts">Фонтови</string>
     <string name="about_libraries">Библиотеке</string>
 

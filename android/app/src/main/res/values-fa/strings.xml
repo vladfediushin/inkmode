@@ -157,6 +157,7 @@
 
     <string name="about_version">نسخهٔ %1$s</string>
     <string name="about_offline">بدون اینترنت کار می‌کند. بدون تحلیل داده و بدون تبلیغات.</string>
+    <string name="about_contact">نظرتان را بگویید یا مستقیم به سازنده بنویسید:</string>
     <string name="about_fonts">قلم‌ها</string>
     <string name="about_libraries">کتابخانه‌های نرم‌افزاری</string>
 

@@ -155,6 +155,7 @@
 
     <string name="about_version">%1$s verzió</string>
     <string name="about_offline">Internet nélkül is működik. Elemzés és reklám nélkül.</string>
+    <string name="about_contact">Ossza meg véleményét, vagy írjon a fejlesztőnek:</string>
     <string name="about_fonts">Betűtípusok</string>
     <string name="about_libraries">Könyvtárak</string>
 

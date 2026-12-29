@@ -165,6 +165,7 @@
 
     <string name="about_version">الإصدار %1$s</string>
     <string name="about_offline">يعمل دون اتصال بالإنترنت. بلا تحليلات ولا إعلانات.</string>
+    <string name="about_contact">شارك رأيك أو راسل المطوّر مباشرة:</string>
     <string name="about_fonts">الخطوط</string>
     <string name="about_libraries">المكتبات البرمجية</string>
 

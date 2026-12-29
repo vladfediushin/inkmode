@@ -155,6 +155,7 @@
 
     <string name="about_version">Toleo la %1$s</string>
     <string name="about_offline">Hufanya kazi bila intaneti. Hakuna uchanganuzi, hakuna matangazo.</string>
+    <string name="about_contact">Toa maoni au mwandikie tu msanidi programu:</string>
     <string name="about_fonts">Fonti</string>
     <string name="about_libraries">Maktaba</string>
 

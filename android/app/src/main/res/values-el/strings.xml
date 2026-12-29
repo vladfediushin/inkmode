@@ -155,6 +155,7 @@
 
     <string name="about_version">Έκδοση %1$s</string>
     <string name="about_offline">Λειτουργεί χωρίς διαδίκτυο. Χωρίς αναλυτικά στοιχεία, χωρίς διαφημίσεις.</string>
+    <string name="about_contact">Πείτε τη γνώμη σας ή απλώς γράψτε στον προγραμματιστή:</string>
     <string name="about_fonts">Γραμματοσειρές</string>
     <string name="about_libraries">Βιβλιοθήκες</string>
 

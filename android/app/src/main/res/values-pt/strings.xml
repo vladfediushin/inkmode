@@ -125,6 +125,7 @@
     <string name="log_empty">O registro de erros está vazio.</string>
     <string name="about_version">Versão %1$s</string>
     <string name="about_offline">Funciona sem internet. Sem análises, sem anúncios.</string>
+    <string name="about_contact">Envie sua opinião ou simplesmente escreva para o desenvolvedor:</string>
     <string name="about_fonts">Fontes</string>
     <string name="about_libraries">Bibliotecas</string>
 

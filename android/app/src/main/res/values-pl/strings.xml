@@ -159,6 +159,7 @@
 
     <string name="about_version">Wersja %1$s</string>
     <string name="about_offline">Działa bez internetu. Bez analityki i reklam.</string>
+    <string name="about_contact">Podziel się opinią lub po prostu napisz do twórcy aplikacji:</string>
     <string name="about_fonts">Czcionki</string>
     <string name="about_libraries">Biblioteki</string>
 

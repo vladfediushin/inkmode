@@ -81,18 +81,15 @@ class PaginatorTest {
 
     @Test
     fun `a heading is not stranded when only one line of the next paragraph would fit`() {
-        // One line would fit after the heading, but the orphan rule would then move the paragraph.
+        // One line would fit after the heading; it takes two to keep the heading there.
         val pages = paginate(lines(6), Block.Heading("H"), lines(5))
         assertEquals(listOf("0:0-6", "1:0-1 2:0-5"), pages.describe())
     }
 
     @Test
-    fun `a heading needs all of a three-line paragraph, since two would leave a widow`() {
-        // After the heading 2 lines fit, and two of three would be cut back to an orphan.
+    fun `a heading stays with two lines of a three-line paragraph`() {
         val pages = paginate(lines(5), Block.Heading("H"), lines(3))
-        assertEquals(listOf("0:0-5", "1:0-1 2:0-3"), pages.describe())
-        // With three lines of room the paragraph comes along.
-        assertEquals(listOf("0:0-4 1:0-1 2:0-3"), paginate(lines(4), Block.Heading("H"), lines(3)).describe())
+        assertEquals(listOf("0:0-5 1:0-1 2:0-2", "2:2-3"), pages.describe())
     }
 
     @Test
@@ -110,7 +107,9 @@ class PaginatorTest {
         assertEquals((0..9).associateWith { if (it == 0) 2 else if (it == 9) 3 else 1 }, placed)
         assertTrue(pages.all { it.slices.isNotEmpty() })
         // The end of the chain still keeps with the text.
-        assertEquals(listOf(8, 9), pages.last().slices.map { it.blockIndex }.takeLast(2))
+        val lastHeading = pages.single { page -> page.slices.any { it.blockIndex == 8 } }
+        assertEquals(9, lastHeading.slices.last().blockIndex)
+        assertEquals(2, lastHeading.slices.last().lastLine)
     }
 
     @Test
@@ -122,16 +121,17 @@ class PaginatorTest {
     }
 
     @Test
-    fun `a single first line is not left at the bottom`() {
+    fun `a single first line fills the bottom of the page`() {
         val pages = paginate(lines(9), lines(4))
-        assertEquals(listOf("0:0-9", "1:0-4"), pages.describe())
+        assertEquals(listOf("0:0-9 1:0-1", "1:1-4"), pages.describe())
     }
 
     @Test
-    fun `a single last line is not carried to the next page`() {
-        // 5 lines fit after the first paragraph; the second has 6, so 4 stay and 2 move.
+    fun `a single last line goes to the next page rather than leave a gap`() {
         val pages = paginate(lines(5), lines(6))
-        assertEquals(listOf("0:0-5 1:0-4", "1:4-6"), pages.describe())
+        assertEquals(listOf("0:0-5 1:0-5", "1:5-6"), pages.describe())
+        // Three lines with room for two: used to move whole and leave both lines empty.
+        assertEquals(listOf("0:0-8 1:0-2", "1:2-3"), paginate(lines(8), lines(3)).describe())
     }
 
     @Test

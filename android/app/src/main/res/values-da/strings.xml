@@ -155,6 +155,7 @@
 
     <string name="about_version">Version %1$s</string>
     <string name="about_offline">Virker uden internet. Ingen analyse, ingen reklamer.</string>
+    <string name="about_contact">Del din mening, eller skriv bare til udvikleren:</string>
     <string name="about_fonts">Skrifttyper</string>
     <string name="about_libraries">Biblioteker</string>
 

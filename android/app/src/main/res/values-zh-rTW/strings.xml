@@ -153,6 +153,7 @@
 
     <string name="about_version">版本 %1$s</string>
     <string name="about_offline">不需連上網路即可使用。沒有數據分析，沒有廣告。</string>
+    <string name="about_contact">歡迎提供意見，或直接寫信給開發者：</string>
     <string name="about_fonts">字型</string>
     <string name="about_libraries">程式庫</string>
 

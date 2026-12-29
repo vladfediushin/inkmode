@@ -139,6 +139,7 @@
     <string name="log_empty">Vealogi on tühi.</string>
     <string name="about_version">Versioon %1$s</string>
     <string name="about_offline">Töötab ilma internetita. Ei mingit analüütikat, ei mingeid reklaame.</string>
+    <string name="about_contact">Jaga tagasisidet või kirjuta lihtsalt arendajale:</string>
     <string name="about_fonts">Fondid</string>
     <string name="about_libraries">Teegid</string>
     <string name="appearance_crop">Kärbi veeriseid</string>

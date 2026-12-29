@@ -153,6 +153,7 @@
 
     <string name="about_version">Phiên bản %1$s</string>
     <string name="about_offline">Hoạt động không cần internet. Không phân tích, không quảng cáo.</string>
+    <string name="about_contact">Góp ý hoặc đơn giản là viết cho nhà phát triển:</string>
     <string name="about_fonts">Phông chữ</string>
     <string name="about_libraries">Thư viện mã</string>
 

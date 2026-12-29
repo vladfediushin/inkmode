@@ -125,6 +125,7 @@
     <string name="log_empty">Le journal d’erreurs est vide.</string>
     <string name="about_version">Version %1$s</string>
     <string name="about_offline">Fonctionne sans internet. Ni statistiques, ni publicité.</string>
+    <string name="about_contact">Donner un avis ou simplement écrire au développeur :</string>
     <string name="about_fonts">Polices</string>
     <string name="about_libraries">Bibliothèques</string>
 

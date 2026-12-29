@@ -153,6 +153,7 @@
 
     <string name="about_version">バージョン %1$s</string>
     <string name="about_offline">インターネットなしで使えます。分析も広告もありません。</string>
+    <string name="about_contact">ご意見・ご感想、開発者へのご連絡はこちら：</string>
     <string name="about_fonts">フォント</string>
     <string name="about_libraries">ライブラリ</string>
 

@@ -155,6 +155,7 @@
 
     <string name="about_version">Bersyon %1$s</string>
     <string name="about_offline">Gumagana nang walang internet. Walang analytics, walang ad.</string>
+    <string name="about_contact">Magbahagi ng feedback o sumulat lang sa developer:</string>
     <string name="about_fonts">Mga font</string>
     <string name="about_libraries">Mga library</string>
 

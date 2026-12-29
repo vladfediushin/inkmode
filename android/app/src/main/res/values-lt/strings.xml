@@ -143,6 +143,7 @@
     <string name="log_empty">Klaidų žurnalas tuščias.</string>
     <string name="about_version">Versija %1$s</string>
     <string name="about_offline">Veikia be interneto. Jokios analitikos, jokių reklamų.</string>
+    <string name="about_contact">Pasidalykite atsiliepimu arba tiesiog parašykite kūrėjui:</string>
     <string name="about_fonts">Šriftai</string>
     <string name="about_libraries">Bibliotekos</string>
     <string name="appearance_crop">Apkarpyti paraštes</string>

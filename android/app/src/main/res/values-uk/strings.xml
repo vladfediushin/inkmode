@@ -160,6 +160,7 @@
 
     <string name="about_version">Версія %1$s</string>
     <string name="about_offline">Працює без інтернету. Без аналітики й реклами.</string>
+    <string name="about_contact">Поділитися відгуком або просто написати розробнику:</string>
     <string name="about_fonts">Шрифти</string>
     <string name="about_libraries">Бібліотеки</string>
 

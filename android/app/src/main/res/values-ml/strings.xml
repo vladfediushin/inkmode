@@ -156,6 +156,7 @@
 
     <string name="about_version">പതിപ്പ് %1$s</string>
     <string name="about_offline">ഇന്റർനെറ്റ് ഇല്ലാതെ പ്രവർത്തിക്കും. അനലിറ്റിക്‌സില്ല, പരസ്യങ്ങളില്ല.</string>
+    <string name="about_contact">അഭിപ്രായം പങ്കിടുക അല്ലെങ്കിൽ ഡെവലപ്പർക്ക് നേരിട്ട് എഴുതുക:</string>
     <string name="about_fonts">ഫോണ്ടുകൾ</string>
     <string name="about_libraries">ലൈബ്രറികൾ</string>
 

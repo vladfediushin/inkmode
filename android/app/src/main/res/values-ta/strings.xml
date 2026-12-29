@@ -155,6 +155,7 @@
 
     <string name="about_version">பதிப்பு %1$s</string>
     <string name="about_offline">இணையம் இல்லாமலே இயங்கும். பகுப்பாய்வும் இல்லை, விளம்பரங்களும் இல்லை.</string>
+    <string name="about_contact">கருத்தைப் பகிருங்கள் அல்லது டெவலப்பருக்கு நேரடியாக எழுதுங்கள்:</string>
     <string name="about_fonts">எழுத்துருக்கள்</string>
     <string name="about_libraries">லைப்ரரிகள்</string>
 

@@ -153,6 +153,7 @@
 
     <string name="about_version">เวอร์ชัน %1$s</string>
     <string name="about_offline">ใช้งานได้โดยไม่ต้องใช้อินเทอร์เน็ต ไม่มีการวิเคราะห์ ไม่มีโฆษณา</string>
+    <string name="about_contact">แสดงความคิดเห็นหรือเขียนถึงผู้พัฒนาได้ที่:</string>
     <string name="about_fonts">แบบอักษร</string>
     <string name="about_libraries">ไลบรารี</string>
 

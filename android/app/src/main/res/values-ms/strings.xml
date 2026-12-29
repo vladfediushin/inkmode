@@ -153,6 +153,7 @@
 
     <string name="about_version">Versi %1$s</string>
     <string name="about_offline">Berfungsi tanpa internet. Tanpa analitik, tanpa iklan.</string>
+    <string name="about_contact">Kongsi maklum balas atau tulis sahaja kepada pembangun:</string>
     <string name="about_fonts">Fon</string>
     <string name="about_libraries">Pustaka</string>
 

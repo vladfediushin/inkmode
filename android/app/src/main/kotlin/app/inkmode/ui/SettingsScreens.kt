@@ -1,5 +1,11 @@
 package app.inkmode.ui
 
+import android.content.ActivityNotFoundException
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -52,6 +58,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.core.net.toUri
 import app.inkmode.Area
 import app.inkmode.BookFolder
 import app.inkmode.BuildConfig
@@ -300,7 +307,7 @@ fun SettingsScreen(
     }
 }
 
-/** Version and licences. */
+/** Version, contact and licences. */
 @Composable
 fun AboutScreen(onLicense: (title: String, asset: String) -> Unit, onBack: () -> Unit) {
     val palette = LocalPalette.current
@@ -311,17 +318,17 @@ fun AboutScreen(onLicense: (title: String, asset: String) -> Unit, onBack: () ->
             Spacer(Modifier.height(12.dp))
             Text(stringResource(R.string.about_offline), style = Type.sans(16.sp))
             Spacer(Modifier.height(12.dp))
+            Text(stringResource(R.string.about_contact), style = Type.sans(16.sp))
+            val email = stringResource(R.string.support_email)
+            val subject = "${stringResource(R.string.app_name)} ${BuildConfig.VERSION_NAME}"
+            val context = LocalContext.current
+            LinkText(email) { writeEmail(context, email, subject) }
+            Spacer(Modifier.height(12.dp))
             Text(stringResource(R.string.about_source), style = Type.sans(16.sp, color = palette.muted))
             // The source code: opens in the browser; the app itself stays offline.
             val sourceUrl = stringResource(R.string.source_url)
             val uriHandler = LocalUriHandler.current
-            Text(
-                sourceUrl.removePrefix("https://"),
-                Modifier
-                    .clickable(role = Role.Button) { runCatching { uriHandler.openUri(sourceUrl) } }
-                    .padding(vertical = 8.dp),
-                style = Type.sans(16.sp, color = palette.text).copy(textDecoration = TextDecoration.Underline),
-            )
+            LinkText(sourceUrl.removePrefix("https://")) { runCatching { uriHandler.openUri(sourceUrl) } }
         }
         LicenseRow(stringResource(R.string.about_app_license), "GNU Affero General Public License 3.0") {
             onLicense("GNU AGPL 3.0", "licenses/AGPL-3.0.txt")
@@ -338,6 +345,22 @@ fun AboutScreen(onLicense: (title: String, asset: String) -> Unit, onBack: () ->
         LicenseRow("jsoup", "MIT License") { onLicense("jsoup", "licenses/jsoup-MIT.txt") }
         LicenseRow("juniversalchardet", "LGPL 2.1 (MPL 1.1 / GPL 2.0 / LGPL 2.1) · github.com/albfernandez/juniversalchardet", null)
         LicenseRow("AndroidX, Jetpack Compose, Kotlin", "Apache License 2.0 · apache.org/licenses/LICENSE-2.0", null)
+    }
+}
+
+@Composable
+private fun LinkText(text: String, onClick: () -> Unit) = Text(
+    text,
+    Modifier.clickable(role = Role.Button, onClick = onClick).padding(vertical = 8.dp),
+    style = Type.sans(16.sp, color = LocalPalette.current.text).copy(textDecoration = TextDecoration.Underline),
+)
+
+/** A new letter in the reader's email app; without one, the address goes to the clipboard. */
+private fun writeEmail(context: Context, address: String, subject: String) {
+    try {
+        context.startActivity(Intent(Intent.ACTION_SENDTO, "mailto:$address?subject=${Uri.encode(subject)}".toUri()))
+    } catch (_: ActivityNotFoundException) {
+        context.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText(address, address))
     }
 }
 

@@ -2,6 +2,7 @@
 <resources>
     <!-- Working name, to be replaced before publishing. -->
     <string name="app_name" translatable="false">Inkmode</string>
+    <string name="support_email" translatable="false">inkmodesupport@gmail.com</string>
     <string name="source_url" translatable="false">https://github.com/vladfediushin/inkmode</string>
 
     <!-- Library -->
@@ -163,6 +164,7 @@
 
     <string name="about_version">Version %1$s</string>
     <string name="about_offline">Works without the internet. No analytics, no ads.</string>
+    <string name="about_contact">Share feedback or just write to the developer:</string>
     <string name="about_fonts">Fonts</string>
     <string name="about_libraries">Libraries</string>
 

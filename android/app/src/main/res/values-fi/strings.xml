@@ -155,6 +155,7 @@
 
     <string name="about_version">Versio %1$s</string>
     <string name="about_offline">Toimii ilman internetiä. Ei analytiikkaa, ei mainoksia.</string>
+    <string name="about_contact">Anna palautetta tai kirjoita vain kehittäjälle:</string>
     <string name="about_fonts">Fontit</string>
     <string name="about_libraries">Kirjastot</string>
 

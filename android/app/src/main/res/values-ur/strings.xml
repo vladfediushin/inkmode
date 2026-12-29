@@ -156,6 +156,7 @@
 
     <string name="about_version">ورژن %1$s</string>
     <string name="about_offline">انٹرنیٹ کے بغیر کام کرتی ہے۔ نہ تجزیات، نہ اشتہارات۔</string>
+    <string name="about_contact">اپنی رائے دیں یا براہِ راست ڈیولپر کو لکھیں:</string>
     <string name="about_fonts">فونٹس</string>
     <string name="about_libraries">سافٹ ویئر لائبریریاں</string>
 
